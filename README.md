@@ -1,5 +1,23 @@
 # FPL Advisor
 
+Dwa tryby pracy:
+- **Lokalny przez Claude Code (domyślny, bez klucza API)** - patrz sekcja poniżej.
+- **API w GitHub Actions** - wymaga `ANTHROPIC_API_KEY`; opisany dalej jako „Uruchomienie w GitHub Actions”.
+
+## Tryb lokalny (Claude Code, na Twojej subskrypcji)
+
+Wymagane: Python 3.10+, git, Claude Code. Jednorazowo: `git clone https://github.com/wolroNick/myFPLteam`,
+`cd myFPLteam`, `pip install -r requirements.txt`. Przed każdą kolejką:
+
+1. Uruchom Claude Code w katalogu repo i wpisz **`/fpl-report`**.
+2. Claude pobierze dane i transkrypcje (z Twojego domowego IP, więc YouTube ich nie blokuje), zleci subagentom
+   streszczenie filmów, napisze rekomendację i zbuduje stronę. Na końcu zapyta o publikację (`git push`).
+
+Pod spodem są zwykłe komendy: `prepare` -> `ingest` -> `context` -> `finish [--push]`
+(`python -m fpl_advisor <komenda>`), więc możesz je też uruchamiać ręcznie. Pliki pośrednie leżą w `work/` (poza gitem).
+
+---
+
 Automat, który przed każdą kolejką Fantasy Premier League:
 
 1. sprawdza nowe filmy na wybranych kanałach YouTube (RSS, filmy po deadline'ie poprzedniej kolejki),
@@ -18,11 +36,11 @@ Nie ma osobnej bazy. Stan żyje w repo jako JSON: `data/videos/*.json` (wyniki e
 za ten sam film), `data/reports/gw*.json` (raporty), `data/transcripts/*.txt.gz` (cache transkrypcji). Strona to czysty
 HTML w `docs/`. Arkusz Google nie jest potrzebny; można go dodać później jako eksport, jeśli chcesz.
 
-## Uruchomienie w GitHub Actions
+## Tryb API: uruchomienie w GitHub Actions (opcjonalnie)
 
 1. W *Settings → Secrets and variables → Actions* dodaj `ANTHROPIC_API_KEY`.
 2. W *Settings → Pages* ustaw źródło: branch domyślny, folder `/docs`.
-3. Workflow `fpl-report.yml` działa co 6 h; jeśli do deadline'u jest więcej niż `run_window_hours` (60 h) albo nic się
+3. Workflow `fpl-report.yml` domyślnie uruchamia się ręcznie; odkomentuj w nim `schedule`, by działał co 6 h. Jeśli do deadline'u jest więcej niż `run_window_hours` (60 h) albo nic się
    nie zmieniło (nowe filmy, skład, newsy), kończy się bez kosztów. Ręcznie: *Actions → FPL report → Run workflow*.
    Uwaga: harmonogramy (`schedule`) GitHub uruchamia tylko z domyślnego brancha.
 

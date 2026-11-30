@@ -1,8 +1,9 @@
 name: FPL report
 
 on:
-  schedule:
-    - cron: "17 */6 * * *"   # co 6 h; skrypt sam pomija, gdy do deadline'u jest daleko lub nic się nie zmieniło
+  # Tryb API (wymaga sekretu ANTHROPIC_API_KEY). Aby działał automatycznie, odkomentuj harmonogram:
+  # schedule:
+  #   - cron: "17 */6 * * *"
   workflow_dispatch:
     inputs:
       force:

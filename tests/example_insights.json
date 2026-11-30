@@ -1,0 +1,4 @@
+{"relevant": true, "gameweek": 13, "summary": "Test: kupuj Haalanda.",
+ "captains": [{"player_id": 1, "reason": "mecz u siebie"}],
+ "buy": [{"player_id": 1, "reason": "forma"}], "sell": [], "keep": [], "avoid": [], "news": [],
+ "chips": [], "own_plans": null}
