@@ -1,0 +1,44 @@
+name: FPL report
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # co 6 h; skrypt sam pomija, gdy do deadline'u jest daleko lub nic się nie zmieniło
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Wymuś przebieg (ignoruj okno czasowe i cache)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fpl-report
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Generuj raport
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          YT_PROXY_URL: ${{ secrets.YT_PROXY_URL }}   # opcjonalnie, patrz README
+        run: python -m fpl_advisor run ${{ inputs.force && '--force' || '' }}
+      - name: Zapisz wyniki w repo
+        run: |
+          git config user.name "fpl-advisor[bot]"
+          git config user.email "fpl-advisor@users.noreply.github.com"
+          git add data docs
+          if git diff --cached --quiet; then echo "Brak zmian"; else
+            git commit -m "Raport FPL $(date -u +%Y-%m-%d_%H:%M)"
+            git push
+          fi

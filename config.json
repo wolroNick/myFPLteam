@@ -1,0 +1,16 @@
+{
+  "entry_id": 1705384,
+  "free_transfers": null,
+  "run_window_hours": 60,
+  "extract_model": "claude-opus-5-5",
+  "advice_model": "claude-opus-5-5",
+  "max_transcript_chars": 200000,
+  "transcript_langs": ["pl", "en"],
+  "channels": [
+    {"name": "FPL Harry", "handle": "@FPLHarry", "channel_id": "UCcPWnCj5AKC19HaySZjb25g"},
+    {"name": "FPL Poland", "handle": "@FPLPoland", "channel_id": "UCjyhBAlKe7dMsglVKCMfhTg"},
+    {"name": "Fantasy PL", "handle": "@FantasyPLpl", "channel_id": "UCMra9CCDd8oW-dJsWAKMYxw"},
+    {"name": "Angielskie Espresso", "handle": "", "channel_id": "UCqHKA1Jg2zlzABpSR8cum5g"},
+    {"name": "Let's Talk FPL", "handle": "@LetsTalkFPL", "channel_id": "UCHcvyjfCHf5D1RmVc216qWA"}
+  ]
+}

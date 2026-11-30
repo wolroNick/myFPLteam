@@ -1,0 +1,5 @@
+anthropic>=2.14
+pydantic>=2
+requests>=2.31
+youtube-transcript-api>=1.0
+yt-dlp

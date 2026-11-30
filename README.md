@@ -1,0 +1,52 @@
+# FPL Advisor
+
+Automat, który przed każdą kolejką Fantasy Premier League:
+
+1. sprawdza nowe filmy na wybranych kanałach YouTube (RSS, filmy po deadline'ie poprzedniej kolejki),
+2. pobiera transkrypcje,
+3. przez Claude wyciąga z każdego filmu konkrety: kto kapitanem, kogo kupić/sprzedać/trzymać, newsy o kontuzjach, chipy,
+4. liczy konsensus między kanałami (ilu *różnych* autorów poleca danego zawodnika),
+5. łączy to z oficjalnym API FPL (Twój skład, bank, darmowe transfery, chipy, forma, terminarz, kontuzje),
+6. generuje rekomendację (transfery, kapitan, chip, co sprawdzić przed deadline'em) i publikuje stronę w `docs/`.
+
+Rekomendacja jest **doradcza** - skrypt niczego nie klika na Twoim koncie. Legalność transferów (budżet, pozycje,
+limit 3 z klubu, hit) jest sprawdzana w kodzie niezależnie od modelu; problemy trafiają do sekcji „Do sprawdzenia”.
+
+## Dane i „baza”
+
+Nie ma osobnej bazy. Stan żyje w repo jako JSON: `data/videos/*.json` (wyniki ekstrakcji, żeby nie płacić dwa razy
+za ten sam film), `data/reports/gw*.json` (raporty), `data/transcripts/*.txt.gz` (cache transkrypcji). Strona to czysty
+HTML w `docs/`. Arkusz Google nie jest potrzebny; można go dodać później jako eksport, jeśli chcesz.
+
+## Uruchomienie w GitHub Actions
+
+1. W *Settings → Secrets and variables → Actions* dodaj `ANTHROPIC_API_KEY`.
+2. W *Settings → Pages* ustaw źródło: branch domyślny, folder `/docs`.
+3. Workflow `fpl-report.yml` działa co 6 h; jeśli do deadline'u jest więcej niż `run_window_hours` (60 h) albo nic się
+   nie zmieniło (nowe filmy, skład, newsy), kończy się bez kosztów. Ręcznie: *Actions → FPL report → Run workflow*.
+   Uwaga: harmonogramy (`schedule`) GitHub uruchamia tylko z domyślnego brancha.
+
+Lokalnie: `pip install -r requirements.txt`, `export ANTHROPIC_API_KEY=...`, `python -m fpl_advisor run --force`.
+
+## Ważne: YouTube blokuje transkrypcje z serwerów
+
+YouTube odrzuca pobieranie napisów z adresów IP centrów danych („Sign in to confirm you're not a bot”), więc na
+runnerach GitHub Actions to prawdopodobnie nie zadziała. Opcje:
+
+- **Najprościej:** uruchom lokalnie `python -m fpl_advisor fetch` (domowe IP), a potem `git add data/transcripts && git push`.
+  Actions użyje transkrypcji z cache i zrobi resztę. Możesz też wrzucić ręcznie plik `data/transcripts/<id_filmu>.txt`.
+- Sekret `YT_PROXY_URL` (proxy rezydencyjne) - używany przez oba mechanizmy pobierania.
+- Zmienna `YT_COOKIES_FILE` - cookies.txt z zalogowanej przeglądarki dla `yt-dlp`.
+
+Filmy bez transkrypcji są wymienione w raporcie w sekcji „Nieprzetworzone filmy”.
+
+## Konfiguracja (`config.json`)
+
+- `entry_id` - ID Twojej drużyny, `channels` - lista kanałów (feed RSS po `channel_id`),
+- `free_transfers` - `null` = szacowane z historii (+1 na kolejkę, maks. 5, chipy WC/FH nie zużywają); podaj liczbę, żeby nadpisać,
+- `extract_model`, `advice_model` - modele Claude (ekstrakcja na tańszym modelu zmniejszy koszt),
+- `run_window_hours`, `max_transcript_chars`, `transcript_langs`.
+
+## Testy
+
+`python tests/smoke.py` - cały pipeline na prawdziwych danych FPL i RSS, z atrapą Claude i transkrypcji.
