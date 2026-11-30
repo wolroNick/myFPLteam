@@ -1,0 +1,160 @@
+{
+ "id": "fuqiKaevBhk",
+ "channel": "FPL Harry",
+ "title": "FPL GAMEWEEK 13 PREVIEW! 🔮 LIVERPOOL ARE ESSENTIAL 🔒 | Fantasy Premier League 2026/27",
+ "published": "2026-11-30T09:30:13+00:00",
+ "url": "https://www.youtube.com/watch?v=fuqiKaevBhk",
+ "insights": {
+  "relevant": true,
+  "gameweek": 13,
+  "summary": "Autor uważa, że Liverpool i Bournemouth mają świetną formę i terminarz, więc warto celować w ich zawodników. Sprzedaż Cole'a Palmera przed meczem z Crystal Palace jest według niego w porządku, a Morgan Rogers jest tańszą alternatywą. Radzi ostrożność z Brighton, ponieważ ich zawodnicy mogą się wypalać, oraz z obrońcami Arsenalu, których rotacja jest trudna do przewidzenia.",
+  "captains": [
+   {
+    "player_id": 379,
+    "reason": "Dobra opcja na kapitana, jeśli zagra od początku; autor nie jest pewien minut."
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 366,
+    "reason": "Lepiej wypada w grze otwartej niż Szoboszlai; wybrany do wildcarda."
+   },
+   {
+    "player_id": 362,
+    "reason": "Lepszy wybór transferowy niż Van Dijk; dobra wartość."
+   },
+   {
+    "player_id": 1,
+    "reason": "Pewny bramkarz Arsenalu, wybrany do wildcarda."
+   },
+   {
+    "player_id": 112,
+    "reason": "W czołówce najlepszych defensyw ostatnich sześciu kolejek."
+   },
+   {
+    "player_id": 334,
+    "reason": "W czołówce najlepszych defensyw ostatnich sześciu kolejek."
+   },
+   {
+    "player_id": 496,
+    "reason": "Popularny wybór z dobrym terminarzem; wybrany do free hita."
+   },
+   {
+    "player_id": 579,
+    "reason": "Wybrany do free hita; Liverpool ma świetny terminarz."
+   },
+   {
+    "player_id": 566,
+    "reason": "Pewny obrońca Bournemouth, wybrany do wildcarda."
+   },
+   {
+    "player_id": 40,
+    "reason": "Tańszy od Palmera, lepsze statystyki i pewniejsze minuty."
+   },
+   {
+    "player_id": 411,
+    "reason": "Wybrany do wildcarda jako główny napastnik."
+   },
+   {
+    "player_id": 166,
+    "reason": "Wybrany do free hita jako napastnik."
+   },
+   {
+    "player_id": 480,
+    "reason": "Wybrany do free hita i wildcarda."
+   },
+   {
+    "player_id": 183,
+    "reason": "Tania opcja w ataku, wybrana do free hita."
+   },
+   {
+    "player_id": 346,
+    "reason": "Na ławce w wildcardzie, wiarygodny rezerwowy napastnik."
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 154,
+    "reason": "Do sprzedania przed meczem z Crystal Palace, jeśli masz kogoś lepszego; zdecydowanie w 14. kolejce."
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 124,
+    "reason": "Nie sprzedawać mimo spadku formy; brak innych pomocników Brighton."
+   },
+   {
+    "player_id": 68,
+    "reason": "Zawodnik, którego autor chce mieć na dłużej; wybrany do wildcarda."
+   },
+   {
+    "player_id": 118,
+    "reason": "Zawodnik, którego autor chce mieć na dłużej."
+   },
+   {
+    "player_id": 411,
+    "reason": "Erling Haaland pozostaje w planach wildcarda."
+   },
+   {
+    "player_id": 79,
+    "reason": "Zawodnik, którego autor chce mieć na dłużej; wybrany do wildcarda."
+   },
+   {
+    "player_id": 4,
+    "reason": "Autor nie ma obaw co do Gabriela, który zagra w większości meczów."
+   },
+   {
+    "player_id": 31,
+    "reason": "Autor uważa, że Konsa jest bezpieczny w pierwszym składzie."
+   },
+   {
+    "player_id": 9,
+    "reason": "Przewidywany start w meczu z Brentford, alternatywa na lewej obronie."
+   },
+   {
+    "player_id": 368,
+    "reason": "Wykonuje stałe fragmenty; prawie milion tańszy od Wirtza, różnica niewielka."
+   }
+  ],
+  "avoid": [
+   {
+    "player_id": 356,
+    "reason": "Dane ofensywne nie uzasadniają wydatku; Jacquet to lepsza wartość."
+   }
+  ],
+  "news": [
+   {
+    "player_id": 504,
+    "reason": "Może być kontuzjowany; konferencja prasowa we wtorek z aktualizacją."
+   },
+   {
+    "player_id": 138,
+    "reason": "Zawodnik Brighton, u którego autor widzi oznaki zmęczenia po małej rotacji."
+   },
+   {
+    "player_id": 165,
+    "reason": "Wątpliwe, czy będzie gotowy do gry w podstawowym składzie w 13. kolejce."
+   },
+   {
+    "player_id": 6,
+    "reason": "Arteta zapowiedział, że Saliba dostanie minuty w kolejnych meczach."
+   },
+   {
+    "player_id": 5,
+    "reason": "Nie gra w każdym meczu; rotacja na prawej obronie Arsenalu."
+   },
+   {
+    "player_id": 8,
+    "reason": "Nie zagrał w Lidze Mistrzów ani przeciwko Manchesterowi City."
+   }
+  ],
+  "chips": [
+   "Wildcard w 13. kolejce ma sens, jeśli drużyna tego potrzebuje.",
+   "Bench boost: kilka niezłych spotkań, ale ryzyko niepełnej piętnastki przy niepewnych zawodnikach.",
+   "Free hit w 13. kolejce to najlepszy żeton, jeśli masz wielu niepewnych zawodników.",
+   "Triple captain w 13. kolejce: brak oczywistego wyboru.",
+   "Free hit warto oszczędzać na 14., 15., 17. i 19. kolejkę."
+  ],
+  "own_plans": "Rozważa dziś kilka transferów przed potencjalnymi wzrostami cen. Chce zbudować drużynę opartą na zawodnikach Liverpoolu, Bournemouth i sprawdzonych obrońcach."
+ }
+}

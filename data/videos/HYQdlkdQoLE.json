@@ -1,0 +1,79 @@
+{
+ "id": "HYQdlkdQoLE",
+ "channel": "FPL Harry",
+ "title": "THE BEST FPL GW13 FREE HIT DRAFT! 🍟 TRIPLE CHELSEA??? 😭 #fpl  #premierleague  #chelsea  #football",
+ "published": "2026-11-30T16:15:11+00:00",
+ "url": "https://www.youtube.com/watch?v=HYQdlkdQoLE",
+ "insights": {
+  "relevant": true,
+  "gameweek": 13,
+  "summary": "Autor układa skład na Free Hit w 13. kolejce, zmieniając cały zespół. Stawia na Spurs (Kinský, Van Hecke) przeciw Fulham, Liverpool (Van Dijk) oraz na Chelsea, która gra u siebie z Crystal Palace. Jako kapitana proponuje Haalanda przed meczem z Leeds.",
+  "captains": [
+   {
+    "player_id": 411,
+    "reason": "Opaska kapitana w meczu z Leeds, mimo dobrej formy rywala."
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 496,
+    "reason": "Bramkarz; Spurs grają z Fulham, podwojona defensywa."
+   },
+   {
+    "player_id": 112,
+    "reason": "Dodany do obrony Spurs w meczu z Fulham."
+   },
+   {
+    "player_id": 356,
+    "reason": "Wybrany jako zawodnik różnicowy w obronie Liverpoolu."
+   },
+   {
+    "player_id": 300,
+    "reason": "Prawie nikt go nie ma; może wskoczyć do składu Chelsea."
+   },
+   {
+    "player_id": 183,
+    "reason": "Wybrany do pomocy; Coventry gra u siebie z Ipswich."
+   },
+   {
+    "player_id": 480,
+    "reason": "Wyjazd z Hull; ostatnio pokazuje dobrą formę."
+   },
+   {
+    "player_id": 366,
+    "reason": "Podobnie jak Gibbs-White, w ostatnich meczach pokazuje formę."
+   },
+   {
+    "player_id": 166,
+    "reason": "Wybrany jako jedna z tanich opcji w składzie."
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 356,
+    "reason": "Można sprzedać, by zrobić miejsce na Haalanda w ataku."
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 154,
+    "reason": "Autor zostaje przy nim; Chelsea gra u siebie z Crystal Palace."
+   },
+   {
+    "player_id": 40,
+    "reason": "Autor zostaje przy nim; Chelsea gra u siebie z Crystal Palace."
+   }
+  ],
+  "avoid": [],
+  "news": [
+   {
+    "player_id": 379,
+    "reason": "Może nie zagrać w środku tygodnia; grał w Lidze Mistrzów i gra w sobotę z Chelsea."
+   }
+  ],
+  "chips": [
+   "Free Hit w 13. kolejce: autor sugeruje przebudowę całego składu, stawiając na Chelsea (mecz u siebie z Crystal Palace)."
+  ],
+  "own_plans": "Autor układa skład na Free Hit: Kinský w bramce, Van Hecke i Van Dijk w obronie, Palmer i Rogers w pomocy, Gibbs-White, Wirtz i Jackson, z Coventry na ławce. Haaland miałby zostać kapitanem, a Isak jest pod znakiem zapytania."
+ }
+}

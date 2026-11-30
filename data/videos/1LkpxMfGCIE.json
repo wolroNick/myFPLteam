@@ -1,0 +1,320 @@
+{
+ "id": "1LkpxMfGCIE",
+ "channel": "FPL Poland",
+ "title": "CZAS NA POTROJENIE LIVERPOOLU? WNIOSKI I DYLEMATY GW13 | FANTASY PREMIER LEAGUE 26/27",
+ "published": "2026-11-29T19:54:46+00:00",
+ "url": "https://www.youtube.com/watch?v=1LkpxMfGCIE",
+ "insights": {
+  "relevant": true,
+  "gameweek": 13,
+  "summary": "Autor podsumowuje 13. kolejkę: wysoko ocenia Haalanda (gol, kapitan w jego składzie), Wirtza, Szoboszlaia i Isaka oraz Tavernier i Evanilson jako jedne z najlepszych opcji w lidze. Odradza Palmera i Rogersa, a Vušković według niego prawdopodobnie pójdzie do sprzedaży po kontuzji. Omawia też kalendarz najbliższych kolejek i rozważa Free Hita w 14. lub 15. kolejce.",
+  "captains": [
+   {
+    "player_id": 411,
+    "reason": "Mecz z Leeds, pewny skład i karne; autor widzi go jako częstego kapitana"
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 366,
+    "reason": "Bardzo dobry występ z asystą; jeśli nie ma go w składzie, dobra opcja"
+   },
+   {
+    "player_id": 368,
+    "reason": "Pewny skład, stałe fragmenty i karne; wreszcie gol w lidze"
+   },
+   {
+    "player_id": 379,
+    "reason": "Bardzo dobry wybór na napastnika; bardzo aktywny w meczu"
+   },
+   {
+    "player_id": 356,
+    "reason": "Dobra opcja na obrońcę premium; nieco lepszy od Jacqueta"
+   },
+   {
+    "player_id": 362,
+    "reason": "Tańsza opcja na obrońcę z pewnym miejscem w składzie"
+   },
+   {
+    "player_id": 480,
+    "reason": "Dublet i wykorzystany karny; jedna z ciekawszych opcji w tej kolejce"
+   },
+   {
+    "player_id": 112,
+    "reason": "Pewny skład i minuty; dobra opcja do rotacji w obronie Tottenhamu"
+   },
+   {
+    "player_id": 598,
+    "reason": "20 defkonów i tańsza alternatywa dla Muharemovicia"
+   },
+   {
+    "player_id": 334,
+    "reason": "17 defkonów; autor kupiłby go w pierwszej kolejności, gdyby było stać"
+   },
+   {
+    "player_id": 68,
+    "reason": "Jedna z najlepszych opcji do FPL w lidze; ryzyko kartek"
+   },
+   {
+    "player_id": 79,
+    "reason": "Asysta i bardzo dobra forma; super opcja z Bournemouth"
+   },
+   {
+    "player_id": 566,
+    "reason": "Bardzo dobra opcja z obrony Bournemouth; ryzyko pauzy za kartki"
+   },
+   {
+    "player_id": 4,
+    "reason": "Jeśli już kupować obrońcę Arsenalu, to Gabriela"
+   },
+   {
+    "player_id": 238,
+    "reason": "Prawdopodobnie zagra na lewym skrzydle; Ipswich słabo broni"
+   },
+   {
+    "player_id": 295,
+    "reason": "Strzela gola co mecz; poza nim autor nie poleca Hull"
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 40,
+    "reason": "Głównie przy linii; autor rozważa sprzedaż przed meczem z Crystal Palace"
+   },
+   {
+    "player_id": 154,
+    "reason": "Kompletnie niewidoczny; przy potrzebie transferu podmiana jest sensowna"
+   },
+   {
+    "player_id": 8,
+    "reason": "Niepewne minuty; autor myśli o podmianie na obrońcę Liverpoolu"
+   },
+   {
+    "player_id": 504,
+    "reason": "Poważna kontuzja kostki po meczu; prawdopodobnie do sprzedaży"
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 124,
+    "reason": "Trzymać; dwie szanse na gola, pewny skład i karne"
+   },
+   {
+    "player_id": 115,
+    "reason": "Trzymać; zagrał 90 minut i ma pewne minuty"
+   },
+   {
+    "player_id": 109,
+    "reason": "Nadal bardzo dobry bramkarz; nie ruszałbym"
+   },
+   {
+    "player_id": 426,
+    "reason": "Trzymać; ma pewny skład i próbuje, mimo wysokiej ceny"
+   },
+   {
+    "player_id": 427,
+    "reason": "Mnóstwo okazji; powinien zagrać w następnym meczu"
+   },
+   {
+    "player_id": 428,
+    "reason": "Dwie świetne okazje; powinien zagrać w następnym meczu"
+   },
+   {
+    "player_id": 31,
+    "reason": "Dopóki Saliba nie wraca do składu, starter; trzymać"
+   },
+   {
+    "player_id": 1,
+    "reason": "Wrócił do podstawy; praktycznie co kolejkę gra"
+   },
+   {
+    "player_id": 453,
+    "reason": "Pewny skład i szansa na karne; można spokojnie przetrzymać"
+   },
+   {
+    "player_id": 346,
+    "reason": "Nadal dobry; mógł mieć dwie bramki i asystę; można trzymać"
+   },
+   {
+    "player_id": 166,
+    "reason": "Można trzymać; miał setkę, punkty mogą przyjść"
+   },
+   {
+    "player_id": 53,
+    "reason": "Zawodnik meczu, 90 minut; trzymać"
+   },
+   {
+    "player_id": 332,
+    "reason": "Pewne miejsce na prawym wahadle; czasem wbija defkony"
+   },
+   {
+    "player_id": 502,
+    "reason": "Zagrał 90 minut i asystował; nie wiadomo, czy wystąpi w następnym meczu"
+   },
+   {
+    "player_id": 591,
+    "reason": "Można przetrzymać; dobry mecz"
+   },
+   {
+    "player_id": 222,
+    "reason": "Strzelił gola w ostatnich minutach; zostawić w składzie"
+   },
+   {
+    "player_id": 183,
+    "reason": "Nadal ok; niewidoczny, ale nie trzeba go wywalać"
+   },
+   {
+    "player_id": 173,
+    "reason": "Nadal ok; nie trzeba go wywalać"
+   },
+   {
+    "player_id": 271,
+    "reason": "Gol z karnego; wyszedł w podstawie"
+   },
+   {
+    "player_id": 358,
+    "reason": "Pewne miejsce na lewej obronie Liverpoolu"
+   },
+   {
+    "player_id": 579,
+    "reason": "Wraca do składu; zagra w następnym meczu"
+   },
+   {
+    "player_id": 377,
+    "reason": "Wszedł na boisko; kontuzja nie wygląda groźnie"
+   }
+  ],
+  "avoid": [
+   {
+    "player_id": 5,
+    "reason": "Rotuje z Benem Whitem; nie jest opcją"
+   },
+   {
+    "player_id": 25,
+    "reason": "Fatalny mecz; prawdopodobnie usiądzie w następnym meczu"
+   },
+   {
+    "player_id": 15,
+    "reason": "Tragiczny mecz; zmieniony w 58. minucie"
+   },
+   {
+    "player_id": 357,
+    "reason": "Podatny na kontuzje; nie zagra trzech meczów z rzędu w podstawie"
+   },
+   {
+    "player_id": 359,
+    "reason": "Nie łapie minut w lidze; w podstawie tylko w pucharach"
+   },
+   {
+    "player_id": 627,
+    "reason": "Nie pchać się w skrzydłowych Liverpoolu; rotacja"
+   },
+   {
+    "player_id": 369,
+    "reason": "Nie pchać się w skrzydłowych Liverpoolu; rotacja"
+   },
+   {
+    "player_id": 390,
+    "reason": "Cały mecz na ławce; najlepsze lata ma za sobą"
+   },
+   {
+    "player_id": 229,
+    "reason": "Trochę za drogi; kupujący prawdopodobnie już sprzedali"
+   },
+   {
+    "player_id": 412,
+    "reason": "Tragiczny na bramce; odradzany"
+   },
+   {
+    "player_id": 52,
+    "reason": "Mimo gola raczej nie kupowałby; utalentowany, ale nie teraz"
+   },
+   {
+    "player_id": 78,
+    "reason": "Rotuje z Kluivertem; nie pchać się w tę dwójkę"
+   },
+   {
+    "player_id": 67,
+    "reason": "Znowu bez punktów; nie dowozi"
+   },
+   {
+    "player_id": 145,
+    "reason": "Tragiczny mecz; żółta kartka i błąd przy golu"
+   },
+   {
+    "player_id": 156,
+    "reason": "Aktywny, ale rotuje; nie może polecić"
+   },
+   {
+    "player_id": 515,
+    "reason": "Nie ma zdrowia na grudzień; nie jest zawodnikiem na ten okres"
+   },
+   {
+    "player_id": 512,
+    "reason": "Autor by go nie kupił"
+   },
+   {
+    "player_id": 499,
+    "reason": "Wykreślony z opcji; rotuje z Grayem"
+   },
+   {
+    "player_id": 339,
+    "reason": "Dwa gole i asysta, ale autor nie widzi go jako opcji FPL"
+   }
+  ],
+  "news": [
+   {
+    "player_id": 116,
+    "reason": "Kontuzja mięśnia biodra z treningu; problem z mięśniem stawu biodrowego"
+   },
+   {
+    "player_id": 542,
+    "reason": "Zszedł z kontuzją; trener mówi, że to nie jest niewielki uraz"
+   },
+   {
+    "player_id": 552,
+    "reason": "Kontuzjowany i nieobecny w meczu"
+   },
+   {
+    "player_id": 264,
+    "reason": "Kontuzjowany; wypada na dłużej"
+   },
+   {
+    "player_id": 13,
+    "reason": "Zbity mięsień uda; może wrócić w następnym meczu"
+   },
+   {
+    "player_id": 70,
+    "reason": "Czerwona kartka; nie zagra w następnym meczu"
+   },
+   {
+    "player_id": 330,
+    "reason": "Piąta żółta kartka; zawieszony w następnym meczu"
+   },
+   {
+    "player_id": 367,
+    "reason": "Wraca do grania niedługo"
+   },
+   {
+    "player_id": 569,
+    "reason": "Wyszedł w podstawie, ale oddał karnego"
+   },
+   {
+    "player_id": 170,
+    "reason": "Dwie bramki; prawdopodobnie będzie grał w kolejnych meczach"
+   },
+   {
+    "player_id": 14,
+    "reason": "Może wyjść na lewym skrzydle w następnym meczu"
+   },
+   {
+    "player_id": 496,
+    "reason": "Czyste konto i 6 pkt; autor żałuje zakupu"
+   }
+  ],
+  "chips": [
+   "Autor rozważa Free Hita w 14. lub 15. kolejce; na razie nie ustawia żadnych chipów"
+  ],
+  "own_plans": "Ma dwa darmowe transfery i je przetrzymuje; rozważa podmianę Calafioriego na Van Hecke, Palmera na Gibbs-White'a oraz zakup Virgila. W składzie na 13. kolejkę: Kinsky w bramce, Haaland kapitan, Palmer vice."
+ }
+}
