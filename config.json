@@ -2,6 +2,7 @@
   "entry_id": 1705384,
   "free_transfers": null,
   "run_window_hours": 60,
+  "max_videos_per_channel": 2,
   "extract_model": "claude-opus-5-5",
   "advice_model": "claude-opus-5-5",
   "max_transcript_chars": 200000,
@@ -11,6 +12,9 @@
     {"name": "FPL Poland", "handle": "@FPLPoland", "channel_id": "UCjyhBAlKe7dMsglVKCMfhTg"},
     {"name": "Fantasy PL", "handle": "@FantasyPLpl", "channel_id": "UCMra9CCDd8oW-dJsWAKMYxw"},
     {"name": "Angielskie Espresso", "handle": "", "channel_id": "UCqHKA1Jg2zlzABpSR8cum5g"},
-    {"name": "Let's Talk FPL", "handle": "@LetsTalkFPL", "channel_id": "UCHcvyjfCHf5D1RmVc216qWA"}
+    {"name": "Let's Talk FPL", "handle": "@LetsTalkFPL", "channel_id": "UCxeOc7eFxq37yW_Nc-69deA"},
+    {"name": "FPL Focal", "handle": "@FPLFocal", "channel_id": "UC72QokPHXQ9r98ROfNZmaDw"},
+    {"name": "FPL Raptor", "handle": "@FPLRaptor", "channel_id": "UC54QLWzsMifTRjNQ02z5pCw"},
+    {"name": "FPL Mate", "handle": "@FPLMate", "channel_id": "UCweDAlFm2LnVcOqaFU4_AGA"}
   ]
 }

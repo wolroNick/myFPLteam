@@ -41,7 +41,9 @@ class Stub:
             roster = system[0]["text"]
             h, s = pid_of(roster, "Haaland"), pid_of(roster, "Palmer")
             out = llm.VideoInsights(
-                relevant="Espresso" not in messages[0]["content"][:80], gameweek=13, summary="Test: kupuj Haalanda.",
+                relevant="Espresso" not in messages[0]["content"][:80],
+                # filmy z FPL Poland udają poprzednią kolejkę
+                gameweek=self.g.target["id"] - ("FPL Poland" in messages[0]["content"][:80]), summary="Test: kupuj Haalanda.",
                 captains=[llm.PlayerNote(player_id=h, reason="mecz u siebie")],
                 buy=[llm.PlayerNote(player_id=h, reason="forma")], sell=[], keep=[llm.PlayerNote(player_id=s, reason="trzymać")],
                 avoid=[], news=[llm.PlayerNote(player_id=s, reason="lekki uraz")], chips=[], own_plans=None)
@@ -70,6 +72,9 @@ assert pipeline.run(force=True) == 0
 rep = json.loads(next((tmp / "data/reports").glob("gw*.json")).read_text("utf-8"))
 print("filmy:", len(rep["videos"]), "brakujące:", len(rep["missing_videos"]), "ostrzeżenia:", rep["warnings"])
 assert rep["videos"] and not rep["missing_videos"]
+assert all(v["channel"] != "FPL Poland" for v in rep["videos"]), "stara kolejka nie może być użyta"
+assert all(v["channel"] == "FPL Poland" for v in rep["outdated_videos"]), rep["outdated_videos"]
+assert all("FPL Poland" not in r["channels"] for rows in rep["consensus"].values() for r in rows)
 assert any("nie jest w Twoim składzie" in w for w in rep["warnings"]), "walidacja powinna wykryć błędny transfer"
 html = (tmp / "docs/index.html").read_text("utf-8")
 assert "Kolejka" in html and "Haaland" in html

@@ -40,6 +40,8 @@ def latest_videos(channel: dict, since: dt.datetime) -> list[dict]:
         published = dt.datetime.fromisoformat(e.find("a:published", NS).text)
         if published < since:
             continue
+        if any("/shorts/" in link.get("href", "") for link in e.findall("a:link", NS)):
+            continue  # Shorts są za krótkie na analizę i zajmowałyby miejsce w limicie kanału
         vid = e.find("yt:videoId", NS).text
         out.append(
             {

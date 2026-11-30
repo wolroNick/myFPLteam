@@ -66,6 +66,10 @@ def render(r: dict, nav: str) -> str:
         ins = v["insights"]
         s = e(ins["summary"]) if ins["relevant"] else '<span class="mut">pominięty (nie dotyczy FPL)</span>'
         b.append(f'<div class="card"><b>{e(v["channel"])}</b> · <a href="{e(v["url"])}">{e(v["title"])}</a><br>{s}</div>')
+    if r.get("outdated_videos"):  # starsze raporty nie mają tego pola
+        b.append('<h2>Pominięte filmy (wcześniejsza kolejka)</h2><p class="mut">Nie liczą się do konsensusu, newsów ani rekomendacji.</p>')
+        for v in r["outdated_videos"]:
+            b.append(f'<div class="card"><b>{e(v["channel"])}</b> · <a href="{e(v["url"])}">{e(v["title"])}</a><br><span class="mut">dotyczy GW{v["gameweek"]}</span></div>')
     if r["missing_videos"]:
         b.append("<h2>Nieprzetworzone filmy</h2>")
         for m in r["missing_videos"]:
