@@ -2,7 +2,7 @@
 
 YouTube blokuje pobieranie napisów z adresów IP centrów danych (np. GitHub Actions).
 Rozwiązania, od najprostszego:
-  1. uruchom `python -m fpl_advisor fetch` lokalnie (domowe IP) i wypchnij data/transcripts do repo,
+  1. uruchom `python -m fpl_advisor fetch` lokalnie (domowe IP) i wypchnij data/transcripts do repo (`git add -f`),
   2. ustaw sekret YT_PROXY_URL (np. proxy rezydencyjne),
   3. ustaw YT_COOKIES_FILE (cookies.txt z zalogowanej przeglądarki) dla yt-dlp.
 """

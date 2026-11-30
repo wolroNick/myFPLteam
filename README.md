@@ -35,7 +35,8 @@ limit 3 z klubu, hit) jest sprawdzana w kodzie niezależnie od modelu; problemy 
 ## Dane i „baza”
 
 Nie ma osobnej bazy. Stan żyje w repo jako JSON: `data/videos/*.json` (wyniki ekstrakcji, żeby nie płacić dwa razy
-za ten sam film), `data/reports/gw*.json` (raporty), `data/transcripts/*.txt.gz` (cache transkrypcji). Strona to czysty
+za ten sam film), `data/reports/gw*.json` (raporty), `data/transcripts/*.txt.gz` (cache transkrypcji - tylko lokalnie,
+wyłączony z gita w `.gitignore`, więc `finish --push` go nie publikuje). Strona to czysty
 HTML w `docs/`. Arkusz Google nie jest potrzebny; można go dodać później jako eksport, jeśli chcesz.
 
 ## Tryb API: uruchomienie w GitHub Actions (opcjonalnie)
@@ -53,8 +54,10 @@ Lokalnie: `pip install -r requirements.txt`, `export ANTHROPIC_API_KEY=...`, `py
 YouTube odrzuca pobieranie napisów z adresów IP centrów danych („Sign in to confirm you're not a bot”), więc na
 runnerach GitHub Actions to prawdopodobnie nie zadziała. Opcje:
 
-- **Najprościej:** uruchom lokalnie `python -m fpl_advisor fetch` (domowe IP), a potem `git add data/transcripts && git push`.
-  Actions użyje transkrypcji z cache i zrobi resztę. Możesz też wrzucić ręcznie plik `data/transcripts/<id_filmu>.txt`.
+- **Najprościej:** uruchom lokalnie `python -m fpl_advisor fetch` (domowe IP), a potem
+  `git add -f data/transcripts`, `git commit` i `git push`. Actions użyje transkrypcji z cache i zrobi resztę.
+  Możesz też wrzucić ręcznie plik `data/transcripts/<id_filmu>.txt`. Uwaga: w publicznym repo wypchnięte
+  transkrypcje (cudze treści) będą widoczne dla wszystkich.
 - Sekret `YT_PROXY_URL` (proxy rezydencyjne) - używany przez oba mechanizmy pobierania.
 - Zmienna `YT_COOKIES_FILE` - cookies.txt z zalogowanej przeglądarki dla `yt-dlp`.
 

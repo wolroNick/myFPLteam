@@ -3,3 +3,5 @@ __pycache__/
 .env
 /tmp/
 work/
+# cudze treści - nie publikujemy; w trybie Actions dodaj świadomie przez `git add -f`
+data/transcripts/
