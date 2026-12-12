@@ -1,0 +1,115 @@
+{
+ "id": "0l3jM3norWc",
+ "channel": "FPL Harry",
+ "title": "MY FPL GW15 TEAM SELECTION 📝 DO I NEED TO FREE HIT 15? 🍟 | Fantasy Premier League 2026/27",
+ "published": "2026-12-11T00:00:00+00:00",
+ "url": "https://www.youtube.com/watch?v=0l3jM3norWc",
+ "insights": {
+  "relevant": true,
+  "gameweek": 15,
+  "summary": "Autor skłania się ku zachowaniu Free Hita i transferów na GW15, chyba że piątkowe konferencje lub czwartkowe puchary przyniosą kontuzje albo ryzyko rotacji. Kapitanem zostaje Haaland u siebie z Chelsea. W przyszłym tygodniu prawie na pewno zamieni Jacksona, najpewniej na Thiago.",
+  "captains": [
+   {
+    "player_id": 411,
+    "reason": "U siebie z Chelsea; brak w składzie równie dobrej opcji"
+   },
+   {
+    "player_id": 426,
+    "reason": "Kapitan w szkicu Free Hit; spodziewane gole w meczu z Crystal Palace"
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 106,
+    "reason": "Świetny terminarz, 90 minut, karne; cel transferu na GW16"
+   },
+   {
+    "player_id": 79,
+    "reason": "Autor go lubi; w GW16 gra u siebie z Coventry"
+   },
+   {
+    "player_id": 95,
+    "reason": "Potencjalne zastępstwo za Großa, warte obserwacji"
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 166,
+    "reason": "Zostaje na Coventry, potem prawie na pewno sprzedaż; rywal z ławki"
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 480,
+    "reason": "Stałe fragmenty, karne, 90 minut; dobry na okres świąteczny"
+   },
+   {
+    "player_id": 40,
+    "reason": "Trudny mecz z City, ale warto go trzymać długoterminowo"
+   },
+   {
+    "player_id": 346,
+    "reason": "Trudny mecz z Liverpoolem, ale zawodnik na dłuższą metę"
+   },
+   {
+    "player_id": 334,
+    "reason": "Na ławce, ale autor chce go mieć długoterminowo"
+   },
+   {
+    "player_id": 68,
+    "reason": "Na ławce na Arsenal; chce go mieć długoterminowo"
+   },
+   {
+    "player_id": 566,
+    "reason": "Trudny mecz teraz, ale zawodnik na dłuższą metę"
+   },
+   {
+    "player_id": 124,
+    "reason": "Punkty wysychają, ale autor daje mu jeszcze szansę"
+   }
+  ],
+  "avoid": [],
+  "news": [
+   {
+    "player_id": 8,
+    "reason": "Odpoczywał w Lidze Mistrzów, prawdopodobnie zagra od początku z Bournemouth"
+   },
+   {
+    "player_id": 356,
+    "reason": "Plotki, że może być niedostępny w tej kolejce"
+   },
+   {
+    "player_id": 31,
+    "reason": "Po słabym występie z Realem może rzadziej zaczynać mecze"
+   },
+   {
+    "player_id": 89,
+    "reason": "Niepewny powrót; autor nie spodziewa się wielu minut do końca grudnia"
+   },
+   {
+    "player_id": 106,
+    "reason": "Ma cztery żółte kartki"
+   },
+   {
+    "player_id": 124,
+    "reason": "Ma cztery żółte kartki"
+   },
+   {
+    "player_id": 68,
+    "reason": "Ma cztery żółte kartki"
+   },
+   {
+    "player_id": 566,
+    "reason": "Ma cztery żółte kartki"
+   },
+   {
+    "player_id": 166,
+    "reason": "Powinien wyjść w składzie, ale raczej nie zagra 90 minut"
+   }
+  ],
+  "chips": [
+   "Free Hit w GW15 raczej zachować; rozważyć tylko przy kontuzjach lub ryzyku rotacji po czwartkowych meczach i konferencjach."
+  ],
+  "own_plans": "Bez transferu i Free Hita w GW15: Haaland kapitanem, Jackson zostaje. Na początku przyszłego tygodnia prawie na pewno Jackson na Thiago, śledząc ceny i wieści o João Pedro."
+ }
+}

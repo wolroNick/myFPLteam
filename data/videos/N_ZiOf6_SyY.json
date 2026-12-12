@@ -1,0 +1,77 @@
+{
+ "id": "N_ZiOf6_SyY",
+ "channel": "FPL Focal",
+ "title": "MY FPL GW15 TEAM SELECTION! 💥 TRANSFER MADE! ✅",
+ "published": "2026-12-11T00:00:00+00:00",
+ "url": "https://www.youtube.com/watch?v=N_ZiOf6_SyY",
+ "insights": {
+  "relevant": true,
+  "gameweek": 15,
+  "summary": "Po udanym Free Hit autor wraca do poprzedniego składu i już przed GW15 wymienił Palmera na Gibbs-White'a, a opaskę daje Haalandowi. W kolejnych kolejkach planuje zamienić Jacksona na Calvert-Lewina, a w GW17 sprowadzić Van Dijka. Ostrzega przed bardzo napiętym terminarzem od GW17 i ryzykiem zawieszeń za kartki.",
+  "captains": [
+   {
+    "player_id": 411,
+    "reason": "12 goli w 14 meczach, strzela od czterech spotkań, mecz u siebie z Chelsea."
+   },
+   {
+    "player_id": 480,
+    "reason": "Wicekapitan autora, duży potencjał w tej kolejce; z Hull też kandydat na opaskę."
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 480,
+    "reason": "Karne, część stałych fragmentów, gra pełne mecze, świetny terminarz świąteczny."
+   },
+   {
+    "player_id": 346,
+    "reason": "Na GW16 (Fulham u siebie): lepszy i tańszy od Jacksona, gra karne."
+   },
+   {
+    "player_id": 356,
+    "reason": "Plan na GW17: świetny długi terminarz i groźny przy stałych fragmentach."
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 154,
+    "reason": "Sprzedany za Gibbs-White'a ze względu na budżet i ścieżkę transferową."
+   },
+   {
+    "player_id": 166,
+    "reason": "Plan sprzedaży na GW16: wczesne zmiany, brak karnych, gorszy terminarz Villi."
+   }
+  ],
+  "keep": [],
+  "avoid": [
+   {
+    "player_id": 165,
+    "reason": "Dopiero wrócił po kontuzji, raczej nie zagra wszystkich meczów w napiętym terminarzu."
+   }
+  ],
+  "news": [
+   {
+    "player_id": 486,
+    "reason": "Podobno pauzuje do stycznia; Gibbs-White przejął część stałych fragmentów."
+   },
+   {
+    "player_id": 356,
+    "reason": "Poza kadrą na mecz Ligi Mistrzów z powodu spuchniętego kolana."
+   },
+   {
+    "player_id": 165,
+    "reason": "Dopiero wrócił po kontuzji; występ z City niepewny."
+   },
+   {
+    "player_id": 115,
+    "reason": "Zagrożony zawieszeniem: kolejna żółta kartka wykluczy go z następnego meczu."
+   },
+   {
+    "player_id": 566,
+    "reason": "Zagrożony zawieszeniem: kolejna żółta kartka wykluczy go z następnego meczu."
+   }
+  ],
+  "chips": [],
+  "own_plans": "Transfer Palmer -> Gibbs-White już zrobiony, 0 wolnych transferów; kapitan Haaland, wicekapitan Gibbs-White. W GW16 planuje Jackson -> Calvert-Lewin, a w GW17 Mendy -> Van Dijk, z możliwą zmianą planu przy kontuzjach lub zawieszeniach."
+ }
+}

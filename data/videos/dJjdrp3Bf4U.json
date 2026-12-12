@@ -1,0 +1,168 @@
+{
+ "id": "dJjdrp3Bf4U",
+ "channel": "Fantasy PL",
+ "title": "FPL - CPNT - S07E17",
+ "published": "2026-12-10T00:00:00+00:00",
+ "url": "https://www.youtube.com/watch?v=dJjdrp3Bf4U",
+ "insights": {
+  "relevant": true,
+  "gameweek": 15,
+  "summary": "Na GW15 prowadzący wskazują Haalanda jako kapitana numer jeden, przed Bruno Fernandesem i Wirtzem lub Isakiem. Polecają De Cuypera, Isaka (dla mających pieniądze) i Cunhę, a Konsę uważają za pierwszego do sprzedaży z powodu niepewnego składu. Arsenal, Brighton i Tottenham mają wysokie szanse na czyste konta, a wybór tanich obrońców i pomocników jest ograniczony.",
+  "captains": [
+   {
+    "player_id": 411,
+    "reason": "Numer jeden; wskazują go też modele i jeden z prowadzących go wystawia"
+   },
+   {
+    "player_id": 426,
+    "reason": "Numer dwa: Crystal Palace ma bardzo słabą defensywę, choć statystyki słabe"
+   },
+   {
+    "player_id": 366,
+    "reason": "Numer trzy jako alternatywa, razem z Isakiem; Leeds ma solidną obronę"
+   },
+   {
+    "player_id": 379,
+    "reason": "Numer trzy razem z Wirtzem jako alternatywa dla Haalanda"
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 115,
+    "reason": "Dziesięć strzałów, xG 1,5, punkty wiszą w powietrzu; ryzyko kartek i rotacji"
+   },
+   {
+    "player_id": 379,
+    "reason": "Świetne liczby i kalendarz; jedyny sensowny transfer za Jacksona dla mających pieniądze"
+   },
+   {
+    "player_id": 366,
+    "reason": "Kupno wciąż ma sens mimo braku punktów"
+   },
+   {
+    "player_id": 428,
+    "reason": "Gra na dziewiątce, pewny skład i niezbyt drogi; ostrożnie z rotacją w United"
+   },
+   {
+    "player_id": 480,
+    "reason": "Stałe fragmenty, karne, 90 minut; jeden z prowadzących chce go za Barnesa"
+   },
+   {
+    "player_id": 109,
+    "reason": "Pewniak w składzie, świetny kalendarz i więcej czystych kont niż Raya"
+   },
+   {
+    "player_id": 236,
+    "reason": "Tani, a Everton zaraz będzie miał bardzo dobry kalendarz"
+   },
+   {
+    "player_id": 87,
+    "reason": "Tani zamiennik obrońcy z dobrym kalendarzem, choć najlepiej dopiero od GW17"
+   },
+   {
+    "player_id": 40,
+    "reason": "Warto odkupić po meczu z City, przed dobrym kalendarzem Chelsea"
+   },
+   {
+    "player_id": 106,
+    "reason": "Dobry moment na zakup od GW17; wysokie xG, ale cztery żółte kartki"
+   },
+   {
+    "player_id": 223,
+    "reason": "Odważny ruch na mecz z United, później trudniejszy kalendarz"
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 31,
+    "reason": "Brak pewnego miejsca w składzie, pierwszy do sprzedaży"
+   },
+   {
+    "player_id": 166,
+    "reason": "Słaba forma i zwykle tylko 60 minut; można wymienić na Isaka"
+   },
+   {
+    "player_id": 453,
+    "reason": "Po meczu z Ipswich do sprzedania, bo Newcastle czekają trudne mecze"
+   },
+   {
+    "player_id": 112,
+    "reason": "Problem na później: mniej punktów za defensywę, sprzedaż po Konsie"
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 124,
+    "reason": "Stałe fragmenty, karne i dobry kalendarz Brighton, absolutnie nie sprzedawać"
+   },
+   {
+    "player_id": 411,
+    "reason": "Trzeba go mieć, znów regularnie strzela"
+   },
+   {
+    "player_id": 68,
+    "reason": "Punktuje falami, a w kolejnych meczach ma dobrych rywali"
+   },
+   {
+    "player_id": 4,
+    "reason": "Daje czyste konta i może dalej strzelać ze stałych fragmentów"
+   }
+  ],
+  "avoid": [
+   {
+    "player_id": 154,
+    "reason": "Na tę kolejkę bez powodu, by inwestować; lepiej tańszy Rogers lub João Pedro"
+   },
+   {
+    "player_id": 95,
+    "reason": "Duża rotacja w Brentfordzie, niepotrzebne ryzyko"
+   },
+   {
+    "player_id": 94,
+    "reason": "Duża rotacja w Brentfordzie, niepotrzebne ryzyko"
+   },
+   {
+    "player_id": 271,
+    "reason": "Mimo niezłego xG jeden z prowadzących nie daje się przekonać"
+   }
+  ],
+  "news": [
+   {
+    "player_id": 4,
+    "reason": "Saliby brakuje w składzie obok Gabriela w meczu pucharowym"
+   },
+   {
+    "player_id": 418,
+    "reason": "Nieobecny w meczu pucharowym obok Gabriela"
+   },
+   {
+    "player_id": 124,
+    "reason": "Na konferencji padło, że wreszcie musi dostać odpoczynek"
+   },
+   {
+    "player_id": 115,
+    "reason": "Ma cztery żółte kartki i nie odpoczywał, możliwa rotacja"
+   },
+   {
+    "player_id": 106,
+    "reason": "Ma cztery żółte kartki"
+   },
+   {
+    "player_id": 379,
+    "reason": "Odpoczywa w meczu pucharowym w środku tygodnia"
+   },
+   {
+    "player_id": 8,
+    "reason": "Usiadł na ławce w pucharach, prowadzący spodziewa się gry z Bournemouth"
+   },
+   {
+    "player_id": 151,
+    "reason": "Nieobecny, więc ofensywa Arsenalu niejasna"
+   }
+  ],
+  "chips": [
+   "Jeden z prowadzących wciąż trzyma Free Hita i ma w głowie kolejkę 19."
+  ],
+  "own_plans": "Jeden prowadzący raczej kupi De Cuypera za Konsę (ewentualnie zachowa transfer i zagra Rudonim), a po meczu z Ipswich chce wymienić Barnesa na Gibbsa-White'a. Drugi rozważa brak transferu lub zamianę Jacksona na Isaka i da opaskę Haalandowi."
+ }
+}

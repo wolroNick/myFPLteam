@@ -1,0 +1,142 @@
+{
+ "id": "7VDx9SpfoZY",
+ "channel": "Let's Talk FPL",
+ "title": "🚨 Van Dijk update 🚨 Sell Konsa? 🤔 FPL GW15 Final Thoughts 🔥",
+ "published": "2026-12-11T16:00:00+00:00",
+ "url": "https://www.youtube.com/watch?v=7VDx9SpfoZY",
+ "insights": {
+  "relevant": true,
+  "gameweek": 15,
+  "summary": "Van Dijk jest mocno wątpliwy przez problem z kolanem: nie warto go kupować, ale posiadacze mogą go trzymać, mając dobrą ławkę. Autor poleca Gibbs-White'a za Palmera, Rogersa lub Mbeumo, a Konsę uważa za kandydata do sprzedaży po powrocie Saliby. Sam planuje zachować transfer i dać opaskę Haalandowi.",
+  "captains": [
+   {
+    "player_id": 411,
+    "reason": "Autor daje mu opaskę w swojej drużynie, mecz u siebie z Chelsea"
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 480,
+    "reason": "Rzuty karne, pewne minuty, lepsze liczby niż Palmer i Rogers, tańszy"
+   },
+   {
+    "player_id": 106,
+    "reason": "Pewne minuty w święta, dobry wybór, choć grozi zawieszenie za kartki"
+   },
+   {
+    "player_id": 334,
+    "reason": "Dobra opcja w obronie, najlepiej kupić od następnej kolejki"
+   },
+   {
+    "player_id": 566,
+    "reason": "Dobra tania opcja w obronie, najlepiej od następnej kolejki"
+   },
+   {
+    "player_id": 60,
+    "reason": "Alternatywa w obronie Bournemouth do kupienia w następnej kolejce"
+   },
+   {
+    "player_id": 362,
+    "reason": "Bezpieczniejsza opcja w obronie Liverpoolu niż Van Dijk"
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 268,
+    "reason": "Wypada na 4-6 tygodni, zdecydowanie sprzedać"
+   },
+   {
+    "player_id": 336,
+    "reason": "Trzy tygodnie przerwy w gęstym terminarzu świątecznym"
+   },
+   {
+    "player_id": 31,
+    "reason": "Saliba wraca do składu; sprzedać wkrótce, spada cena"
+   },
+   {
+    "player_id": 427,
+    "reason": "Niepewne minuty i Arsenal w GW16; przy darmowym transferze zmienić na Gibbs-White'a"
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 356,
+    "reason": "Może wrócić na GW15 lub 16, nie ma powodu do paniki"
+   },
+   {
+    "player_id": 379,
+    "reason": "Wypoczęty przed Leeds, dobre xG, trzymać na najbliższe trzy kolejki"
+   },
+   {
+    "player_id": 8,
+    "reason": "Powinien zagrać z Bournemouth, choć długofalowo trzeba będzie sprzedać"
+   },
+   {
+    "player_id": 154,
+    "reason": "Rzuty karne i dobry terminarz od GW16, będzie różnicą"
+   }
+  ],
+  "avoid": [
+   {
+    "player_id": 356,
+    "reason": "Uraz kolana i zarządzanie obciążeniem, nie kupować"
+   },
+   {
+    "player_id": 12,
+    "reason": "Wraca po urazie, rotacja i cena 9.4 mln"
+   },
+   {
+    "player_id": 165,
+    "reason": "Wciąż nie trenuje, niepewne minuty po powrocie"
+   }
+  ],
+  "news": [
+   {
+    "player_id": 356,
+    "reason": "Nie trenował, problem z kolanem, decyzja przed meczem"
+   },
+   {
+    "player_id": 268,
+    "reason": "Pauzuje 4-6 tygodni"
+   },
+   {
+    "player_id": 269,
+    "reason": "Pauzuje około 8 tygodni"
+   },
+   {
+    "player_id": 514,
+    "reason": "Dostępny do gry"
+   },
+   {
+    "player_id": 503,
+    "reason": "Zdrowy mimo opuszczonego treningu"
+   },
+   {
+    "player_id": 601,
+    "reason": "Zdrowy mimo opuszczonego treningu"
+   },
+   {
+    "player_id": 336,
+    "reason": "Wypada na trzy tygodnie"
+   },
+   {
+    "player_id": 12,
+    "reason": "Wróci do treningów z zespołem za 7-10 dni"
+   },
+   {
+    "player_id": 165,
+    "reason": "Nadal nie trenuje, może być dostępny na GW16"
+   },
+   {
+    "player_id": 116,
+    "reason": "Blisko powrotu, ale wciąż nieobecny"
+   },
+   {
+    "player_id": 21,
+    "reason": "Wypada do kwietnia"
+   }
+  ],
+  "chips": [],
+  "own_plans": "Ma dwa darmowe transfery i prawie na pewno żadnego nie wykorzysta, choć rozważa Palmera na Gibbs-White'a. Kapitanem będzie Haaland; Palmer i Jacquet zagrają przed Calvert-Lewinem, a na ławce zostaną Calvert-Lewin, Rogers, Konsa i Kinsky."
+ }
+}

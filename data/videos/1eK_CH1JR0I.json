@@ -1,0 +1,199 @@
+{
+ "id": "1eK_CH1JR0I",
+ "channel": "FPL Poland",
+ "title": "VIRGIL Z KONTUZJĄ! CZY CALAFIORI I KONSA ZAGRAJĄ? ZAPOWIEDŹ GW15 | FANTASY PREMIER LEAGUE 26/27",
+ "published": "2026-12-11T00:00:00+00:00",
+ "url": "https://www.youtube.com/watch?v=1eK_CH1JR0I",
+ "insights": {
+  "relevant": true,
+  "gameweek": 15,
+  "summary": "Haaland to najlepszy kapitan na GW15, a w Brighton warto mieć Großa i De Cuypera mimo słabych ostatnich punktów. Pod znakiem zapytania stoi występ Virgila (opuchnięte kolano), a Saliba prawdopodobnie odbierze miejsce Konsie. Od GW16 autor poleca obrońców Bournemouth i Leeds, a sam w GW15 skłania się do zachowania transferu.",
+  "captains": [
+   {
+    "player_id": 411,
+    "reason": "Najbardziej oczywisty wybór, City ma najwyższe prognozowane gole."
+   },
+   {
+    "player_id": 115,
+    "reason": "Różnica: mógł ostatnio dać grube punkty, przyzwoita szansa na czyste konto."
+   },
+   {
+    "player_id": 426,
+    "reason": "Druga różnica na mecz z Crystal Palace."
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 124,
+    "reason": "Najlepsza opcja ofensywy Brighton, świetne statystyki; ma cztery żółte kartki."
+   },
+   {
+    "player_id": 115,
+    "reason": "Świetne statystyki i forma; ma cztery żółte kartki."
+   },
+   {
+    "player_id": 453,
+    "reason": "Pewny skład, 90 minut, karne; dobry moment na zakup."
+   },
+   {
+    "player_id": 480,
+    "reason": "Pewne minuty, karne i stałe fragmenty, dobry kalendarz."
+   },
+   {
+    "player_id": 366,
+    "reason": "Świetna forma, najlepsza opcja ofensywna Liverpoolu."
+   },
+   {
+    "player_id": 346,
+    "reason": "Od GW16 dobry moment na zakup, np. za Jacksona."
+   },
+   {
+    "player_id": 249,
+    "reason": "Tani napastnik do rotacji z Calvert-Lewinem."
+   },
+   {
+    "player_id": 334,
+    "reason": "Od GW16 bardzo dobra opcja z obrony Leeds."
+   },
+   {
+    "player_id": 598,
+    "reason": "Tani obrońca Leeds, dobra opcja od GW16."
+   },
+   {
+    "player_id": 60,
+    "reason": "Od GW16 świetny kalendarz, mocny w punktach za obronę."
+   },
+   {
+    "player_id": 566,
+    "reason": "Od GW16 bardzo dobra opcja z obrony Bournemouth."
+   },
+   {
+    "player_id": 87,
+    "reason": "Tani obrońca Brentford, dobry kalendarz na pięć kolejek."
+   },
+   {
+    "player_id": 6,
+    "reason": "Tańsza od Gabriela opcja z Arsenalu, lekkie ryzyko rotacji."
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 166,
+    "reason": "Po GW15 do sprzedania: niepewne minuty i trudniejszy kalendarz."
+   },
+   {
+    "player_id": 53,
+    "reason": "Po GW15 do sprzedania: niepewne minuty i trudniejszy kalendarz."
+   },
+   {
+    "player_id": 31,
+    "reason": "Prawdopodobnie stracił skład po powrocie Saliby."
+   },
+   {
+    "player_id": 449,
+    "reason": "Po meczu z Ipswich do wymiany."
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 166,
+    "reason": "Na mecz z Coventry warto dać jeszcze ostatnią szansę."
+   },
+   {
+    "player_id": 53,
+    "reason": "Sprzedaż przed meczem z Coventry byłaby zbyt pochopna."
+   },
+   {
+    "player_id": 68,
+    "reason": "Trudny mecz z Arsenalem, potem rewelacyjny kalendarz."
+   },
+   {
+    "player_id": 362,
+    "reason": "Powinien grać w GW15; nie ma potrzeby sprzedawać."
+   },
+   {
+    "player_id": 356,
+    "reason": "Nie sprzedawać w ciemno, czekać na informacje o kolanie."
+   },
+   {
+    "player_id": 112,
+    "reason": "Dobra opcja, groźny przy stałych fragmentach."
+   },
+   {
+    "player_id": 504,
+    "reason": "Warto trzymać, mecze z Evertonem i Ipswich."
+   },
+   {
+    "player_id": 8,
+    "reason": "Prawdopodobnie zagra od początku z Bournemouth, warto zaryzykować."
+   },
+   {
+    "player_id": 40,
+    "reason": "Fajny kalendarz Chelsea; nie warto pochopnie zużywać transferu."
+   },
+   {
+    "player_id": 379,
+    "reason": "Można przetrzymać mimo ryzyka odpoczynku przy natłoku meczów."
+   }
+  ],
+  "avoid": [
+   {
+    "player_id": 356,
+    "reason": "Opuchnięte kolano, duża czerwona lampka."
+   },
+   {
+    "player_id": 362,
+    "reason": "Bez Virgila obrona Liverpoolu wygląda gorzej."
+   },
+   {
+    "player_id": 426,
+    "reason": "Jako transfer drogi, zaraz mecz z Arsenalem."
+   },
+   {
+    "player_id": 15,
+    "reason": "Zmienne minuty i przeciętne statystyki."
+   }
+  ],
+  "news": [
+   {
+    "player_id": 356,
+    "reason": "Opuchnięte kolano; występ z Leeds w GW15 niepewny."
+   },
+   {
+    "player_id": 165,
+    "reason": "Nie trenował na początku tygodnia; powrót na City lub Aston Villę."
+   },
+   {
+    "player_id": 6,
+    "reason": "Zagrał 45 minut z Realem; prawdopodobnie wraca do składu."
+   },
+   {
+    "player_id": 31,
+    "reason": "Zmieniony w przerwie meczu z Realem Madryt."
+   },
+   {
+    "player_id": 8,
+    "reason": "Tylko 24 minuty z ławki w meczu z Realem."
+   },
+   {
+    "player_id": 379,
+    "reason": "Odpoczął w Lidze Mistrzów, zagrał 30 minut z ławki."
+   },
+   {
+    "player_id": 397,
+    "reason": "Wraca po kontuzji, nie zagrał z Barceloną."
+   },
+   {
+    "player_id": 367,
+    "reason": "Wraca po kontuzji, wszedł z ławki z Porto."
+   }
+  ],
+  "chips": [
+   "Free hit w GW15 ma mało przekonujących opcji; autor raczej poczeka, np. na GW18 lub GW19.",
+   "GW19 to ostatnia kolejka na zagranie free hita.",
+   "Szkielet free hita na GW15: Haaland, Gibbs-White, B.Fernandes, Wirtz, Groß, Barnes, Van Hecke, De Cuyper.",
+   "Przy pięciu zawodnikach z czterema żółtymi kartkami i słabym składzie autor zagrałby free hita."
+  ],
+  "own_plans": "Raczej zachowa transfer i nie zagra free hita; kapitanem będzie Haaland, a w składzie wystawi Jacksona, Calvert-Lewina i prawdopodobnie Konsę. W GW16 rozważa zamianę Jacksona na Barry'ego oraz Konsy na Gabriela (lub Hilla, Elvediego albo Ajera)."
+ }
+}

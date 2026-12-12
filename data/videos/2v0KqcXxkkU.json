@@ -1,0 +1,266 @@
+{
+ "id": "2v0KqcXxkkU",
+ "channel": "FPL Poland",
+ "title": "KOGO WARTO KUPIĆ? RANKING ZAWODNIKÓW GW15 | FANTASY PREMIER LEAGUE 26/27",
+ "published": "2026-12-09T00:00:00+00:00",
+ "url": "https://www.youtube.com/watch?v=2v0KqcXxkkU",
+ "insights": {
+  "relevant": true,
+  "gameweek": 15,
+  "summary": "Autor układa ranking zawodników przed GW15: za najlepszego kapitana na najbliższe kolejki uważa Haalanda, a w pomocy wyróżnia Gibbsa-White'a, Szoboszlaia, Großa, Wirtza i Barnesa. W obronie topowe opcje to Gabriel, Virgil i De Cuyper. Z zakupem napastnika sugeruje raczej poczekać kolejkę i dać Jacksonowi jeszcze mecz z Coventry.",
+  "captains": [
+   {
+    "player_id": 411,
+    "reason": "Najlepszy kapitan w najbliższych kolejkach; alternatywy najwyżej w wybranych meczach wyjazdowych."
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 480,
+    "reason": "Topowy zakup: świetne statystyki, pewne minuty, karne i bardzo dobry terminarz."
+   },
+   {
+    "player_id": 368,
+    "reason": "Topowa opcja: pewne minuty, karne, stałe fragmenty i dobry terminarz."
+   },
+   {
+    "player_id": 124,
+    "reason": "Rewelacyjne ostatnie statystyki mimo braku punktów i świetny terminarz."
+   },
+   {
+    "player_id": 366,
+    "reason": "Statystyki niemal jak Gibbs-White i lepsi partnerzy; bardzo dobra opcja."
+   },
+   {
+    "player_id": 453,
+    "reason": "Pewny skład i minuty, prawdopodobnie karne, dużo okazji."
+   },
+   {
+    "player_id": 4,
+    "reason": "Najpewniejsza opcja z obrony Arsenalu, fajny terminarz i atut ofensywny."
+   },
+   {
+    "player_id": 356,
+    "reason": "Topowa opcja w obronie, dobry moment na zakup."
+   },
+   {
+    "player_id": 115,
+    "reason": "Wybitne statystyki ofensywne i tańszy niż Gabriel czy Virgil."
+   },
+   {
+    "player_id": 504,
+    "reason": "Groźny przy stałych fragmentach, dobre dwa najbliższe mecze."
+   },
+   {
+    "player_id": 362,
+    "reason": "Tańsza opcja z Liverpoolu, dwa mecze u siebie i dobry terminarz."
+   },
+   {
+    "player_id": 87,
+    "reason": "Tani, solidny, groźny przy stałych fragmentach i ma dobry mecz."
+   },
+   {
+    "player_id": 106,
+    "reason": "Ciekawa opcja z dobrym terminarzem, choć ryzyko zawieszenia za kartki."
+   },
+   {
+    "player_id": 183,
+    "reason": "Najlepsza opcja na ósmy ofensywny slot jako piąty pomocnik."
+   },
+   {
+    "player_id": 290,
+    "reason": "Bardzo dobry najtańszy grający pomocnik za 4,5."
+   },
+   {
+    "player_id": 613,
+    "reason": "Tani grający pomocnik, niezły pod punkty za obronę."
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 627,
+    "reason": "Zawieszenie i kolejne żółte kartki; dobry moment na zmianę."
+   },
+   {
+    "player_id": 400,
+    "reason": "Był na ławce, powrót Semenyo oznacza rotację."
+   },
+   {
+    "player_id": 78,
+    "reason": "Będzie rotował z Kluivertem, teraz trudny mecz z Arsenalem."
+   },
+   {
+    "player_id": 268,
+    "reason": "Kontuzja, prawdopodobnie wypada do stycznia."
+   },
+   {
+    "player_id": 8,
+    "reason": "Trudno przewidzieć, kiedy zagra; są tańsze i pewniejsze opcje."
+   },
+   {
+    "player_id": 31,
+    "reason": "Przetrzymać jeszcze na GW15, potem sprzedać z powodu rotacji."
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 166,
+    "reason": "Dać jeszcze jedną szansę w meczu z Coventry mimo słabej formy."
+   },
+   {
+    "player_id": 379,
+    "reason": "Trzymać, ale teraz nie kupować; zmęczony i seria blanków."
+   },
+   {
+    "player_id": 68,
+    "reason": "Nadal topowa opcja; z zakupem poczekać kolejkę z powodu kartek."
+   },
+   {
+    "player_id": 60,
+    "reason": "Świetny długoterminowo i pod punkty za obronę; kupować od GW16."
+   },
+   {
+    "player_id": 154,
+    "reason": "Pokazał oznaki formy; nie trzeba sprzedawać za wszelką cenę."
+   },
+   {
+    "player_id": 426,
+    "reason": "Nie sprzedawać; z zakupem lepiej poczekać przez trudne mecze."
+   },
+   {
+    "player_id": 40,
+    "reason": "Gra niemal zawsze po 90 minut, zaraz dobry terminarz."
+   },
+   {
+    "player_id": 428,
+    "reason": "Przetrzymać na Crystal Palace, ale nie kupować."
+   },
+   {
+    "player_id": 427,
+    "reason": "Przetrzymać na Crystal Palace, ale nie kupować."
+   },
+   {
+    "player_id": 236,
+    "reason": "Gra praktycznie wszystko, dobry zawodnik na grudzień."
+   },
+   {
+    "player_id": 15,
+    "reason": "Niezłe statystyki, a Arsenal zaraz wchodzi w dobry terminarz."
+   },
+   {
+    "player_id": 13,
+    "reason": "Spokojnie można trzymać, nic się nie zmieniło."
+   },
+   {
+    "player_id": 334,
+    "reason": "Nadal super, tylko nie kupować przed wyjazdem na Liverpool."
+   },
+   {
+    "player_id": 112,
+    "reason": "Przetrzymać i rotować; zaraz znów fajny terminarz."
+   },
+   {
+    "player_id": 566,
+    "reason": "Fajna opcja; z zakupem poczekać przez kartki i mecz z Arsenalem."
+   },
+   {
+    "player_id": 109,
+    "reason": "Punktuje rewelacyjnie, nie ma sensu dopłacać do Rayi."
+   },
+   {
+    "player_id": 496,
+    "reason": "Dobry do rotacji; nie warto zużywać transferu na bramkarza."
+   }
+  ],
+  "avoid": [
+   {
+    "player_id": 6,
+    "reason": "W grudniu prawdopodobna rotacja, nie zagra każdego meczu."
+   },
+   {
+    "player_id": 223,
+    "reason": "Minuty mogą być ograniczone, brak zaufania do Crystal Palace."
+   },
+   {
+    "player_id": 170,
+    "reason": "Po powrocie João Pedro może stracić skład."
+   },
+   {
+    "player_id": 271,
+    "reason": "Ryzyko rotacji mimo ostatnich punktów."
+   },
+   {
+    "player_id": 464,
+    "reason": "Napastnik, którego autor każe unikać."
+   },
+   {
+    "player_id": 397,
+    "reason": "Na razie do obserwacji; nie kupowałby go."
+   },
+   {
+    "player_id": 155,
+    "reason": "Nadal będzie rotował."
+   },
+   {
+    "player_id": 95,
+    "reason": "Brentford mocno rotuje ofensywą; są lepsze opcje."
+   },
+   {
+    "player_id": 336,
+    "reason": "Drobny uraz i słabe minuty."
+   },
+   {
+    "player_id": 499,
+    "reason": "Rotuje, nie ma pewnego składu na grudzień."
+   },
+   {
+    "player_id": 579,
+    "reason": "Ma cztery żółte kartki."
+   },
+   {
+    "player_id": 358,
+    "reason": "Będzie rotował, nie jest topową opcją z Liverpoolu."
+   }
+  ],
+  "news": [
+   {
+    "player_id": 135,
+    "reason": "Wrócił do treningów z drużyną."
+   },
+   {
+    "player_id": 165,
+    "reason": "Nie trenował; powrót prawdopodobniej dopiero na Aston Villę."
+   },
+   {
+    "player_id": 268,
+    "reason": "Kontuzja, prawdopodobnie przerwa do stycznia."
+   },
+   {
+    "player_id": 106,
+    "reason": "Ma cztery żółte kartki, grozi mu zawieszenie."
+   },
+   {
+    "player_id": 68,
+    "reason": "Ma cztery żółte kartki, grozi mu zawieszenie."
+   },
+   {
+    "player_id": 124,
+    "reason": "Ma cztery żółte kartki."
+   },
+   {
+    "player_id": 115,
+    "reason": "Ma cztery żółte kartki."
+   },
+   {
+    "player_id": 249,
+    "reason": "Gra z problemem barku, możliwa późniejsza operacja."
+   },
+   {
+    "player_id": 627,
+    "reason": "Zawieszony po czerwonej kartce."
+   }
+  ],
+  "chips": [],
+  "own_plans": "Autor ma w składzie Wirtza i Gibbsa-White'a. Gdyby potrzebował obrońcy w tej kolejce, rozważa Vuskovicia."
+ }
+}

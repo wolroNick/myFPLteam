@@ -1,0 +1,158 @@
+{
+ "id": "j4BsXfIVT-M",
+ "channel": "Angielskie Espresso",
+ "title": "FREE HIT GW15! CO Z JACKSONEM? | DYLEMATY PRZED GW15  Hot or Not? 2026/27",
+ "published": "2026-12-10T00:00:00+00:00",
+ "url": "https://www.youtube.com/watch?v=j4BsXfIVT-M",
+ "insights": {
+  "relevant": true,
+  "gameweek": 15,
+  "summary": "Autor uważa GW15 za dobry moment na Free Hita (i słaby na dziką kartę, lepiej GW16 lub GW17). Za najlepszy transfer uznaje Gibbs-White'a, poleca też Barnesa i Wirtza; na opaskę broni się Haaland, a ciekawą różnicą jest Barnes. Studzi entuzjazm wobec drogiego Gabriela i kupowania piłkarzy United zwykłym transferem.",
+  "captains": [
+   {
+    "player_id": 411,
+    "reason": "W tej kolejce opaska na niego się broni, choć Chelsea bywa trudna"
+   },
+   {
+    "player_id": 453,
+    "reason": "Ciekawa różnica: forma, świetny mecz z Ipswich, karne, pewne minuty"
+   },
+   {
+    "player_id": 426,
+    "reason": "Crystal Palace dramatycznie broni, zwłaszcza stałe fragmenty"
+   },
+   {
+    "player_id": 115,
+    "reason": "Jedna z opcji: duży potencjał mimo ostatniej nieskuteczności"
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 480,
+    "reason": "Najlepszy transfer: stałe fragmenty, świetny terminarz, pewne minuty, forma"
+   },
+   {
+    "player_id": 366,
+    "reason": "W dobrej formie i punktuje, wciąż polecany transfer"
+   },
+   {
+    "player_id": 453,
+    "reason": "Forma, pewne minuty, karne; dobry zamiennik Manzambiego, must have na FH"
+   },
+   {
+    "player_id": 115,
+    "reason": "Must have na Free Hicie, bardzo dużo strzela"
+   },
+   {
+    "player_id": 183,
+    "reason": "Tani, na karnych, pewne minuty, mnóstwo punktów od GW6"
+   },
+   {
+    "player_id": 472,
+    "reason": "Na Free Hit: dużo strzałów i regularne punkty za defensywę"
+   },
+   {
+    "player_id": 572,
+    "reason": "Na Free Hit: ciekawa różnica, bardzo dużo broni"
+   },
+   {
+    "player_id": 223,
+    "reason": "Na Free Hit: w formie, dobry mecz z United"
+   },
+   {
+    "player_id": 106,
+    "reason": "Na Free Hit: karne i dobry mecz; zwykłym transferem nie, ma 4 kartki"
+   },
+   {
+    "player_id": 515,
+    "reason": "Ciekawa różnica na Free Hit, odmienił grę Spurs"
+   },
+   {
+    "player_id": 499,
+    "reason": "Różnica na Free Hit: oddaje bardzo dużo strzałów, choć mało celnych"
+   }
+  ],
+  "sell": [],
+  "keep": [
+   {
+    "player_id": 166,
+    "reason": "Kandydat do sprzedaży, ale brak zamiennika; zostawić na tę kolejkę"
+   },
+   {
+    "player_id": 379,
+    "reason": "Forma słabsza, ale powinien zagrać, a w ataku brak zamienników"
+   },
+   {
+    "player_id": 40,
+    "reason": "Przytrzymać, bo Chelsea wchodzi w bardzo dobry terminarz"
+   },
+   {
+    "player_id": 1,
+    "reason": "Jeśli przetrzymany, teraz trzymać, terminarz się poprawia"
+   },
+   {
+    "player_id": 4,
+    "reason": "Kto go przetrzymał, powinien już trzymać ze względu na terminarz"
+   }
+  ],
+  "avoid": [
+   {
+    "player_id": 4,
+    "reason": "Za drogi, za mało punktów za defensywę, Arsenal w słabszej formie"
+   },
+   {
+    "player_id": 426,
+    "reason": "Nie kupować zwykłym transferem, forma United niepewna; na Free Hit owszem"
+   },
+   {
+    "player_id": 346,
+    "reason": "W formie, ale trudny wyjazd na Liverpool; lepiej od GW16"
+   },
+   {
+    "player_id": 8,
+    "reason": "Ciągła rotacja, jest wielu lepszych obrońców"
+   },
+   {
+    "player_id": 31,
+    "reason": "Rotacja, zmieniony w przerwie meczu Ligi Mistrzów"
+   },
+   {
+    "player_id": 124,
+    "reason": "Na Free Hit zbyt bezpieczna opcja, Brighton nie strzela"
+   }
+  ],
+  "news": [
+   {
+    "player_id": 639,
+    "reason": "Pauzuje w GW15 za kartki"
+   },
+   {
+    "player_id": 257,
+    "reason": "Pauzuje w GW15 za kartki"
+   },
+   {
+    "player_id": 372,
+    "reason": "Pauzuje w GW15 za kartki"
+   },
+   {
+    "player_id": 486,
+    "reason": "Kontuzjowany do końca grudnia, stałe fragmenty przejął Gibbs-White"
+   },
+   {
+    "player_id": 106,
+    "reason": "Ma na koncie cztery żółte kartki"
+   },
+   {
+    "player_id": 31,
+    "reason": "Zmieniony w przerwie meczu Ligi Mistrzów"
+   }
+  ],
+  "chips": [
+   "Free Hit: GW15 to dobre okno (można ominąć Chelsea-City, Arsenal-Bournemouth, Liverpool-Leeds); dobre też GW16 i GW19.",
+   "Dzika karta: nie w GW15, najlepiej w GW16 lub GW17; ostatnia okazja na pierwszą to GW19.",
+   "Triple Captain: najlepsze okazje minęły; zostają GW16 (Haaland z Hull) lub GW19, jeśli ktoś z Arsenalu lub Liverpoolu złapie formę.",
+   "Bench Boost: kto go jeszcze ma, niech zagra w GW15 lub GW16, zanim zacznie się duża rotacja."
+  ],
+  "own_plans": "Gra Free Hita w GW15: m.in. Verbruggen, De Cuyper, Murillo zamiast Gabriela, Barnes, Gibbs-White, Rudoni, B.Fernandes, Mateta i Thiago; rozważa Porro za Van Hecke oraz Wirtza lub Maddisona. Dziką kartę planuje na GW17."
+ }
+}

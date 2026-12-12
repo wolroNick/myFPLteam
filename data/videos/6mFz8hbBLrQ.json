@@ -1,0 +1,125 @@
+{
+ "id": "6mFz8hbBLrQ",
+ "channel": "FPL Mate",
+ "title": "FPL GW15 Team Selection: Transfers & Bench Decisions ✅ | Strategy & Captain",
+ "published": "2026-12-11T00:00:00+00:00",
+ "url": "https://www.youtube.com/watch?v=6mFz8hbBLrQ",
+ "insights": {
+  "relevant": true,
+  "gameweek": 15,
+  "summary": "Autor planuje zachować darmowy transfer w GW15 i dać opaskę Haalandowi (wicekapitan Barnes). W GW16 chce dwóch ruchów: Jackson na Thiago i Mbeumo na Gibbs-White'a. Broni trzymania Großa, Jacksona i Rogersa oraz stawia na defensywy Arsenalu i Brighton.",
+  "captains": [
+   {
+    "player_id": 411,
+    "reason": "Oczywisty wybór: City u siebie z Chelsea, najwyższe prognozy goli, forma wróciła"
+   },
+   {
+    "player_id": 453,
+    "reason": "Wicekapitan: najwięcej strzałów w Newcastle, mecz z Ipswich"
+   },
+   {
+    "player_id": 115,
+    "reason": "Różnicowa opcja: z Evertonem wysokie szanse na czyste konto i gole"
+   },
+   {
+    "player_id": 426,
+    "reason": "Warto rozważyć, jeśli jest już w składzie"
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 106,
+    "reason": "Świetny terminarz od GW16, pełne 90 minut i karne"
+   },
+   {
+    "player_id": 480,
+    "reason": "Pewne minuty, stałe fragmenty i karne; dobry terminarz od GW16"
+   },
+   {
+    "player_id": 346,
+    "reason": "Można kupić na GW15: Liverpool osłabiony w środku pola i obronie"
+   },
+   {
+    "player_id": 362,
+    "reason": "Możliwa opcja od GW17 dzięki świetnemu terminarzowi Liverpoolu"
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 166,
+    "reason": "Wymiana na Thiago dopiero w GW16, gdy terminarz słabnie (Chelsea)"
+   },
+   {
+    "player_id": 427,
+    "reason": "Wymiana na Gibbs-White'a w GW16, przed wyjazdem na Arsenal"
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 124,
+    "reason": "Mimo serii bez punktów świetne statystyki, karne i łatwiejsze mecze"
+   },
+   {
+    "player_id": 166,
+    "reason": "Na GW15 mecz z Coventry, dłuższe przerwy powinny dać więcej minut"
+   },
+   {
+    "player_id": 427,
+    "reason": "Na GW15 pewniejsze minuty, Crystal Palace traci dużo bramek"
+   },
+   {
+    "player_id": 40,
+    "reason": "Pewne 90 minut, najlepsze liczby w Chelsea i świetny nadchodzący terminarz"
+   },
+   {
+    "player_id": 453,
+    "reason": "Karne, najwięcej strzałów i przyjemny mecz z Ipswich"
+   },
+   {
+    "player_id": 366,
+    "reason": "Niesamowita forma, można mu zaufać mimo meczu z Leeds"
+   },
+   {
+    "player_id": 115,
+    "reason": "Świetne statystyki ofensywne i korzystne dwa najbliższe mecze"
+   }
+  ],
+  "avoid": [],
+  "news": [
+   {
+    "player_id": 356,
+    "reason": "Uraz kolana; według źródeł autora występ w GW15 mało prawdopodobny"
+   },
+   {
+    "player_id": 372,
+    "reason": "Pauzuje w GW15"
+   },
+   {
+    "player_id": 8,
+    "reason": "Nie wyszedł w Lidze Mistrzów; autor spodziewa się go w składzie w GW15"
+   },
+   {
+    "player_id": 6,
+    "reason": "Autor spodziewa się, że zagra w GW15 zamiast Konsy"
+   },
+   {
+    "player_id": 115,
+    "reason": "Jedna żółta kartka od zawieszenia na GW16"
+   },
+   {
+    "player_id": 566,
+    "reason": "Jedna żółta kartka od zawieszenia na GW16"
+   },
+   {
+    "player_id": 124,
+    "reason": "Jedna żółta kartka od zawieszenia na GW16"
+   },
+   {
+    "player_id": 106,
+    "reason": "Kartka w GW15 może oznaczać zawieszenie"
+   }
+  ],
+  "chips": [],
+  "own_plans": "W GW15 bez transferów (1 darmowy, 1,7 mln w banku), kapitan Haaland, wicekapitan Barnes, w składzie Calvert-Lewin, Rogers na ławce. W GW16 planuje Jackson na Thiago i Mbeumo na Gibbs-White'a, później ewentualnie Calafiori na Jacqueta i gromadzenie transferów."
+ }
+}
