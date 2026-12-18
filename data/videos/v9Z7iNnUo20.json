@@ -1,0 +1,99 @@
+{
+ "id": "v9Z7iNnUo20",
+ "channel": "FPL Harry",
+ "title": "MY FPL GW13 TEAM SELECTION 📝 SELL PALMER BEFORE CRY (H)? 🥶 | Fantasy Premier League 2026/27",
+ "published": "2026-11-29T18:42:13+00:00",
+ "url": "https://www.youtube.com/watch?v=v9Z7iNnUo20",
+ "insights": {
+  "relevant": true,
+  "gameweek": 13,
+  "summary": "Autor analizuje skład na 13. kolejkę i rozważa sprzedaż Cole'a Palmera (słaba forma, wysoka cena) oraz zachowanie Morgana Rogersa, którego terminarz Chelsea od 16. kolejki uważa za dobry. Głównym kierunkiem transferowym jest Liverpool: Florian Wirtz, Dominik Szoboszlai i Jeremy Jacquet, a van Dijk wg danych nie jest wart ceny. Termin zmian mija we wtorek, a autor prawdopodobnie zachowa transfer na przyszły tydzień.",
+  "captains": [],
+  "buy": [
+   {
+    "player_id": 366,
+    "reason": "Lepszy od Szoboszlaia w xGI, dużych szansach i punktach FPL"
+   },
+   {
+    "player_id": 368,
+    "reason": "Priorytet transferowy; terminarz Liverpoolu bardzo dobry"
+   },
+   {
+    "player_id": 362,
+    "reason": "Zamiast van Dijka; podobna defensywa, niższa cena"
+   },
+   {
+    "player_id": 379,
+    "reason": "Dane ofensywne bardzo mocne, ale niepewny start z Sunderlandem"
+   },
+   {
+    "player_id": 480,
+    "reason": "Korzystny terminarz w okresie świątecznym; wykonuje rzuty karne"
+   },
+   {
+    "player_id": 544,
+    "reason": "Zamiennik Callejóna; autor woli to niż wydatek na van Dijka"
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 154,
+    "reason": "Za drogi, słabe dane i ocena wizualna; można sprzedać"
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 40,
+    "reason": "Terminarz Chelsea od 16. kolejki dobry; nie warto sprzedawać"
+   },
+   {
+    "player_id": 346,
+    "reason": "Najmniej martwiłby się o jego ławkę; kapitan w 12. kolejce"
+   },
+   {
+    "player_id": 124,
+    "reason": "Słabsze ostatnio punkty, ale stałe fragmenty i karne"
+   }
+  ],
+  "avoid": [
+   {
+    "player_id": 356,
+    "reason": "Mało strzałów i wielkich szans; nie warty tych pieniędzy"
+   }
+  ],
+  "news": [
+   {
+    "player_id": 1,
+    "reason": "Wrócił do składu Arsenalu, zachował czyste konto"
+   },
+   {
+    "player_id": 9,
+    "reason": "Spora szansa na start w miejsce rotowanych obrońców Arsenalu"
+   },
+   {
+    "player_id": 68,
+    "reason": "Miał 4 żółte kartki, nie dostał kartki w weekend"
+   },
+   {
+    "player_id": 566,
+    "reason": "Miał 4 żółte kartki, nie dostał kartki w weekend"
+   },
+   {
+    "player_id": 124,
+    "reason": "Miał 4 żółte kartki, nie dostał kartki w weekend"
+   },
+   {
+    "player_id": 165,
+    "reason": "Powraca do gry po przerwie"
+   },
+   {
+    "player_id": 104,
+    "reason": "Wraca do składu; autor zakłada częste granie w świętach"
+   }
+  ],
+  "chips": [
+   "Darmowe trafienie (free hit): autor prawdopodobnie nie użyje go w 13. kolejce, plan na 15. kolejkę"
+  ],
+  "own_plans": "Autor zostawia Palmera na mecz z Crystal Palace, zachowuje transfer i rozważa Palmer na Wirtza oraz Slater na Gibbs-White'a. Rogers zostaje, Calvert-Lewin w składzie, kapitanem Haaland, z Jacksonem i Rodonim w składzie."
+ }
+}

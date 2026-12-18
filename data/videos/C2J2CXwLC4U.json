@@ -1,0 +1,214 @@
+{
+ "id": "C2J2CXwLC4U",
+ "channel": "FPL Poland",
+ "title": "BRUNO CHORY, RAYA NIEPEWNY. KOGO KUPIĆ? DEADLINE STREAM GW12 | FANTASY PREMIER LEAGUE 26/27",
+ "published": "2026-11-27T18:57:50+00:00",
+ "url": "https://www.youtube.com/watch?v=C2J2CXwLC4U",
+ "insights": {
+  "relevant": true,
+  "gameweek": 12,
+  "summary": "Przed deadline GW12 autor przechodzi przez prognozowane składy i gole drużyn, najmocniej polecając Calverta-Lewina i Isaka jako kapitanów oraz Wirtza do zakupu. Odradza minusowe transfery za bramkarza, planuje free hita w GW14 i sprzedaż Mbeumo na rzecz Wirtza.",
+  "captains": [
+   {
+    "player_id": 346,
+    "reason": "Autor nazywa go super kapitanem; dobre prognozy goli Evertonu"
+   },
+   {
+    "player_id": 379,
+    "reason": "Wolałby Isaka od Grossa; Liverpool w top 3 prognozowanych goli"
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 366,
+    "reason": "W świetnej formie, centralna rola w Liverpoolu; autor sam go kupił"
+   },
+   {
+    "player_id": 124,
+    "reason": "Brighton na 1. miejscu prognozowanych goli; bardzo fajna opcja"
+   },
+   {
+    "player_id": 115,
+    "reason": "Brighton ma super opcje; długoterminowo bardzo dobry wybór"
+   },
+   {
+    "player_id": 109,
+    "reason": "Długoterminowo fajna opcja w bramce obok Trafforda"
+   },
+   {
+    "player_id": 385,
+    "reason": "Fajny bramkarz do kupienia, dobry kalendarz Leeds"
+   },
+   {
+    "player_id": 496,
+    "reason": "Tottenham ma większe szanse na czyste konto niż Arsenal"
+   },
+   {
+    "player_id": 334,
+    "reason": "Super obrońca Leeds, wysoki potencjał punktowy"
+   },
+   {
+    "player_id": 332,
+    "reason": "Dobra opcja obronna za około 4,5 mln"
+   },
+   {
+    "player_id": 330,
+    "reason": "Ma potencjał ofensywny, nieco droższy od Justina"
+   },
+   {
+    "player_id": 112,
+    "reason": "Dobry kalendarz na najbliższe kolejki, regularnie punktuje"
+   },
+   {
+    "player_id": 504,
+    "reason": "Długoterminowo super opcja w obronie Brighton"
+   },
+   {
+    "player_id": 8,
+    "reason": "Najpewniejszy obrońca Arsenalu, zwykle powyżej 70 minut"
+   },
+   {
+    "player_id": 362,
+    "reason": "Zdolny do grania pięciu meczów z rzędu; bardzo fajna opcja w obronie"
+   },
+   {
+    "player_id": 356,
+    "reason": "Bardzo fajna opcja w obronie Liverpoolu"
+   },
+   {
+    "player_id": 127,
+    "reason": "Wypoczęty po resztach, Brighton ma potencjał na punkty"
+   },
+   {
+    "player_id": 183,
+    "reason": "Dobra opcja w pomocy, Coventry ma spoko mecz"
+   },
+   {
+    "player_id": 166,
+    "reason": "Super, nadal można go kupić; dobre najbliższe cztery mecze"
+   },
+   {
+    "player_id": 480,
+    "reason": "Bardzo spoko zawodnik, Forest ma kłopoty w obronie"
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 427,
+    "reason": "Autor sprzedał go; gra z boku, Wirtz wybrany zamiast niego"
+   },
+   {
+    "player_id": 526,
+    "reason": "Długoterminowo problem, autor sugeruje sprzedaż"
+   },
+   {
+    "player_id": 399,
+    "reason": "Autor radzi sprzedać przed mecz z City, ma mało pewnych minut"
+   },
+   {
+    "player_id": 155,
+    "reason": "Autor radzi sprzedać; Manchester City w trudnej formie"
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 154,
+    "reason": "Pewniak do gry, ma karne; autor gra nim na pewno"
+   },
+   {
+    "player_id": 40,
+    "reason": "Pewniak do gry, dopóki zdrowy"
+   },
+   {
+    "player_id": 411,
+    "reason": "Ma karne; autor uważa opcję z Halandem za bezpieczniejszą"
+   },
+   {
+    "player_id": 53,
+    "reason": "Dobry mecz z Ipswich; autor radzi dać mu jeszcze szansę"
+   },
+   {
+    "player_id": 400,
+    "reason": "Autor radzi trzymać jeszcze jeden mecz, dobre dryblingi"
+   },
+   {
+    "player_id": 237,
+    "reason": "Autor radzi trzymać jeszcze jeden mecz"
+   },
+   {
+    "player_id": 566,
+    "reason": "Super pod defensywne punkty; ma cztery żółte kartki"
+   },
+   {
+    "player_id": 68,
+    "reason": "Bardzo dobre statystyki i stałe fragmenty; cztery żółte kartki"
+   }
+  ],
+  "avoid": [
+   {
+    "player_id": 336,
+    "reason": "Autor odradza; rotacja na pozycji i trudne mecze"
+   },
+   {
+    "player_id": 350,
+    "reason": "Autor nie poleca go w tej kolejce"
+   },
+   {
+    "player_id": 579,
+    "reason": "Autor nie poleca go w tej kolejce"
+   },
+   {
+    "player_id": 369,
+    "reason": "Autor nie poleca go w tej kolejce"
+   },
+   {
+    "player_id": 627,
+    "reason": "Autor nie poleca go w tej kolejce"
+   }
+  ],
+  "news": [
+   {
+    "player_id": 1,
+    "reason": "Po kontuzji; Arteta nie potwierdził, szansa około 50 na 50"
+   },
+   {
+    "player_id": 426,
+    "reason": "Choroba, nie trenował; autor sądzi, że zagra"
+   },
+   {
+    "player_id": 116,
+    "reason": "Kontuzja; wraca około 20 grudnia"
+   },
+   {
+    "player_id": 367,
+    "reason": "Uraz mięśniowy, wypada na 2-3 tygodnie"
+   },
+   {
+    "player_id": 397,
+    "reason": "Blisko powrotu, może wrócić w przyszłym tygodniu"
+   },
+   {
+    "player_id": 415,
+    "reason": "Zawieszony przed meczem z Hull"
+   },
+   {
+    "player_id": 211,
+    "reason": "Zawieszony przed meczem z Hull"
+   },
+   {
+    "player_id": 229,
+    "reason": "Zawieszony przed meczem z Liverpoolem"
+   },
+   {
+    "player_id": 403,
+    "reason": "Wypada na kilka tygodni"
+   }
+  ],
+  "chips": [
+   "Free hit planowany przez autora w GW14, bo tam najlepsze fiksy",
+   "Dzika karta warta rozważenia w GW16, wiele drużyn ma dobre mecze",
+   "Bench boost w GW12 odradzany, bo kilku zawodników jest niepewnych"
+  ],
+  "own_plans": "Kupił Kińskiego jako zapasowego bramkarza i Wirtza zamiast Mbeumo; planuje free hita w GW14 i chce zachować jeden darmowy transfer na następną kolejkę."
+ }
+}

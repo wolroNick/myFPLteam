@@ -1,0 +1,156 @@
+{
+ "id": "9wne9vDdFe4",
+ "channel": "FPL Harry",
+ "title": "FPL GW15 COMPLETE GUIDE ⁉️ SELL OR KEEP ROGERS 🔵 GABRIEL FOR £8.2m? | Fantasy Premier League 2026/27",
+ "published": "2026-12-11T16:00:00+00:00",
+ "url": "https://www.youtube.com/watch?v=9wne9vDdFe4",
+ "insights": {
+  "relevant": true,
+  "gameweek": 15,
+  "summary": "Przewodnik na GW15: jedynymi pomocnikami wartymi kupna są Wirtz i Gibbs-White, ale autor radzi nie pozbywać się ostatniego zawodnika Chelsea przed dobrym terminarzem od GW16. Na kapitana Haaland, z alternatywami w postaci B.Fernandesa i De Cuypera. Free hit warto rozważyć dopiero przy trzech zawodnikach, których nie chce się wystawiać.",
+  "captains": [
+   {
+    "player_id": 411,
+    "reason": "Oczywisty, najbezpieczniejszy wybór, najwyższe przewidywane punkty; u siebie z Chelsea"
+   },
+   {
+    "player_id": 426,
+    "reason": "Wyjazd z Crystal Palace, ciekawa alternatywa dla Haalanda"
+   },
+   {
+    "player_id": 115,
+    "reason": "U siebie z Evertonem, różnicowa opcja, odpoczywał w środku tygodnia"
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 366,
+    "reason": "Świetna forma, duże zagrożenie z gry, dobry terminarz Liverpoolu"
+   },
+   {
+    "player_id": 480,
+    "reason": "Rzuty karne, stałe fragmenty, pełne minuty, dobra cena"
+   },
+   {
+    "player_id": 4,
+    "reason": "Korzystny terminarz Arsenalu, jeśli pozwala na to struktura składu"
+   },
+   {
+    "player_id": 1,
+    "reason": "Numer jeden w bramce, długoterminowa ekspozycja na obronę Arsenalu"
+   },
+   {
+    "player_id": 109,
+    "reason": "Obiecujący terminarz na 5-6 kolejek, dobry do stałego wystawiania"
+   },
+   {
+    "player_id": 115,
+    "reason": "Duża wartość obrony Brighton, mecze z Evertonem i Ipswich"
+   },
+   {
+    "player_id": 504,
+    "reason": "Duża wartość obrony Brighton, mecze z Evertonem i Ipswich"
+   },
+   {
+    "player_id": 362,
+    "reason": "Tani obrońca Liverpoolu, mecz u siebie z Leeds"
+   },
+   {
+    "player_id": 249,
+    "reason": "Tańsza i bardziej opłacalna alternatywa dla Isaka"
+   },
+   {
+    "player_id": 95,
+    "reason": "Różnicowy wybór pod długoterminowy terminarz Brentford, choć niepewne minuty"
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 154,
+    "reason": "Jeśli sprzedawać gracza Chelsea, to najpierw jego, ze względu na cenę"
+   },
+   {
+    "player_id": 31,
+    "reason": "Raczej nie zagra od początku; warto rozważyć wymianę na tańszego obrońcę"
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 40,
+    "reason": "Terminarz Chelsea od GW16 świetny; nie sprzedawać ostatniego gracza Chelsea"
+   },
+   {
+    "player_id": 154,
+    "reason": "Nie sprzedawać jednocześnie z Rogersem; dobry terminarz od GW16"
+   },
+   {
+    "player_id": 166,
+    "reason": "Gra z Coventry; nie zamieniać jeszcze na Thiago ani Calvert-Lewina"
+   },
+   {
+    "player_id": 356,
+    "reason": "Mimo wątpliwości co do występu długoterminowo nadal dobry"
+   },
+   {
+    "player_id": 379,
+    "reason": "Można trzymać, choć teraz nie warto go kupować"
+   }
+  ],
+  "avoid": [
+   {
+    "player_id": 379,
+    "reason": "Drogi, słaba ostatnio forma, niepewne minuty w okresie świątecznym"
+   },
+   {
+    "player_id": 426,
+    "reason": "Autor nie jest entuzjastą kupna, ewentualnie na free hit"
+   },
+   {
+    "player_id": 165,
+    "reason": "Wraca po urazie, raczej nie zagra wszystkich meczów od początku"
+   }
+  ],
+  "news": [
+   {
+    "player_id": 165,
+    "reason": "Alonso: powinien wrócić do treningów w przyszłym tygodniu, może na Aston Villę"
+   },
+   {
+    "player_id": 356,
+    "reason": "Występ z Leeds pod znakiem zapytania, autor raczej się go nie spodziewa"
+   },
+   {
+    "player_id": 94,
+    "reason": "Występ pod znakiem zapytania, jest szansa, że zagra"
+   },
+   {
+    "player_id": 124,
+    "reason": "Cztery żółte kartki, grozi zawieszenie"
+   },
+   {
+    "player_id": 566,
+    "reason": "Cztery żółte kartki, grozi zawieszenie"
+   },
+   {
+    "player_id": 68,
+    "reason": "Cztery żółte kartki, grozi zawieszenie; wyjazd do Arsenalu"
+   },
+   {
+    "player_id": 115,
+    "reason": "Cztery żółte kartki, grozi zawieszenie"
+   },
+   {
+    "player_id": 106,
+    "reason": "Cztery żółte kartki, grozi zawieszenie"
+   }
+  ],
+  "chips": [
+   "Wildcard: nie w GW15; najlepsze okazje to GW16 lub GW19.",
+   "Przy obu chipach dobrze wygląda free hit w GW15 i wildcard w GW16 (lub później).",
+   "Free hit w GW15 warto rozważyć przy trzech zawodnikach, których nie chce się wystawiać.",
+   "Free hit można też zachować na okres zawieszeń za żółte kartki.",
+   "Triple captain: nie w GW15; w GW16 bezpieczną opcją jest Haaland u siebie z Hull."
+  ],
+  "own_plans": "Nie używa free hita w GW15, kapitanem Haaland, wicekapitanem De Cuyper. Przenosi transfer na kolejny tydzień, a w GW16 prawdopodobnie wymieni Jacksona na Barry'ego, Evanilsona lub Thiago."
+ }
+}

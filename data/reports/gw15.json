@@ -1,0 +1,4238 @@
+{
+ "gw": 15,
+ "deadline": "2026-12-12T13:30:00Z",
+ "generated_at": "2026-12-12T07:25:34+00:00",
+ "input_hash": "601e4524fe6293f9",
+ "squad": {
+  "entry_name": "Rice To Meet You",
+  "overall_rank": 465114,
+  "total_points": 857,
+  "bank": 1,
+  "free_transfers": 4,
+  "pending_transfers": 0,
+  "chips_available": [],
+  "players": [
+   {
+    "id": 109,
+    "starter": true,
+    "captain": false,
+    "sell_price": 47,
+    "label": "Verbruggen (BHA, GK, £4.9m)"
+   },
+   {
+    "id": 115,
+    "starter": true,
+    "captain": false,
+    "sell_price": 52,
+    "label": "De Cuyper (BHA, DEF, £5.7m)"
+   },
+   {
+    "id": 334,
+    "starter": true,
+    "captain": false,
+    "sell_price": 52,
+    "label": "Muharemović (LEE, DEF, £5.3m)"
+   },
+   {
+    "id": 31,
+    "starter": true,
+    "captain": false,
+    "sell_price": 46,
+    "label": "Konsa (ARS, DEF, £4.7m)"
+   },
+   {
+    "id": 480,
+    "starter": true,
+    "captain": false,
+    "sell_price": 79,
+    "label": "Gibbs-White (NFO, MID, £8.0m)"
+   },
+   {
+    "id": 453,
+    "starter": true,
+    "captain": false,
+    "sell_price": 62,
+    "label": "Barnes (NEW, MID, £6.4m)"
+   },
+   {
+    "id": 366,
+    "starter": true,
+    "captain": false,
+    "sell_price": 76,
+    "label": "Wirtz (LIV, MID, £8.0m)"
+   },
+   {
+    "id": 124,
+    "starter": true,
+    "captain": false,
+    "sell_price": 61,
+    "label": "Groß (BHA, MID, £6.3m)"
+   },
+   {
+    "id": 379,
+    "starter": true,
+    "captain": false,
+    "sell_price": 93,
+    "label": "Isak (LIV, FWD, £9.4m)"
+   },
+   {
+    "id": 166,
+    "starter": true,
+    "captain": false,
+    "sell_price": 68,
+    "label": "N.Jackson (AVL, FWD, £7.1m)"
+   },
+   {
+    "id": 411,
+    "starter": true,
+    "captain": true,
+    "sell_price": 156,
+    "label": "Haaland (MCI, FWD, £15.8m)"
+   },
+   {
+    "id": 572,
+    "starter": false,
+    "captain": false,
+    "sell_price": 47,
+    "label": "Tzolakis (HUL, GK, £4.7m)"
+   },
+   {
+    "id": 40,
+    "starter": false,
+    "captain": false,
+    "sell_price": 79,
+    "label": "Rogers (CHE, MID, £8.0m)"
+   },
+   {
+    "id": 8,
+    "starter": false,
+    "captain": false,
+    "sell_price": 55,
+    "label": "Calafiori (ARS, DEF, £5.6m)"
+   },
+   {
+    "id": 305,
+    "starter": false,
+    "captain": false,
+    "sell_price": 40,
+    "label": "Davis (IPS, DEF, £4.0m)"
+   }
+  ]
+ },
+ "videos": [
+  {
+   "id": "9wne9vDdFe4",
+   "channel": "FPL Harry",
+   "title": "FPL GW15 COMPLETE GUIDE ⁉️ SELL OR KEEP ROGERS 🔵 GABRIEL FOR £8.2m? | Fantasy Premier League 2026/27",
+   "published": "2026-12-11T16:00:00+00:00",
+   "url": "https://www.youtube.com/watch?v=9wne9vDdFe4",
+   "insights": {
+    "relevant": true,
+    "gameweek": 15,
+    "summary": "Przewodnik na GW15: jedynymi pomocnikami wartymi kupna są Wirtz i Gibbs-White, ale autor radzi nie pozbywać się ostatniego zawodnika Chelsea przed dobrym terminarzem od GW16. Na kapitana Haaland, z alternatywami w postaci B.Fernandesa i De Cuypera. Free hit warto rozważyć dopiero przy trzech zawodnikach, których nie chce się wystawiać.",
+    "captains": [
+     {
+      "player_id": 411,
+      "reason": "Oczywisty, najbezpieczniejszy wybór, najwyższe przewidywane punkty; u siebie z Chelsea"
+     },
+     {
+      "player_id": 426,
+      "reason": "Wyjazd z Crystal Palace, ciekawa alternatywa dla Haalanda"
+     },
+     {
+      "player_id": 115,
+      "reason": "U siebie z Evertonem, różnicowa opcja, odpoczywał w środku tygodnia"
+     }
+    ],
+    "buy": [
+     {
+      "player_id": 366,
+      "reason": "Świetna forma, duże zagrożenie z gry, dobry terminarz Liverpoolu"
+     },
+     {
+      "player_id": 480,
+      "reason": "Rzuty karne, stałe fragmenty, pełne minuty, dobra cena"
+     },
+     {
+      "player_id": 4,
+      "reason": "Korzystny terminarz Arsenalu, jeśli pozwala na to struktura składu"
+     },
+     {
+      "player_id": 1,
+      "reason": "Numer jeden w bramce, długoterminowa ekspozycja na obronę Arsenalu"
+     },
+     {
+      "player_id": 109,
+      "reason": "Obiecujący terminarz na 5-6 kolejek, dobry do stałego wystawiania"
+     },
+     {
+      "player_id": 115,
+      "reason": "Duża wartość obrony Brighton, mecze z Evertonem i Ipswich"
+     },
+     {
+      "player_id": 504,
+      "reason": "Duża wartość obrony Brighton, mecze z Evertonem i Ipswich"
+     },
+     {
+      "player_id": 362,
+      "reason": "Tani obrońca Liverpoolu, mecz u siebie z Leeds"
+     },
+     {
+      "player_id": 249,
+      "reason": "Tańsza i bardziej opłacalna alternatywa dla Isaka"
+     },
+     {
+      "player_id": 95,
+      "reason": "Różnicowy wybór pod długoterminowy terminarz Brentford, choć niepewne minuty"
+     }
+    ],
+    "sell": [
+     {
+      "player_id": 154,
+      "reason": "Jeśli sprzedawać gracza Chelsea, to najpierw jego, ze względu na cenę"
+     },
+     {
+      "player_id": 31,
+      "reason": "Raczej nie zagra od początku; warto rozważyć wymianę na tańszego obrońcę"
+     }
+    ],
+    "keep": [
+     {
+      "player_id": 40,
+      "reason": "Terminarz Chelsea od GW16 świetny; nie sprzedawać ostatniego gracza Chelsea"
+     },
+     {
+      "player_id": 154,
+      "reason": "Nie sprzedawać jednocześnie z Rogersem; dobry terminarz od GW16"
+     },
+     {
+      "player_id": 166,
+      "reason": "Gra z Coventry; nie zamieniać jeszcze na Thiago ani Calvert-Lewina"
+     },
+     {
+      "player_id": 356,
+      "reason": "Mimo wątpliwości co do występu długoterminowo nadal dobry"
+     },
+     {
+      "player_id": 379,
+      "reason": "Można trzymać, choć teraz nie warto go kupować"
+     }
+    ],
+    "avoid": [
+     {
+      "player_id": 379,
+      "reason": "Drogi, słaba ostatnio forma, niepewne minuty w okresie świątecznym"
+     },
+     {
+      "player_id": 426,
+      "reason": "Autor nie jest entuzjastą kupna, ewentualnie na free hit"
+     },
+     {
+      "player_id": 165,
+      "reason": "Wraca po urazie, raczej nie zagra wszystkich meczów od początku"
+     }
+    ],
+    "news": [
+     {
+      "player_id": 165,
+      "reason": "Alonso: powinien wrócić do treningów w przyszłym tygodniu, może na Aston Villę"
+     },
+     {
+      "player_id": 356,
+      "reason": "Występ z Leeds pod znakiem zapytania, autor raczej się go nie spodziewa"
+     },
+     {
+      "player_id": 94,
+      "reason": "Występ pod znakiem zapytania, jest szansa, że zagra"
+     },
+     {
+      "player_id": 124,
+      "reason": "Cztery żółte kartki, grozi zawieszenie"
+     },
+     {
+      "player_id": 566,
+      "reason": "Cztery żółte kartki, grozi zawieszenie"
+     },
+     {
+      "player_id": 68,
+      "reason": "Cztery żółte kartki, grozi zawieszenie; wyjazd do Arsenalu"
+     },
+     {
+      "player_id": 115,
+      "reason": "Cztery żółte kartki, grozi zawieszenie"
+     },
+     {
+      "player_id": 106,
+      "reason": "Cztery żółte kartki, grozi zawieszenie"
+     }
+    ],
+    "chips": [
+     "Wildcard: nie w GW15; najlepsze okazje to GW16 lub GW19.",
+     "Przy obu chipach dobrze wygląda free hit w GW15 i wildcard w GW16 (lub później).",
+     "Free hit w GW15 warto rozważyć przy trzech zawodnikach, których nie chce się wystawiać.",
+     "Free hit można też zachować na okres zawieszeń za żółte kartki.",
+     "Triple captain: nie w GW15; w GW16 bezpieczną opcją jest Haaland u siebie z Hull."
+    ],
+    "own_plans": "Nie używa free hita w GW15, kapitanem Haaland, wicekapitanem De Cuyper. Przenosi transfer na kolejny tydzień, a w GW16 prawdopodobnie wymieni Jacksona na Barry'ego, Evanilsona lub Thiago."
+   }
+  },
+  {
+   "id": "0l3jM3norWc",
+   "channel": "FPL Harry",
+   "title": "MY FPL GW15 TEAM SELECTION 📝 DO I NEED TO FREE HIT 15? 🍟 | Fantasy Premier League 2026/27",
+   "published": "2026-12-11T00:00:00+00:00",
+   "url": "https://www.youtube.com/watch?v=0l3jM3norWc",
+   "insights": {
+    "relevant": true,
+    "gameweek": 15,
+    "summary": "Autor skłania się ku zachowaniu Free Hita i transferów na GW15, chyba że piątkowe konferencje lub czwartkowe puchary przyniosą kontuzje albo ryzyko rotacji. Kapitanem zostaje Haaland u siebie z Chelsea. W przyszłym tygodniu prawie na pewno zamieni Jacksona, najpewniej na Thiago.",
+    "captains": [
+     {
+      "player_id": 411,
+      "reason": "U siebie z Chelsea; brak w składzie równie dobrej opcji"
+     },
+     {
+      "player_id": 426,
+      "reason": "Kapitan w szkicu Free Hit; spodziewane gole w meczu z Crystal Palace"
+     }
+    ],
+    "buy": [
+     {
+      "player_id": 106,
+      "reason": "Świetny terminarz, 90 minut, karne; cel transferu na GW16"
+     },
+     {
+      "player_id": 79,
+      "reason": "Autor go lubi; w GW16 gra u siebie z Coventry"
+     },
+     {
+      "player_id": 95,
+      "reason": "Potencjalne zastępstwo za Großa, warte obserwacji"
+     }
+    ],
+    "sell": [
+     {
+      "player_id": 166,
+      "reason": "Zostaje na Coventry, potem prawie na pewno sprzedaż; rywal z ławki"
+     }
+    ],
+    "keep": [
+     {
+      "player_id": 480,
+      "reason": "Stałe fragmenty, karne, 90 minut; dobry na okres świąteczny"
+     },
+     {
+      "player_id": 40,
+      "reason": "Trudny mecz z City, ale warto go trzymać długoterminowo"
+     },
+     {
+      "player_id": 346,
+      "reason": "Trudny mecz z Liverpoolem, ale zawodnik na dłuższą metę"
+     },
+     {
+      "player_id": 334,
+      "reason": "Na ławce, ale autor chce go mieć długoterminowo"
+     },
+     {
+      "player_id": 68,
+      "reason": "Na ławce na Arsenal; chce go mieć długoterminowo"
+     },
+     {
+      "player_id": 566,
+      "reason": "Trudny mecz teraz, ale zawodnik na dłuższą metę"
+     },
+     {
+      "player_id": 124,
+      "reason": "Punkty wysychają, ale autor daje mu jeszcze szansę"
+     }
+    ],
+    "avoid": [],
+    "news": [
+     {
+      "player_id": 8,
+      "reason": "Odpoczywał w Lidze Mistrzów, prawdopodobnie zagra od początku z Bournemouth"
+     },
+     {
+      "player_id": 356,
+      "reason": "Plotki, że może być niedostępny w tej kolejce"
+     },
+     {
+      "player_id": 31,
+      "reason": "Po słabym występie z Realem może rzadziej zaczynać mecze"
+     },
+     {
+      "player_id": 89,
+      "reason": "Niepewny powrót; autor nie spodziewa się wielu minut do końca grudnia"
+     },
+     {
+      "player_id": 106,
+      "reason": "Ma cztery żółte kartki"
+     },
+     {
+      "player_id": 124,
+      "reason": "Ma cztery żółte kartki"
+     },
+     {
+      "player_id": 68,
+      "reason": "Ma cztery żółte kartki"
+     },
+     {
+      "player_id": 566,
+      "reason": "Ma cztery żółte kartki"
+     },
+     {
+      "player_id": 166,
+      "reason": "Powinien wyjść w składzie, ale raczej nie zagra 90 minut"
+     }
+    ],
+    "chips": [
+     "Free Hit w GW15 raczej zachować; rozważyć tylko przy kontuzjach lub ryzyku rotacji po czwartkowych meczach i konferencjach."
+    ],
+    "own_plans": "Bez transferu i Free Hita w GW15: Haaland kapitanem, Jackson zostaje. Na początku przyszłego tygodnia prawie na pewno Jackson na Thiago, śledząc ceny i wieści o João Pedro."
+   }
+  },
+  {
+   "id": "1eK_CH1JR0I",
+   "channel": "FPL Poland",
+   "title": "VIRGIL Z KONTUZJĄ! CZY CALAFIORI I KONSA ZAGRAJĄ? ZAPOWIEDŹ GW15 | FANTASY PREMIER LEAGUE 26/27",
+   "published": "2026-12-11T00:00:00+00:00",
+   "url": "https://www.youtube.com/watch?v=1eK_CH1JR0I",
+   "insights": {
+    "relevant": true,
+    "gameweek": 15,
+    "summary": "Haaland to najlepszy kapitan na GW15, a w Brighton warto mieć Großa i De Cuypera mimo słabych ostatnich punktów. Pod znakiem zapytania stoi występ Virgila (opuchnięte kolano), a Saliba prawdopodobnie odbierze miejsce Konsie. Od GW16 autor poleca obrońców Bournemouth i Leeds, a sam w GW15 skłania się do zachowania transferu.",
+    "captains": [
+     {
+      "player_id": 411,
+      "reason": "Najbardziej oczywisty wybór, City ma najwyższe prognozowane gole."
+     },
+     {
+      "player_id": 115,
+      "reason": "Różnica: mógł ostatnio dać grube punkty, przyzwoita szansa na czyste konto."
+     },
+     {
+      "player_id": 426,
+      "reason": "Druga różnica na mecz z Crystal Palace."
+     }
+    ],
+    "buy": [
+     {
+      "player_id": 124,
+      "reason": "Najlepsza opcja ofensywy Brighton, świetne statystyki; ma cztery żółte kartki."
+     },
+     {
+      "player_id": 115,
+      "reason": "Świetne statystyki i forma; ma cztery żółte kartki."
+     },
+     {
+      "player_id": 453,
+      "reason": "Pewny skład, 90 minut, karne; dobry moment na zakup."
+     },
+     {
+      "player_id": 480,
+      "reason": "Pewne minuty, karne i stałe fragmenty, dobry kalendarz."
+     },
+     {
+      "player_id": 366,
+      "reason": "Świetna forma, najlepsza opcja ofensywna Liverpoolu."
+     },
+     {
+      "player_id": 346,
+      "reason": "Od GW16 dobry moment na zakup, np. za Jacksona."
+     },
+     {
+      "player_id": 249,
+      "reason": "Tani napastnik do rotacji z Calvert-Lewinem."
+     },
+     {
+      "player_id": 334,
+      "reason": "Od GW16 bardzo dobra opcja z obrony Leeds."
+     },
+     {
+      "player_id": 598,
+      "reason": "Tani obrońca Leeds, dobra opcja od GW16."
+     },
+     {
+      "player_id": 60,
+      "reason": "Od GW16 świetny kalendarz, mocny w punktach za obronę."
+     },
+     {
+      "player_id": 566,
+      "reason": "Od GW16 bardzo dobra opcja z obrony Bournemouth."
+     },
+     {
+      "player_id": 87,
+      "reason": "Tani obrońca Brentford, dobry kalendarz na pięć kolejek."
+     },
+     {
+      "player_id": 6,
+      "reason": "Tańsza od Gabriela opcja z Arsenalu, lekkie ryzyko rotacji."
+     }
+    ],
+    "sell": [
+     {
+      "player_id": 166,
+      "reason": "Po GW15 do sprzedania: niepewne minuty i trudniejszy kalendarz."
+     },
+     {
+      "player_id": 53,
+      "reason": "Po GW15 do sprzedania: niepewne minuty i trudniejszy kalendarz."
+     },
+     {
+      "player_id": 31,
+      "reason": "Prawdopodobnie stracił skład po powrocie Saliby."
+     },
+     {
+      "player_id": 449,
+      "reason": "Po meczu z Ipswich do wymiany."
+     }
+    ],
+    "keep": [
+     {
+      "player_id": 166,
+      "reason": "Na mecz z Coventry warto dać jeszcze ostatnią szansę."
+     },
+     {
+      "player_id": 53,
+      "reason": "Sprzedaż przed meczem z Coventry byłaby zbyt pochopna."
+     },
+     {
+      "player_id": 68,
+      "reason": "Trudny mecz z Arsenalem, potem rewelacyjny kalendarz."
+     },
+     {
+      "player_id": 362,
+      "reason": "Powinien grać w GW15; nie ma potrzeby sprzedawać."
+     },
+     {
+      "player_id": 356,
+      "reason": "Nie sprzedawać w ciemno, czekać na informacje o kolanie."
+     },
+     {
+      "player_id": 112,
+      "reason": "Dobra opcja, groźny przy stałych fragmentach."
+     },
+     {
+      "player_id": 504,
+      "reason": "Warto trzymać, mecze z Evertonem i Ipswich."
+     },
+     {
+      "player_id": 8,
+      "reason": "Prawdopodobnie zagra od początku z Bournemouth, warto zaryzykować."
+     },
+     {
+      "player_id": 40,
+      "reason": "Fajny kalendarz Chelsea; nie warto pochopnie zużywać transferu."
+     },
+     {
+      "player_id": 379,
+      "reason": "Można przetrzymać mimo ryzyka odpoczynku przy natłoku meczów."
+     }
+    ],
+    "avoid": [
+     {
+      "player_id": 356,
+      "reason": "Opuchnięte kolano, duża czerwona lampka."
+     },
+     {
+      "player_id": 362,
+      "reason": "Bez Virgila obrona Liverpoolu wygląda gorzej."
+     },
+     {
+      "player_id": 426,
+      "reason": "Jako transfer drogi, zaraz mecz z Arsenalem."
+     },
+     {
+      "player_id": 15,
+      "reason": "Zmienne minuty i przeciętne statystyki."
+     }
+    ],
+    "news": [
+     {
+      "player_id": 356,
+      "reason": "Opuchnięte kolano; występ z Leeds w GW15 niepewny."
+     },
+     {
+      "player_id": 165,
+      "reason": "Nie trenował na początku tygodnia; powrót na City lub Aston Villę."
+     },
+     {
+      "player_id": 6,
+      "reason": "Zagrał 45 minut z Realem; prawdopodobnie wraca do składu."
+     },
+     {
+      "player_id": 31,
+      "reason": "Zmieniony w przerwie meczu z Realem Madryt."
+     },
+     {
+      "player_id": 8,
+      "reason": "Tylko 24 minuty z ławki w meczu z Realem."
+     },
+     {
+      "player_id": 379,
+      "reason": "Odpoczął w Lidze Mistrzów, zagrał 30 minut z ławki."
+     },
+     {
+      "player_id": 397,
+      "reason": "Wraca po kontuzji, nie zagrał z Barceloną."
+     },
+     {
+      "player_id": 367,
+      "reason": "Wraca po kontuzji, wszedł z ławki z Porto."
+     }
+    ],
+    "chips": [
+     "Free hit w GW15 ma mało przekonujących opcji; autor raczej poczeka, np. na GW18 lub GW19.",
+     "GW19 to ostatnia kolejka na zagranie free hita.",
+     "Szkielet free hita na GW15: Haaland, Gibbs-White, B.Fernandes, Wirtz, Groß, Barnes, Van Hecke, De Cuyper.",
+     "Przy pięciu zawodnikach z czterema żółtymi kartkami i słabym składzie autor zagrałby free hita."
+    ],
+    "own_plans": "Raczej zachowa transfer i nie zagra free hita; kapitanem będzie Haaland, a w składzie wystawi Jacksona, Calvert-Lewina i prawdopodobnie Konsę. W GW16 rozważa zamianę Jacksona na Barry'ego oraz Konsy na Gabriela (lub Hilla, Elvediego albo Ajera)."
+   }
+  },
+  {
+   "id": "2v0KqcXxkkU",
+   "channel": "FPL Poland",
+   "title": "KOGO WARTO KUPIĆ? RANKING ZAWODNIKÓW GW15 | FANTASY PREMIER LEAGUE 26/27",
+   "published": "2026-12-09T00:00:00+00:00",
+   "url": "https://www.youtube.com/watch?v=2v0KqcXxkkU",
+   "insights": {
+    "relevant": true,
+    "gameweek": 15,
+    "summary": "Autor układa ranking zawodników przed GW15: za najlepszego kapitana na najbliższe kolejki uważa Haalanda, a w pomocy wyróżnia Gibbsa-White'a, Szoboszlaia, Großa, Wirtza i Barnesa. W obronie topowe opcje to Gabriel, Virgil i De Cuyper. Z zakupem napastnika sugeruje raczej poczekać kolejkę i dać Jacksonowi jeszcze mecz z Coventry.",
+    "captains": [
+     {
+      "player_id": 411,
+      "reason": "Najlepszy kapitan w najbliższych kolejkach; alternatywy najwyżej w wybranych meczach wyjazdowych."
+     }
+    ],
+    "buy": [
+     {
+      "player_id": 480,
+      "reason": "Topowy zakup: świetne statystyki, pewne minuty, karne i bardzo dobry terminarz."
+     },
+     {
+      "player_id": 368,
+      "reason": "Topowa opcja: pewne minuty, karne, stałe fragmenty i dobry terminarz."
+     },
+     {
+      "player_id": 124,
+      "reason": "Rewelacyjne ostatnie statystyki mimo braku punktów i świetny terminarz."
+     },
+     {
+      "player_id": 366,
+      "reason": "Statystyki niemal jak Gibbs-White i lepsi partnerzy; bardzo dobra opcja."
+     },
+     {
+      "player_id": 453,
+      "reason": "Pewny skład i minuty, prawdopodobnie karne, dużo okazji."
+     },
+     {
+      "player_id": 4,
+      "reason": "Najpewniejsza opcja z obrony Arsenalu, fajny terminarz i atut ofensywny."
+     },
+     {
+      "player_id": 356,
+      "reason": "Topowa opcja w obronie, dobry moment na zakup."
+     },
+     {
+      "player_id": 115,
+      "reason": "Wybitne statystyki ofensywne i tańszy niż Gabriel czy Virgil."
+     },
+     {
+      "player_id": 504,
+      "reason": "Groźny przy stałych fragmentach, dobre dwa najbliższe mecze."
+     },
+     {
+      "player_id": 362,
+      "reason": "Tańsza opcja z Liverpoolu, dwa mecze u siebie i dobry terminarz."
+     },
+     {
+      "player_id": 87,
+      "reason": "Tani, solidny, groźny przy stałych fragmentach i ma dobry mecz."
+     },
+     {
+      "player_id": 106,
+      "reason": "Ciekawa opcja z dobrym terminarzem, choć ryzyko zawieszenia za kartki."
+     },
+     {
+      "player_id": 183,
+      "reason": "Najlepsza opcja na ósmy ofensywny slot jako piąty pomocnik."
+     },
+     {
+      "player_id": 290,
+      "reason": "Bardzo dobry najtańszy grający pomocnik za 4,5."
+     },
+     {
+      "player_id": 613,
+      "reason": "Tani grający pomocnik, niezły pod punkty za obronę."
+     }
+    ],
+    "sell": [
+     {
+      "player_id": 627,
+      "reason": "Zawieszenie i kolejne żółte kartki; dobry moment na zmianę."
+     },
+     {
+      "player_id": 400,
+      "reason": "Był na ławce, powrót Semenyo oznacza rotację."
+     },
+     {
+      "player_id": 78,
+      "reason": "Będzie rotował z Kluivertem, teraz trudny mecz z Arsenalem."
+     },
+     {
+      "player_id": 268,
+      "reason": "Kontuzja, prawdopodobnie wypada do stycznia."
+     },
+     {
+      "player_id": 8,
+      "reason": "Trudno przewidzieć, kiedy zagra; są tańsze i pewniejsze opcje."
+     },
+     {
+      "player_id": 31,
+      "reason": "Przetrzymać jeszcze na GW15, potem sprzedać z powodu rotacji."
+     }
+    ],
+    "keep": [
+     {
+      "player_id": 166,
+      "reason": "Dać jeszcze jedną szansę w meczu z Coventry mimo słabej formy."
+     },
+     {
+      "player_id": 379,
+      "reason": "Trzymać, ale teraz nie kupować; zmęczony i seria blanków."
+     },
+     {
+      "player_id": 68,
+      "reason": "Nadal topowa opcja; z zakupem poczekać kolejkę z powodu kartek."
+     },
+     {
+      "player_id": 60,
+      "reason": "Świetny długoterminowo i pod punkty za obronę; kupować od GW16."
+     },
+     {
+      "player_id": 154,
+      "reason": "Pokazał oznaki formy; nie trzeba sprzedawać za wszelką cenę."
+     },
+     {
+      "player_id": 426,
+      "reason": "Nie sprzedawać; z zakupem lepiej poczekać przez trudne mecze."
+     },
+     {
+      "player_id": 40,
+      "reason": "Gra niemal zawsze po 90 minut, zaraz dobry terminarz."
+     },
+     {
+      "player_id": 428,
+      "reason": "Przetrzymać na Crystal Palace, ale nie kupować."
+     },
+     {
+      "player_id": 427,
+      "reason": "Przetrzymać na Crystal Palace, ale nie kupować."
+     },
+     {
+      "player_id": 236,
+      "reason": "Gra praktycznie wszystko, dobry zawodnik na grudzień."
+     },
+     {
+      "player_id": 15,
+      "reason": "Niezłe statystyki, a Arsenal zaraz wchodzi w dobry terminarz."
+     },
+     {
+      "player_id": 13,
+      "reason": "Spokojnie można trzymać, nic się nie zmieniło."
+     },
+     {
+      "player_id": 334,
+      "reason": "Nadal super, tylko nie kupować przed wyjazdem na Liverpool."
+     },
+     {
+      "player_id": 112,
+      "reason": "Przetrzymać i rotować; zaraz znów fajny terminarz."
+     },
+     {
+      "player_id": 566,
+      "reason": "Fajna opcja; z zakupem poczekać przez kartki i mecz z Arsenalem."
+     },
+     {
+      "player_id": 109,
+      "reason": "Punktuje rewelacyjnie, nie ma sensu dopłacać do Rayi."
+     },
+     {
+      "player_id": 496,
+      "reason": "Dobry do rotacji; nie warto zużywać transferu na bramkarza."
+     }
+    ],
+    "avoid": [
+     {
+      "player_id": 6,
+      "reason": "W grudniu prawdopodobna rotacja, nie zagra każdego meczu."
+     },
+     {
+      "player_id": 223,
+      "reason": "Minuty mogą być ograniczone, brak zaufania do Crystal Palace."
+     },
+     {
+      "player_id": 170,
+      "reason": "Po powrocie João Pedro może stracić skład."
+     },
+     {
+      "player_id": 271,
+      "reason": "Ryzyko rotacji mimo ostatnich punktów."
+     },
+     {
+      "player_id": 464,
+      "reason": "Napastnik, którego autor każe unikać."
+     },
+     {
+      "player_id": 397,
+      "reason": "Na razie do obserwacji; nie kupowałby go."
+     },
+     {
+      "player_id": 155,
+      "reason": "Nadal będzie rotował."
+     },
+     {
+      "player_id": 95,
+      "reason": "Brentford mocno rotuje ofensywą; są lepsze opcje."
+     },
+     {
+      "player_id": 336,
+      "reason": "Drobny uraz i słabe minuty."
+     },
+     {
+      "player_id": 499,
+      "reason": "Rotuje, nie ma pewnego składu na grudzień."
+     },
+     {
+      "player_id": 579,
+      "reason": "Ma cztery żółte kartki."
+     },
+     {
+      "player_id": 358,
+      "reason": "Będzie rotował, nie jest topową opcją z Liverpoolu."
+     }
+    ],
+    "news": [
+     {
+      "player_id": 135,
+      "reason": "Wrócił do treningów z drużyną."
+     },
+     {
+      "player_id": 165,
+      "reason": "Nie trenował; powrót prawdopodobniej dopiero na Aston Villę."
+     },
+     {
+      "player_id": 268,
+      "reason": "Kontuzja, prawdopodobnie przerwa do stycznia."
+     },
+     {
+      "player_id": 106,
+      "reason": "Ma cztery żółte kartki, grozi mu zawieszenie."
+     },
+     {
+      "player_id": 68,
+      "reason": "Ma cztery żółte kartki, grozi mu zawieszenie."
+     },
+     {
+      "player_id": 124,
+      "reason": "Ma cztery żółte kartki."
+     },
+     {
+      "player_id": 115,
+      "reason": "Ma cztery żółte kartki."
+     },
+     {
+      "player_id": 249,
+      "reason": "Gra z problemem barku, możliwa późniejsza operacja."
+     },
+     {
+      "player_id": 627,
+      "reason": "Zawieszony po czerwonej kartce."
+     }
+    ],
+    "chips": [],
+    "own_plans": "Autor ma w składzie Wirtza i Gibbsa-White'a. Gdyby potrzebował obrońcy w tej kolejce, rozważa Vuskovicia."
+   }
+  },
+  {
+   "id": "dJjdrp3Bf4U",
+   "channel": "Fantasy PL",
+   "title": "FPL - CPNT - S07E17",
+   "published": "2026-12-10T00:00:00+00:00",
+   "url": "https://www.youtube.com/watch?v=dJjdrp3Bf4U",
+   "insights": {
+    "relevant": true,
+    "gameweek": 15,
+    "summary": "Na GW15 prowadzący wskazują Haalanda jako kapitana numer jeden, przed Bruno Fernandesem i Wirtzem lub Isakiem. Polecają De Cuypera, Isaka (dla mających pieniądze) i Cunhę, a Konsę uważają za pierwszego do sprzedaży z powodu niepewnego składu. Arsenal, Brighton i Tottenham mają wysokie szanse na czyste konta, a wybór tanich obrońców i pomocników jest ograniczony.",
+    "captains": [
+     {
+      "player_id": 411,
+      "reason": "Numer jeden; wskazują go też modele i jeden z prowadzących go wystawia"
+     },
+     {
+      "player_id": 426,
+      "reason": "Numer dwa: Crystal Palace ma bardzo słabą defensywę, choć statystyki słabe"
+     },
+     {
+      "player_id": 366,
+      "reason": "Numer trzy jako alternatywa, razem z Isakiem; Leeds ma solidną obronę"
+     },
+     {
+      "player_id": 379,
+      "reason": "Numer trzy razem z Wirtzem jako alternatywa dla Haalanda"
+     }
+    ],
+    "buy": [
+     {
+      "player_id": 115,
+      "reason": "Dziesięć strzałów, xG 1,5, punkty wiszą w powietrzu; ryzyko kartek i rotacji"
+     },
+     {
+      "player_id": 379,
+      "reason": "Świetne liczby i kalendarz; jedyny sensowny transfer za Jacksona dla mających pieniądze"
+     },
+     {
+      "player_id": 366,
+      "reason": "Kupno wciąż ma sens mimo braku punktów"
+     },
+     {
+      "player_id": 428,
+      "reason": "Gra na dziewiątce, pewny skład i niezbyt drogi; ostrożnie z rotacją w United"
+     },
+     {
+      "player_id": 480,
+      "reason": "Stałe fragmenty, karne, 90 minut; jeden z prowadzących chce go za Barnesa"
+     },
+     {
+      "player_id": 109,
+      "reason": "Pewniak w składzie, świetny kalendarz i więcej czystych kont niż Raya"
+     },
+     {
+      "player_id": 236,
+      "reason": "Tani, a Everton zaraz będzie miał bardzo dobry kalendarz"
+     },
+     {
+      "player_id": 87,
+      "reason": "Tani zamiennik obrońcy z dobrym kalendarzem, choć najlepiej dopiero od GW17"
+     },
+     {
+      "player_id": 40,
+      "reason": "Warto odkupić po meczu z City, przed dobrym kalendarzem Chelsea"
+     },
+     {
+      "player_id": 106,
+      "reason": "Dobry moment na zakup od GW17; wysokie xG, ale cztery żółte kartki"
+     },
+     {
+      "player_id": 223,
+      "reason": "Odważny ruch na mecz z United, później trudniejszy kalendarz"
+     }
+    ],
+    "sell": [
+     {
+      "player_id": 31,
+      "reason": "Brak pewnego miejsca w składzie, pierwszy do sprzedaży"
+     },
+     {
+      "player_id": 166,
+      "reason": "Słaba forma i zwykle tylko 60 minut; można wymienić na Isaka"
+     },
+     {
+      "player_id": 453,
+      "reason": "Po meczu z Ipswich do sprzedania, bo Newcastle czekają trudne mecze"
+     },
+     {
+      "player_id": 112,
+      "reason": "Problem na później: mniej punktów za defensywę, sprzedaż po Konsie"
+     }
+    ],
+    "keep": [
+     {
+      "player_id": 124,
+      "reason": "Stałe fragmenty, karne i dobry kalendarz Brighton, absolutnie nie sprzedawać"
+     },
+     {
+      "player_id": 411,
+      "reason": "Trzeba go mieć, znów regularnie strzela"
+     },
+     {
+      "player_id": 68,
+      "reason": "Punktuje falami, a w kolejnych meczach ma dobrych rywali"
+     },
+     {
+      "player_id": 4,
+      "reason": "Daje czyste konta i może dalej strzelać ze stałych fragmentów"
+     }
+    ],
+    "avoid": [
+     {
+      "player_id": 154,
+      "reason": "Na tę kolejkę bez powodu, by inwestować; lepiej tańszy Rogers lub João Pedro"
+     },
+     {
+      "player_id": 95,
+      "reason": "Duża rotacja w Brentfordzie, niepotrzebne ryzyko"
+     },
+     {
+      "player_id": 94,
+      "reason": "Duża rotacja w Brentfordzie, niepotrzebne ryzyko"
+     },
+     {
+      "player_id": 271,
+      "reason": "Mimo niezłego xG jeden z prowadzących nie daje się przekonać"
+     }
+    ],
+    "news": [
+     {
+      "player_id": 4,
+      "reason": "Saliby brakuje w składzie obok Gabriela w meczu pucharowym"
+     },
+     {
+      "player_id": 418,
+      "reason": "Nieobecny w meczu pucharowym obok Gabriela"
+     },
+     {
+      "player_id": 124,
+      "reason": "Na konferencji padło, że wreszcie musi dostać odpoczynek"
+     },
+     {
+      "player_id": 115,
+      "reason": "Ma cztery żółte kartki i nie odpoczywał, możliwa rotacja"
+     },
+     {
+      "player_id": 106,
+      "reason": "Ma cztery żółte kartki"
+     },
+     {
+      "player_id": 379,
+      "reason": "Odpoczywa w meczu pucharowym w środku tygodnia"
+     },
+     {
+      "player_id": 8,
+      "reason": "Usiadł na ławce w pucharach, prowadzący spodziewa się gry z Bournemouth"
+     },
+     {
+      "player_id": 151,
+      "reason": "Nieobecny, więc ofensywa Arsenalu niejasna"
+     }
+    ],
+    "chips": [
+     "Jeden z prowadzących wciąż trzyma Free Hita i ma w głowie kolejkę 19."
+    ],
+    "own_plans": "Jeden prowadzący raczej kupi De Cuypera za Konsę (ewentualnie zachowa transfer i zagra Rudonim), a po meczu z Ipswich chce wymienić Barnesa na Gibbsa-White'a. Drugi rozważa brak transferu lub zamianę Jacksona na Isaka i da opaskę Haalandowi."
+   }
+  },
+  {
+   "id": "j4BsXfIVT-M",
+   "channel": "Angielskie Espresso",
+   "title": "FREE HIT GW15! CO Z JACKSONEM? | DYLEMATY PRZED GW15  Hot or Not? 2026/27",
+   "published": "2026-12-10T00:00:00+00:00",
+   "url": "https://www.youtube.com/watch?v=j4BsXfIVT-M",
+   "insights": {
+    "relevant": true,
+    "gameweek": 15,
+    "summary": "Autor uważa GW15 za dobry moment na Free Hita (i słaby na dziką kartę, lepiej GW16 lub GW17). Za najlepszy transfer uznaje Gibbs-White'a, poleca też Barnesa i Wirtza; na opaskę broni się Haaland, a ciekawą różnicą jest Barnes. Studzi entuzjazm wobec drogiego Gabriela i kupowania piłkarzy United zwykłym transferem.",
+    "captains": [
+     {
+      "player_id": 411,
+      "reason": "W tej kolejce opaska na niego się broni, choć Chelsea bywa trudna"
+     },
+     {
+      "player_id": 453,
+      "reason": "Ciekawa różnica: forma, świetny mecz z Ipswich, karne, pewne minuty"
+     },
+     {
+      "player_id": 426,
+      "reason": "Crystal Palace dramatycznie broni, zwłaszcza stałe fragmenty"
+     },
+     {
+      "player_id": 115,
+      "reason": "Jedna z opcji: duży potencjał mimo ostatniej nieskuteczności"
+     }
+    ],
+    "buy": [
+     {
+      "player_id": 480,
+      "reason": "Najlepszy transfer: stałe fragmenty, świetny terminarz, pewne minuty, forma"
+     },
+     {
+      "player_id": 366,
+      "reason": "W dobrej formie i punktuje, wciąż polecany transfer"
+     },
+     {
+      "player_id": 453,
+      "reason": "Forma, pewne minuty, karne; dobry zamiennik Manzambiego, must have na FH"
+     },
+     {
+      "player_id": 115,
+      "reason": "Must have na Free Hicie, bardzo dużo strzela"
+     },
+     {
+      "player_id": 183,
+      "reason": "Tani, na karnych, pewne minuty, mnóstwo punktów od GW6"
+     },
+     {
+      "player_id": 472,
+      "reason": "Na Free Hit: dużo strzałów i regularne punkty za defensywę"
+     },
+     {
+      "player_id": 572,
+      "reason": "Na Free Hit: ciekawa różnica, bardzo dużo broni"
+     },
+     {
+      "player_id": 223,
+      "reason": "Na Free Hit: w formie, dobry mecz z United"
+     },
+     {
+      "player_id": 106,
+      "reason": "Na Free Hit: karne i dobry mecz; zwykłym transferem nie, ma 4 kartki"
+     },
+     {
+      "player_id": 515,
+      "reason": "Ciekawa różnica na Free Hit, odmienił grę Spurs"
+     },
+     {
+      "player_id": 499,
+      "reason": "Różnica na Free Hit: oddaje bardzo dużo strzałów, choć mało celnych"
+     }
+    ],
+    "sell": [],
+    "keep": [
+     {
+      "player_id": 166,
+      "reason": "Kandydat do sprzedaży, ale brak zamiennika; zostawić na tę kolejkę"
+     },
+     {
+      "player_id": 379,
+      "reason": "Forma słabsza, ale powinien zagrać, a w ataku brak zamienników"
+     },
+     {
+      "player_id": 40,
+      "reason": "Przytrzymać, bo Chelsea wchodzi w bardzo dobry terminarz"
+     },
+     {
+      "player_id": 1,
+      "reason": "Jeśli przetrzymany, teraz trzymać, terminarz się poprawia"
+     },
+     {
+      "player_id": 4,
+      "reason": "Kto go przetrzymał, powinien już trzymać ze względu na terminarz"
+     }
+    ],
+    "avoid": [
+     {
+      "player_id": 4,
+      "reason": "Za drogi, za mało punktów za defensywę, Arsenal w słabszej formie"
+     },
+     {
+      "player_id": 426,
+      "reason": "Nie kupować zwykłym transferem, forma United niepewna; na Free Hit owszem"
+     },
+     {
+      "player_id": 346,
+      "reason": "W formie, ale trudny wyjazd na Liverpool; lepiej od GW16"
+     },
+     {
+      "player_id": 8,
+      "reason": "Ciągła rotacja, jest wielu lepszych obrońców"
+     },
+     {
+      "player_id": 31,
+      "reason": "Rotacja, zmieniony w przerwie meczu Ligi Mistrzów"
+     },
+     {
+      "player_id": 124,
+      "reason": "Na Free Hit zbyt bezpieczna opcja, Brighton nie strzela"
+     }
+    ],
+    "news": [
+     {
+      "player_id": 639,
+      "reason": "Pauzuje w GW15 za kartki"
+     },
+     {
+      "player_id": 257,
+      "reason": "Pauzuje w GW15 za kartki"
+     },
+     {
+      "player_id": 372,
+      "reason": "Pauzuje w GW15 za kartki"
+     },
+     {
+      "player_id": 486,
+      "reason": "Kontuzjowany do końca grudnia, stałe fragmenty przejął Gibbs-White"
+     },
+     {
+      "player_id": 106,
+      "reason": "Ma na koncie cztery żółte kartki"
+     },
+     {
+      "player_id": 31,
+      "reason": "Zmieniony w przerwie meczu Ligi Mistrzów"
+     }
+    ],
+    "chips": [
+     "Free Hit: GW15 to dobre okno (można ominąć Chelsea-City, Arsenal-Bournemouth, Liverpool-Leeds); dobre też GW16 i GW19.",
+     "Dzika karta: nie w GW15, najlepiej w GW16 lub GW17; ostatnia okazja na pierwszą to GW19.",
+     "Triple Captain: najlepsze okazje minęły; zostają GW16 (Haaland z Hull) lub GW19, jeśli ktoś z Arsenalu lub Liverpoolu złapie formę.",
+     "Bench Boost: kto go jeszcze ma, niech zagra w GW15 lub GW16, zanim zacznie się duża rotacja."
+    ],
+    "own_plans": "Gra Free Hita w GW15: m.in. Verbruggen, De Cuyper, Murillo zamiast Gabriela, Barnes, Gibbs-White, Rudoni, B.Fernandes, Mateta i Thiago; rozważa Porro za Van Hecke oraz Wirtza lub Maddisona. Dziką kartę planuje na GW17."
+   }
+  },
+  {
+   "id": "7VDx9SpfoZY",
+   "channel": "Let's Talk FPL",
+   "title": "🚨 Van Dijk update 🚨 Sell Konsa? 🤔 FPL GW15 Final Thoughts 🔥",
+   "published": "2026-12-11T16:00:00+00:00",
+   "url": "https://www.youtube.com/watch?v=7VDx9SpfoZY",
+   "insights": {
+    "relevant": true,
+    "gameweek": 15,
+    "summary": "Van Dijk jest mocno wątpliwy przez problem z kolanem: nie warto go kupować, ale posiadacze mogą go trzymać, mając dobrą ławkę. Autor poleca Gibbs-White'a za Palmera, Rogersa lub Mbeumo, a Konsę uważa za kandydata do sprzedaży po powrocie Saliby. Sam planuje zachować transfer i dać opaskę Haalandowi.",
+    "captains": [
+     {
+      "player_id": 411,
+      "reason": "Autor daje mu opaskę w swojej drużynie, mecz u siebie z Chelsea"
+     }
+    ],
+    "buy": [
+     {
+      "player_id": 480,
+      "reason": "Rzuty karne, pewne minuty, lepsze liczby niż Palmer i Rogers, tańszy"
+     },
+     {
+      "player_id": 106,
+      "reason": "Pewne minuty w święta, dobry wybór, choć grozi zawieszenie za kartki"
+     },
+     {
+      "player_id": 334,
+      "reason": "Dobra opcja w obronie, najlepiej kupić od następnej kolejki"
+     },
+     {
+      "player_id": 566,
+      "reason": "Dobra tania opcja w obronie, najlepiej od następnej kolejki"
+     },
+     {
+      "player_id": 60,
+      "reason": "Alternatywa w obronie Bournemouth do kupienia w następnej kolejce"
+     },
+     {
+      "player_id": 362,
+      "reason": "Bezpieczniejsza opcja w obronie Liverpoolu niż Van Dijk"
+     }
+    ],
+    "sell": [
+     {
+      "player_id": 268,
+      "reason": "Wypada na 4-6 tygodni, zdecydowanie sprzedać"
+     },
+     {
+      "player_id": 336,
+      "reason": "Trzy tygodnie przerwy w gęstym terminarzu świątecznym"
+     },
+     {
+      "player_id": 31,
+      "reason": "Saliba wraca do składu; sprzedać wkrótce, spada cena"
+     },
+     {
+      "player_id": 427,
+      "reason": "Niepewne minuty i Arsenal w GW16; przy darmowym transferze zmienić na Gibbs-White'a"
+     }
+    ],
+    "keep": [
+     {
+      "player_id": 356,
+      "reason": "Może wrócić na GW15 lub 16, nie ma powodu do paniki"
+     },
+     {
+      "player_id": 379,
+      "reason": "Wypoczęty przed Leeds, dobre xG, trzymać na najbliższe trzy kolejki"
+     },
+     {
+      "player_id": 8,
+      "reason": "Powinien zagrać z Bournemouth, choć długofalowo trzeba będzie sprzedać"
+     },
+     {
+      "player_id": 154,
+      "reason": "Rzuty karne i dobry terminarz od GW16, będzie różnicą"
+     }
+    ],
+    "avoid": [
+     {
+      "player_id": 356,
+      "reason": "Uraz kolana i zarządzanie obciążeniem, nie kupować"
+     },
+     {
+      "player_id": 12,
+      "reason": "Wraca po urazie, rotacja i cena 9.4 mln"
+     },
+     {
+      "player_id": 165,
+      "reason": "Wciąż nie trenuje, niepewne minuty po powrocie"
+     }
+    ],
+    "news": [
+     {
+      "player_id": 356,
+      "reason": "Nie trenował, problem z kolanem, decyzja przed meczem"
+     },
+     {
+      "player_id": 268,
+      "reason": "Pauzuje 4-6 tygodni"
+     },
+     {
+      "player_id": 269,
+      "reason": "Pauzuje około 8 tygodni"
+     },
+     {
+      "player_id": 514,
+      "reason": "Dostępny do gry"
+     },
+     {
+      "player_id": 503,
+      "reason": "Zdrowy mimo opuszczonego treningu"
+     },
+     {
+      "player_id": 601,
+      "reason": "Zdrowy mimo opuszczonego treningu"
+     },
+     {
+      "player_id": 336,
+      "reason": "Wypada na trzy tygodnie"
+     },
+     {
+      "player_id": 12,
+      "reason": "Wróci do treningów z zespołem za 7-10 dni"
+     },
+     {
+      "player_id": 165,
+      "reason": "Nadal nie trenuje, może być dostępny na GW16"
+     },
+     {
+      "player_id": 116,
+      "reason": "Blisko powrotu, ale wciąż nieobecny"
+     },
+     {
+      "player_id": 21,
+      "reason": "Wypada do kwietnia"
+     }
+    ],
+    "chips": [],
+    "own_plans": "Ma dwa darmowe transfery i prawie na pewno żadnego nie wykorzysta, choć rozważa Palmera na Gibbs-White'a. Kapitanem będzie Haaland; Palmer i Jacquet zagrają przed Calvert-Lewinem, a na ławce zostaną Calvert-Lewin, Rogers, Konsa i Kinsky."
+   }
+  },
+  {
+   "id": "JUzeBMujQFE",
+   "channel": "Let's Talk FPL",
+   "title": "Transfer Jackson to Thiago? 🤔 My FPL Team for GW15 🔥",
+   "published": "2026-12-11T00:00:00+00:00",
+   "url": "https://www.youtube.com/watch?v=JUzeBMujQFE",
+   "insights": {
+    "relevant": true,
+    "gameweek": 15,
+    "summary": "Po Free Hicie w 14. kolejce autor planuje w 15. kolejce nie robić transferów i mieć 3 wolne transfery w 16., z kapitanem na Haalandzie. W 16. kolejce rozważa zamianę Jacksona na Thiago lub Barry'ego oraz Konsy na Silvę, Hilla albo tańszego obrońcę. Gibbs-White'a uważa za dobry wybór, ale sam go teraz nie kupuje.",
+    "captains": [
+     {
+      "player_id": 411,
+      "reason": "Jego kapitan na tę kolejkę, na pewno zagra"
+     },
+     {
+      "player_id": 115,
+      "reason": "Ciekawa opcja, daje mu wicekapitana; kapitanowanie obrońcy uważa za ryzykowne"
+     }
+    ],
+    "buy": [
+     {
+      "player_id": 480,
+      "reason": "Dobry wybór, ma karne; lepszy od Rogersa"
+     },
+     {
+      "player_id": 106,
+      "reason": "Bardzo dobry od 16. kolejki, ciekawy differential"
+     },
+     {
+      "player_id": 566,
+      "reason": "Preferowany cel za Konsę od 16. kolejki"
+     },
+     {
+      "player_id": 60,
+      "reason": "Alternatywa za Konsę, jeśli Silva zostanie zawieszony"
+     },
+     {
+      "player_id": 249,
+      "reason": "Tania opcja za Jacksona, dobra rotacja z Calvertem-Lewinem"
+     },
+     {
+      "player_id": 183,
+      "reason": "Dobra opcja, jeśli trzeba uwolnić pieniądze"
+     }
+    ],
+    "sell": [
+     {
+      "player_id": 31,
+      "reason": "Niepewne minuty; planuje wymienić od 16. kolejki"
+     },
+     {
+      "player_id": 166,
+      "reason": "Po Coventry prawdopodobnie sprzedaż: drogi, bez karnych, często zmieniany"
+     }
+    ],
+    "keep": [
+     {
+      "player_id": 166,
+      "reason": "Zostaje na mecz z Coventry, gra od początku"
+     },
+     {
+      "player_id": 346,
+      "reason": "Dobra wartość, karne, pewne minuty, niezły terminarz"
+     },
+     {
+      "player_id": 366,
+      "reason": "Bardzo dobry terminarz Liverpoolu, trzymać długoterminowo"
+     },
+     {
+      "player_id": 368,
+      "reason": "Bardzo dobry terminarz Liverpoolu, trzymać długoterminowo"
+     },
+     {
+      "player_id": 124,
+      "reason": "Tani, pewne minuty i karne"
+     },
+     {
+      "player_id": 154,
+      "reason": "Od 16. kolejki świetny terminarz, karne, differential"
+     },
+     {
+      "player_id": 40,
+      "reason": "Od 16. kolejki świetny terminarz, differential"
+     },
+     {
+      "player_id": 112,
+      "reason": "Pewny skład, zagrożenie bramkowe; nie planuje sprzedawać"
+     },
+     {
+      "player_id": 115,
+      "reason": "Dużo daje z lewego skrzydła, trzymać mimo ryzyka kartki"
+     },
+     {
+      "player_id": 362,
+      "reason": "Wygląda na pewniaka do składu, długo dobry terminarz"
+     }
+    ],
+    "avoid": [
+     {
+      "player_id": 428,
+      "reason": "Nie ufa mu w dłuższej perspektywie"
+     }
+    ],
+    "news": [
+     {
+      "player_id": 566,
+      "reason": "Ma 4 żółte kartki, grozi mu zawieszenie"
+     },
+     {
+      "player_id": 31,
+      "reason": "Powrót Saliby może odebrać mu miejsce w składzie"
+     },
+     {
+      "player_id": 154,
+      "reason": "Doniesienia o imprezie do 5 rano; autor nadal spodziewa się gry"
+     },
+     {
+      "player_id": 40,
+      "reason": "Doniesienia o imprezie do 5 rano; autor nadal spodziewa się gry"
+     },
+     {
+      "player_id": 166,
+      "reason": "Autor nie wierzy w posadzenie go na ławce mimo formy Madjo"
+     }
+    ],
+    "chips": [],
+    "own_plans": "Bez transferu w 15. kolejce (0,6 w banku), żeby mieć 3 wolne w 16.; kapitan Haaland, Raya w bramce (możliwy Kinsky), Rogers i Calvert-Lewin na ławce. W 16. kolejce możliwe Jackson na Thiago lub Barry'ego i wymiana Konsy. Wszystkie chipy z pierwszej połowy sezonu już wykorzystane."
+   }
+  },
+  {
+   "id": "YM5joeYpr8M",
+   "channel": "FPL Focal",
+   "title": "FPL GW15 EXPERTS TEAM 🚀 430x Top 10k Finishes! 🚨",
+   "published": "2026-12-11T13:00:00+00:00",
+   "url": "https://www.youtube.com/watch?v=YM5joeYpr8M",
+   "insights": {
+    "relevant": true,
+    "gameweek": 15,
+    "summary": "Przegląd ruchów czołowych menedżerów przed GW15: większość przenosi transfer, a najczęściej kupowani są Gibbs-White, Gabriel, B.Fernandes i Barnes. Haaland ma 91% opasek kapitańskich wśród ekspertów. Część gra free hit, aby ominąć trudne mecze Bournemouth i Leeds.",
+    "captains": [
+     {
+      "player_id": 411,
+      "reason": "91% opasek ekspertów, mecz u siebie z Chelsea"
+     },
+     {
+      "player_id": 426,
+      "reason": "4% opasek ekspertów, druga opcja"
+     },
+     {
+      "player_id": 453,
+      "reason": "3% opasek ekspertów"
+     },
+     {
+      "player_id": 115,
+      "reason": "2% opasek ekspertów"
+     }
+    ],
+    "buy": [
+     {
+      "player_id": 480,
+      "reason": "Najczęściej kupowany; wyjazd do osłabionego kontuzjami i zawieszeniami Sunderlandu"
+     },
+     {
+      "player_id": 4,
+      "reason": "Drugi najczęściej kupowany przez ekspertów"
+     },
+     {
+      "player_id": 426,
+      "reason": "Często kupowany; mecz z nieszczelną obroną Crystal Palace"
+     },
+     {
+      "player_id": 453,
+      "reason": "Często kupowany; mecz z nieszczelną obroną Ipswich"
+     },
+     {
+      "player_id": 106,
+      "reason": "Dobre statystyki, mecz z Fulham bez Basseya, świetny terminarz Brentford"
+     },
+     {
+      "player_id": 115,
+      "reason": "Odpoczął w pucharach, czeka na zwrot w ofensywie"
+     },
+     {
+      "player_id": 504,
+      "reason": "Na free hit: podwojenie obrony Brighton pod czyste konto"
+     },
+     {
+      "player_id": 112,
+      "reason": "Na free hit: ostatnio bardzo szczelna obrona Spurs"
+     },
+     {
+      "player_id": 496,
+      "reason": "Na free hit: duża szansa na czyste konto z Hull"
+     },
+     {
+      "player_id": 449,
+      "reason": "Ofensywny potencjał przeciwko Ipswich, choć miejsce niepewne"
+     }
+    ],
+    "sell": [
+     {
+      "player_id": 40,
+      "reason": "Wielu ekspertów zamienia go na Gibbs-White'a"
+     },
+     {
+      "player_id": 154,
+      "reason": "Wielu ekspertów zamienia go na Gibbs-White'a"
+     }
+    ],
+    "keep": [
+     {
+      "player_id": 411,
+      "reason": "Zostaje w składzie: karne, stałe fragmenty, niezły mecz"
+     },
+     {
+      "player_id": 480,
+      "reason": "Zostaje w składzie: karne, stałe fragmenty, niezły mecz"
+     },
+     {
+      "player_id": 124,
+      "reason": "Zostaje w składzie: karne, stałe fragmenty, niezły mecz"
+     },
+     {
+      "player_id": 8,
+      "reason": "Po odpoczynku w Lidze Mistrzów raczej zagra"
+     }
+    ],
+    "avoid": [
+     {
+      "player_id": 5,
+      "reason": "Niepewne minuty"
+     },
+     {
+      "player_id": 31,
+      "reason": "Niepewne minuty"
+     }
+    ],
+    "news": [
+     {
+      "player_id": 356,
+      "reason": "Uraz kolana; duża szansa, że opuści mecz z Leeds"
+     },
+     {
+      "player_id": 268,
+      "reason": "Kontuzja, pauza 4-6 tygodni"
+     },
+     {
+      "player_id": 269,
+      "reason": "Kontuzja, pauza około 8 tygodni"
+     },
+     {
+      "player_id": 257,
+      "reason": "Zawieszony na najbliższy mecz"
+     },
+     {
+      "player_id": 533,
+      "reason": "Nadal zawieszony"
+     },
+     {
+      "player_id": 532,
+      "reason": "Kontuzjowany"
+     },
+     {
+      "player_id": 542,
+      "reason": "Kontuzjowany"
+     },
+     {
+      "player_id": 545,
+      "reason": "Zszedł z urazem w pucharach, prawdopodobnie łydka"
+     },
+     {
+      "player_id": 115,
+      "reason": "Jedna żółta kartka od zawieszenia"
+     },
+     {
+      "player_id": 124,
+      "reason": "Jedna żółta kartka od zawieszenia"
+     },
+     {
+      "player_id": 68,
+      "reason": "Jedna żółta kartka od zawieszenia"
+     }
+    ],
+    "chips": [
+     "Free hit w GW15 ma sens przy wielu zawodnikach Bournemouth i Leeds; w GW16 wracają dobre mecze.",
+     "Część ekspertów zachowuje free hit na falę zawieszeń za kartki lub na GW19.",
+     "Bench boost po wildcardzie najlepiej w GW16, ewentualnie w GW18.",
+     "GW25 może być podwójna, a GW30 pusta dla części klubów; w GW30 free hit może nie być konieczny."
+    ],
+    "own_plans": "Autor gra free hit w GW15: Kinsky; De Cuyper, Vuskovic, Van Hecke, Hall; B.Fernandes, Barnes, Gibbs-White, Groß; Haaland, Thiago."
+   }
+  },
+  {
+   "id": "N_ZiOf6_SyY",
+   "channel": "FPL Focal",
+   "title": "MY FPL GW15 TEAM SELECTION! 💥 TRANSFER MADE! ✅",
+   "published": "2026-12-11T00:00:00+00:00",
+   "url": "https://www.youtube.com/watch?v=N_ZiOf6_SyY",
+   "insights": {
+    "relevant": true,
+    "gameweek": 15,
+    "summary": "Po udanym Free Hit autor wraca do poprzedniego składu i już przed GW15 wymienił Palmera na Gibbs-White'a, a opaskę daje Haalandowi. W kolejnych kolejkach planuje zamienić Jacksona na Calvert-Lewina, a w GW17 sprowadzić Van Dijka. Ostrzega przed bardzo napiętym terminarzem od GW17 i ryzykiem zawieszeń za kartki.",
+    "captains": [
+     {
+      "player_id": 411,
+      "reason": "12 goli w 14 meczach, strzela od czterech spotkań, mecz u siebie z Chelsea."
+     },
+     {
+      "player_id": 480,
+      "reason": "Wicekapitan autora, duży potencjał w tej kolejce; z Hull też kandydat na opaskę."
+     }
+    ],
+    "buy": [
+     {
+      "player_id": 480,
+      "reason": "Karne, część stałych fragmentów, gra pełne mecze, świetny terminarz świąteczny."
+     },
+     {
+      "player_id": 346,
+      "reason": "Na GW16 (Fulham u siebie): lepszy i tańszy od Jacksona, gra karne."
+     },
+     {
+      "player_id": 356,
+      "reason": "Plan na GW17: świetny długi terminarz i groźny przy stałych fragmentach."
+     }
+    ],
+    "sell": [
+     {
+      "player_id": 154,
+      "reason": "Sprzedany za Gibbs-White'a ze względu na budżet i ścieżkę transferową."
+     },
+     {
+      "player_id": 166,
+      "reason": "Plan sprzedaży na GW16: wczesne zmiany, brak karnych, gorszy terminarz Villi."
+     }
+    ],
+    "keep": [],
+    "avoid": [
+     {
+      "player_id": 165,
+      "reason": "Dopiero wrócił po kontuzji, raczej nie zagra wszystkich meczów w napiętym terminarzu."
+     }
+    ],
+    "news": [
+     {
+      "player_id": 486,
+      "reason": "Podobno pauzuje do stycznia; Gibbs-White przejął część stałych fragmentów."
+     },
+     {
+      "player_id": 356,
+      "reason": "Poza kadrą na mecz Ligi Mistrzów z powodu spuchniętego kolana."
+     },
+     {
+      "player_id": 165,
+      "reason": "Dopiero wrócił po kontuzji; występ z City niepewny."
+     },
+     {
+      "player_id": 115,
+      "reason": "Zagrożony zawieszeniem: kolejna żółta kartka wykluczy go z następnego meczu."
+     },
+     {
+      "player_id": 566,
+      "reason": "Zagrożony zawieszeniem: kolejna żółta kartka wykluczy go z następnego meczu."
+     }
+    ],
+    "chips": [],
+    "own_plans": "Transfer Palmer -> Gibbs-White już zrobiony, 0 wolnych transferów; kapitan Haaland, wicekapitan Gibbs-White. W GW16 planuje Jackson -> Calvert-Lewin, a w GW17 Mendy -> Van Dijk, z możliwą zmianą planu przy kontuzjach lub zawieszeniach."
+   }
+  },
+  {
+   "id": "n788WFFr0RM",
+   "channel": "FPL Raptor",
+   "title": "SELL JACKSON? START DCL? 🤔 | FPL GW15 FINAL DECISIONS 🚀 | Fantasy Premier League Tips 2026/27",
+   "published": "2026-12-11T17:00:00+00:00",
+   "url": "https://www.youtube.com/watch?v=n788WFFr0RM",
+   "insights": {
+    "relevant": true,
+    "gameweek": 15,
+    "summary": "Na GW15 autor kapitanuje Haalanda i radzi nie przepalać transferów: zatrzymać jeszcze tydzień Jacksona, Manzambiego, Taverniera i Evanilsona. Do sprzedaży wskazuje przede wszystkim Konsę i Calafioriego, a także Palmera, odpuścić radzi João Pedro. Najmocniej chwali Gibbsa-White'a jako pomocnika na świąteczny maraton.",
+    "captains": [
+     {
+      "player_id": 411,
+      "reason": "Gra u siebie, największe zagrożenie bramkowe, karne; najlepsza opcja"
+     },
+     {
+      "player_id": 426,
+      "reason": "Crystal Palace ma najgorszą defensywę, spodziewany mecz z wieloma golami"
+     },
+     {
+      "player_id": 480,
+      "reason": "Talizman drużyny, karne, wiele dróg do punktów, słaby w obronie rywal"
+     },
+     {
+      "player_id": 453,
+      "reason": "Wykonuje karne, spore zagrożenie bramkowe, przyzwoity mecz"
+     },
+     {
+      "player_id": 115,
+      "reason": "Gra u siebie, szansa na czyste konto, duży potencjał ofensywny"
+     }
+    ],
+    "buy": [
+     {
+      "player_id": 480,
+      "reason": "Prawdopodobnie najlepszy pomocnik na intensywny okres świąteczny"
+     },
+     {
+      "player_id": 115,
+      "reason": "Prawdopodobnie najlepszy obrońca w FPL"
+     },
+     {
+      "player_id": 87,
+      "reason": "Tani, solidna obrona Brentford, grał każdą minutę, groźny przy stałych fragmentach"
+     },
+     {
+      "player_id": 4,
+      "reason": "Ulepszenie w miejsce Van Dijka, jeśli stać cię na transfer"
+     },
+     {
+      "player_id": 504,
+      "reason": "Główny kandydat na zastępstwo za Van Dijka lub Konsę"
+     },
+     {
+      "player_id": 453,
+      "reason": "Pewny wykonawca karnych; jeśli kupować, to teraz, przed meczem z Ipswich"
+     }
+    ],
+    "sell": [
+     {
+      "player_id": 31,
+      "reason": "Rotacja z Salibą, są lepsi obrońcy bez ryzyka"
+     },
+     {
+      "player_id": 8,
+      "reason": "Niepewne minuty, często nie dotrwa do 60., małe zagrożenie w ataku"
+     },
+     {
+      "player_id": 154,
+      "reason": "Bardzo drogi, od dawna brak regularności; Gibbs-White lepszy i tańszy"
+     },
+     {
+      "player_id": 112,
+      "reason": "Można przetrzymać na GW15, od GW16 sprzedać z powodu terminarza i formy"
+     },
+     {
+      "player_id": 165,
+      "reason": "Powrót po kontuzji wciąż się przeciąga; na razie odpuścić"
+     }
+    ],
+    "keep": [
+     {
+      "player_id": 166,
+      "reason": "Numer jeden w ataku, prawdopodobnie zagra z Coventry 65-70 minut"
+     },
+     {
+      "player_id": 53,
+      "reason": "Zatrzymać na mecz z Coventry, choć minuty niepewne"
+     },
+     {
+      "player_id": 68,
+      "reason": "Od GW16 Bournemouth ma świetny terminarz"
+     },
+     {
+      "player_id": 79,
+      "reason": "Od GW16 Bournemouth ma świetny terminarz"
+     },
+     {
+      "player_id": 356,
+      "reason": "Poczekać na więcej informacji; jeśli gra mimo urazu, to świetna opcja"
+     },
+     {
+      "player_id": 379,
+      "reason": "Świetne statystyki, bardzo wartościowy mimo możliwej rotacji"
+     },
+     {
+      "player_id": 249,
+      "reason": "Tani, świetne statystyki i daje liczby"
+     },
+     {
+      "player_id": 40,
+      "reason": "Tańszy od Palmera, poprawiający się terminarz Chelsea, dobry sezon"
+     },
+     {
+      "player_id": 15,
+      "reason": "Nie jest złym wyborem, autor sam go zostawia"
+     },
+     {
+      "player_id": 124,
+      "reason": "Statystyki jak Barnes, karne i stałe fragmenty; nie warto wymieniać"
+     }
+    ],
+    "avoid": [
+     {
+      "player_id": 356,
+      "reason": "Kontuzja kolana, nie kupować teraz"
+     },
+     {
+      "player_id": 165,
+      "reason": "Nawet po powrocie prawdopodobnie ograniczone minuty"
+     }
+    ],
+    "news": [
+     {
+      "player_id": 165,
+      "reason": "Alonso: w przyszłym tygodniu więcej treningów; na GW15 raczej niegotowy"
+     },
+     {
+      "player_id": 356,
+      "reason": "Problem z kolanem, nie trenował; występ w GW15 pod znakiem zapytania"
+     },
+     {
+      "player_id": 12,
+      "reason": "Jeszcze nie trenuje z drużyną; autor spodziewa się powrotu do składu w styczniu"
+     },
+     {
+      "player_id": 339,
+      "reason": "Autor: Collins nadal poza grą"
+     },
+     {
+      "player_id": 93,
+      "reason": "Kontuzja w środku tygodnia w meczu z Oxfordem"
+     },
+     {
+      "player_id": 268,
+      "reason": "Sześć tygodni przerwy, dostępny najwcześniej w styczniu"
+     },
+     {
+      "player_id": 372,
+      "reason": "Liverpool może w GW15 zagrać bez niego"
+     }
+    ],
+    "chips": [
+     "Autor nie używa Free Hit w GW15, bo brakuje atrakcyjnych meczów do zaatakowania.",
+     "Free Hit ewentualnie w GW16, choć autor wolałby zachować go na GW17, 18 lub 19."
+    ],
+    "own_plans": "Zostawia darmowy transfer (ma 1,6 mln w banku) i daje opaskę Haalandowi. Rozważał Ødegaard na Barnesa i Jackson na Thiago, ale rezygnuje; w GW16 przy dwóch transferach może sprzedać Jacksona, Ødegaarda lub Van Hecke."
+   }
+  },
+  {
+   "id": "8kCGP_EEyeo",
+   "channel": "FPL Raptor",
+   "title": "MY FPL GW15 TEAM SELECTION 🚀 | SELL JACKSON? 🤔 |  Fantasy Premier League Tips 2026/27",
+   "published": "2026-12-11T00:00:00+00:00",
+   "url": "https://www.youtube.com/watch?v=8kCGP_EEyeo",
+   "insights": {
+    "relevant": true,
+    "gameweek": 15,
+    "summary": "Autor na GW15 nie planuje transferu: daje opaskę Haalandowi, zostawia Jacksona (spodziewa się go w podstawowym składzie) i zachowuje darmowy transfer. Od GW16 rozważa sprzedaż Van Hecke oraz zakup Hilla, Evanilsona lub Thiago i zastanawia się nad Gabrielem. Free Hit chce najchętniej zagrać w GW17, zależnie od zawieszeń za kartki.",
+    "captains": [
+     {
+      "player_id": 411,
+      "reason": "Chelsea gra w kratkę w obronie, a Haaland zwykle strzela i wykonuje karne"
+     }
+    ],
+    "buy": [
+     {
+      "player_id": 60,
+      "reason": "Od GW16 podwojenie świetnej obrony Bournemouth z dobrym terminarzem"
+     },
+     {
+      "player_id": 79,
+      "reason": "Od GW16 bardzo dobry, długi terminarz, o ile gra w podstawie"
+     },
+     {
+      "player_id": 106,
+      "reason": "Od GW16 ciekawy: świetne statystyki, rzuty karne i dobre mecze"
+     },
+     {
+      "player_id": 4,
+      "reason": "Autor bardzo chce go mieć: czyste konta, bonusy i zagrożenie, ale drogi"
+     },
+     {
+      "player_id": 87,
+      "reason": "Sensowny piąty obrońca, solidna defensywa Brentford; raczej nie w tej kolejce"
+     }
+    ],
+    "sell": [
+     {
+      "player_id": 112,
+      "reason": "Od GW16 najbardziej prawdopodobny obrońca do sprzedania"
+     }
+    ],
+    "keep": [
+     {
+      "player_id": 166,
+      "reason": "Powinien zacząć z Coventry: pochwała Emery'ego i długa przerwa; minuty niepewne"
+     },
+     {
+      "player_id": 15,
+      "reason": "Terminarz Arsenalu poprawia się od GW16; niepokoją wczesne zmiany"
+     },
+     {
+      "player_id": 124,
+      "reason": "Niedoceniany: kreuje, strzela, wykonuje karne; dobre mecze z Evertonem i Ipswich"
+     },
+     {
+      "player_id": 366,
+      "reason": "Gra bardzo dobrze i ma dobry terminarz"
+     },
+     {
+      "player_id": 480,
+      "reason": "Karne, stałe fragmenty, wyższa pozycja na boisku i dobry terminarz"
+     },
+     {
+      "player_id": 68,
+      "reason": "Ławka w GW15 z Arsenalem, ale od GW16 świetny terminarz Bournemouth"
+     },
+     {
+      "player_id": 566,
+      "reason": "Kompletny pakiet: czyste konta, bonusy, atak i terminarz; nie sprzeda mimo kartek"
+     },
+     {
+      "player_id": 115,
+      "reason": "Bardzo ofensywny obrońca, zostaje mimo czterech żółtych kartek"
+     },
+     {
+      "player_id": 346,
+      "reason": "Świetna forma, może strzelić lub asystować przeciwko Liverpoolowi"
+     }
+    ],
+    "avoid": [
+     {
+      "player_id": 426,
+      "reason": "Gibbs-White równie dobry, a o ponad 3,5 mln tańszy"
+     },
+     {
+      "player_id": 154,
+      "reason": "Najpierw chce zobaczyć regularne punkty"
+     },
+     {
+      "player_id": 40,
+      "reason": "Na razie nie kusi, chce zobaczyć więcej"
+     },
+     {
+      "player_id": 165,
+      "reason": "Niepewne minuty, a w GW15 wyjazd na City"
+     },
+     {
+      "player_id": 453,
+      "reason": "Świetna forma i karne, ale po Ipswich terminarz Newcastle się pogarsza"
+     }
+    ],
+    "news": [
+     {
+      "player_id": 115,
+      "reason": "Ma cztery żółte kartki"
+     },
+     {
+      "player_id": 124,
+      "reason": "Ma cztery żółte kartki, zagrożony zawieszeniem na GW16"
+     },
+     {
+      "player_id": 68,
+      "reason": "Ma cztery żółte kartki"
+     },
+     {
+      "player_id": 566,
+      "reason": "Ma cztery żółte kartki"
+     },
+     {
+      "player_id": 472,
+      "reason": "Ma cztery żółte kartki"
+     },
+     {
+      "player_id": 346,
+      "reason": "Ma trzy żółte kartki; w GW14 dał 26 punktów jako kapitan autora"
+     },
+     {
+      "player_id": 112,
+      "reason": "Ma trzy żółte kartki"
+     },
+     {
+      "player_id": 356,
+      "reason": "Nie zaczął w Lidze Mistrzów (oficjalnie odpoczynek); plotki o absencji z Leeds"
+     },
+     {
+      "player_id": 15,
+      "reason": "Często zmieniany około 60. minuty; plotki o chorobie"
+     },
+     {
+      "player_id": 166,
+      "reason": "Zmieniony w 59. minucie w GW14; nie wykonuje karnych"
+     }
+    ],
+    "chips": [
+     "Free Hit w GW15 raczej nie, chyba że wypadnie np. Haaland lub Wirtz.",
+     "GW16: przy mocnym składzie spróbować przejść bez Free Hit, o ile nie będzie wielu zawieszeń.",
+     "GW17 to preferowana kolejka na Free Hit; możliwe też GW19 (ostatnia szansa), zależnie od zawieszeń."
+    ],
+    "own_plans": "Zachować darmowy transfer (1,6 mln w banku), kapitan Haaland, w bramce Kinsky; w GW16 prawdopodobnie kupić Evanilsona lub Thiago albo obrońcę (np. Hilla), a Free Hit trzymać raczej na GW17."
+   }
+  },
+  {
+   "id": "6mFz8hbBLrQ",
+   "channel": "FPL Mate",
+   "title": "FPL GW15 Team Selection: Transfers & Bench Decisions ✅ | Strategy & Captain",
+   "published": "2026-12-11T00:00:00+00:00",
+   "url": "https://www.youtube.com/watch?v=6mFz8hbBLrQ",
+   "insights": {
+    "relevant": true,
+    "gameweek": 15,
+    "summary": "Autor planuje zachować darmowy transfer w GW15 i dać opaskę Haalandowi (wicekapitan Barnes). W GW16 chce dwóch ruchów: Jackson na Thiago i Mbeumo na Gibbs-White'a. Broni trzymania Großa, Jacksona i Rogersa oraz stawia na defensywy Arsenalu i Brighton.",
+    "captains": [
+     {
+      "player_id": 411,
+      "reason": "Oczywisty wybór: City u siebie z Chelsea, najwyższe prognozy goli, forma wróciła"
+     },
+     {
+      "player_id": 453,
+      "reason": "Wicekapitan: najwięcej strzałów w Newcastle, mecz z Ipswich"
+     },
+     {
+      "player_id": 115,
+      "reason": "Różnicowa opcja: z Evertonem wysokie szanse na czyste konto i gole"
+     },
+     {
+      "player_id": 426,
+      "reason": "Warto rozważyć, jeśli jest już w składzie"
+     }
+    ],
+    "buy": [
+     {
+      "player_id": 106,
+      "reason": "Świetny terminarz od GW16, pełne 90 minut i karne"
+     },
+     {
+      "player_id": 480,
+      "reason": "Pewne minuty, stałe fragmenty i karne; dobry terminarz od GW16"
+     },
+     {
+      "player_id": 346,
+      "reason": "Można kupić na GW15: Liverpool osłabiony w środku pola i obronie"
+     },
+     {
+      "player_id": 362,
+      "reason": "Możliwa opcja od GW17 dzięki świetnemu terminarzowi Liverpoolu"
+     }
+    ],
+    "sell": [
+     {
+      "player_id": 166,
+      "reason": "Wymiana na Thiago dopiero w GW16, gdy terminarz słabnie (Chelsea)"
+     },
+     {
+      "player_id": 427,
+      "reason": "Wymiana na Gibbs-White'a w GW16, przed wyjazdem na Arsenal"
+     }
+    ],
+    "keep": [
+     {
+      "player_id": 124,
+      "reason": "Mimo serii bez punktów świetne statystyki, karne i łatwiejsze mecze"
+     },
+     {
+      "player_id": 166,
+      "reason": "Na GW15 mecz z Coventry, dłuższe przerwy powinny dać więcej minut"
+     },
+     {
+      "player_id": 427,
+      "reason": "Na GW15 pewniejsze minuty, Crystal Palace traci dużo bramek"
+     },
+     {
+      "player_id": 40,
+      "reason": "Pewne 90 minut, najlepsze liczby w Chelsea i świetny nadchodzący terminarz"
+     },
+     {
+      "player_id": 453,
+      "reason": "Karne, najwięcej strzałów i przyjemny mecz z Ipswich"
+     },
+     {
+      "player_id": 366,
+      "reason": "Niesamowita forma, można mu zaufać mimo meczu z Leeds"
+     },
+     {
+      "player_id": 115,
+      "reason": "Świetne statystyki ofensywne i korzystne dwa najbliższe mecze"
+     }
+    ],
+    "avoid": [],
+    "news": [
+     {
+      "player_id": 356,
+      "reason": "Uraz kolana; według źródeł autora występ w GW15 mało prawdopodobny"
+     },
+     {
+      "player_id": 372,
+      "reason": "Pauzuje w GW15"
+     },
+     {
+      "player_id": 8,
+      "reason": "Nie wyszedł w Lidze Mistrzów; autor spodziewa się go w składzie w GW15"
+     },
+     {
+      "player_id": 6,
+      "reason": "Autor spodziewa się, że zagra w GW15 zamiast Konsy"
+     },
+     {
+      "player_id": 115,
+      "reason": "Jedna żółta kartka od zawieszenia na GW16"
+     },
+     {
+      "player_id": 566,
+      "reason": "Jedna żółta kartka od zawieszenia na GW16"
+     },
+     {
+      "player_id": 124,
+      "reason": "Jedna żółta kartka od zawieszenia na GW16"
+     },
+     {
+      "player_id": 106,
+      "reason": "Kartka w GW15 może oznaczać zawieszenie"
+     }
+    ],
+    "chips": [],
+    "own_plans": "W GW15 bez transferów (1 darmowy, 1,7 mln w banku), kapitan Haaland, wicekapitan Barnes, w składzie Calvert-Lewin, Rogers na ławce. W GW16 planuje Jackson na Thiago i Mbeumo na Gibbs-White'a, później ewentualnie Calafiori na Jacqueta i gromadzenie transferów."
+   }
+  },
+  {
+   "id": "ZKwloffkyOM",
+   "channel": "FPL Mate",
+   "title": "FPL GW15 EXPERT Transfer Trends & Free Hit Team! 🧠 100 Experts Reveal Gameweek 15 Team Plans",
+   "published": "2026-12-10T00:00:00+00:00",
+   "url": "https://www.youtube.com/watch?v=ZKwloffkyOM",
+   "insights": {
+    "relevant": true,
+    "gameweek": 15,
+    "summary": "Trendy 100 ekspertów przed GW15: ponad połowa nie robi transferu, a 9% gra Free Hit; brak silnych trendów transferowych i nie warto wymuszać ruchów. Haaland jest zdecydowanym wyborem na kapitana (85%), a popularność wśród ekspertów budują Wirtz, Barnes, Gibbs-White i Calvert-Lewin.",
+    "captains": [
+     {
+      "player_id": 411,
+      "reason": "85% ekspertów daje mu opaskę; mecz u siebie z Chelsea"
+     },
+     {
+      "player_id": 426,
+      "reason": "Ciekawa alternatywa; wybiera go 6% ekspertów"
+     },
+     {
+      "player_id": 453,
+      "reason": "Słaby trend (4%), wyjazdowy mecz z Ipswich"
+     }
+    ],
+    "buy": [
+     {
+      "player_id": 366,
+      "reason": "Lider transferów ekspertów, naturalny zastępca Palmera i Rogersa"
+     },
+     {
+      "player_id": 453,
+      "reason": "Umacnia się w szablonie, budżetowy zastępca pomocników"
+     },
+     {
+      "player_id": 480,
+      "reason": "Stale zyskuje wśród ekspertów, dobry zastępca w pomocy"
+     },
+     {
+      "player_id": 346,
+      "reason": "Pięć transferów, będzie w ponad połowie składów ekspertów"
+     },
+     {
+      "player_id": 106,
+      "reason": "Rosnąca popularność; dobry ruch wyprzedzający trend"
+     },
+     {
+      "player_id": 504,
+      "reason": "Niskopriorytetowe wzmocnienie obrony; popularny w składach Free Hit"
+     },
+     {
+      "player_id": 4,
+      "reason": "Opcja do obrony, jeśli pozwala budżet"
+     },
+     {
+      "player_id": 124,
+      "reason": "Ewentualna alternatywa dla Palmera, jeśli go nie masz"
+     }
+    ],
+    "sell": [
+     {
+      "player_id": 154,
+      "reason": "Średni priorytet; zatrzymać, jeśli masz już Wirtza, Gibbs-White'a i Barnesa"
+     },
+     {
+      "player_id": 40,
+      "reason": "Niski priorytet; można zamienić na Wirtza, Gibbs-White'a lub Barnesa"
+     },
+     {
+      "player_id": 368,
+      "reason": "Zostało tylko trzech właścicieli wśród ekspertów; warto rozważyć sprzedaż"
+     },
+     {
+      "player_id": 379,
+      "reason": "Niski priorytet; zamiana na Calvert-Lewina lub Thiago"
+     },
+     {
+      "player_id": 53,
+      "reason": "Niepewne minuty przed meczem z Coventry"
+     },
+     {
+      "player_id": 8,
+      "reason": "Niski priorytet; można zamienić na Vuskovica lub Gabriela"
+     },
+     {
+      "player_id": 31,
+      "reason": "Niski priorytet; można zamienić na Vuskovica lub Gabriela"
+     }
+    ],
+    "keep": [
+     {
+      "player_id": 427,
+      "reason": "Często w składach Free Hit, więc warto zatrzymać mimo sprzedaży"
+     },
+     {
+      "player_id": 166,
+      "reason": "Sprzedaje go tylko 6% posiadaczy wśród ekspertów"
+     },
+     {
+      "player_id": 112,
+      "reason": "Dobry mecz z Hull; sprzedaż w tym tygodniu zaskakuje"
+     }
+    ],
+    "avoid": [
+     {
+      "player_id": 428,
+      "reason": "Żaden ekspert nie sprowadza go w transferach"
+     }
+    ],
+    "news": [],
+    "chips": [
+     "Free Hit gra 9% ekspertów; nie jest potrzebny, jeśli masz już 6-10 zawodników z ich składu Free Hit.",
+     "Szablon Free Hit ekspertów obejmuje m.in. Rayę, Vuskovica, Van Hecke, B. Fernandesa, Gibbs-White'a, Barnesa, Mbeumo, Haalanda i Matetę.",
+     "Nikt z ekspertów nie gra w GW15 Bench Boost, Triple Captain ani Wildcard."
+    ],
+    "own_plans": "Autor jest zadowolony ze swojego składu i sugeruje, że nie potrzebuje Free Hita."
+   }
+  }
+ ],
+ "outdated_videos": [
+  {
+   "id": "L5HlT60ujJE",
+   "channel": "Angielskie Espresso",
+   "title": "KIBICE MANCHESTERU UNITED PROTESTUJĄ! ZATRZYMALI AUTOBUS | Przerwa na Kawę S08E013",
+   "published": "2026-12-08T00:00:00+00:00",
+   "url": "https://www.youtube.com/watch?v=L5HlT60ujJE",
+   "gameweek": 14
+  }
+ ],
+ "missing_videos": [
+  {
+   "id": "k28_LJpMlzU",
+   "channel": "FPL Raptor",
+   "title": "FPL GAMEWEEK 15 MEMBERS STREAM 🚨 | Fantasy Premier League 2026/27",
+   "published": "2026-12-11T18:00:00+00:00",
+   "url": "https://www.youtube.com/watch?v=k28_LJpMlzU",
+   "reason": "brak transkrypcji: _via_transcript_api: VideoUnplayable: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=k28_LJpMlzU! This is most likely caused b; _via_ytdlp: TranscriptUnavailable: [\"ERROR: [youtube] k28_LJpMlzU: This video is available to this channel's members on level: RapTier 1 (Premium)🥇 (or any"
+  },
+  {
+   "id": "tHBiPpbiulE",
+   "channel": "FPL Mate",
+   "title": "FPL GW15 | Rating Your FPL Teams ⭐️ [MEMBERS ONLY]",
+   "published": "2026-12-11T00:00:00+00:00",
+   "url": "https://www.youtube.com/watch?v=tHBiPpbiulE",
+   "reason": "brak transkrypcji: _via_transcript_api: VideoUnplayable: \nCould not retrieve a transcript for the video https://www.youtube.com/watch?v=tHBiPpbiulE! This is most likely caused b; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] tHBiPpbiulE: Join this channel to get access to members-only content like this video, and other exclu"
+  }
+ ],
+ "consensus": {
+  "captains": [
+   {
+    "player_id": 411,
+    "channels": [
+     "Angielskie Espresso",
+     "FPL Focal",
+     "FPL Harry",
+     "FPL Mate",
+     "FPL Poland",
+     "FPL Raptor",
+     "Fantasy PL",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "Oczywisty, najbezpieczniejszy wybór, najwyższe przewidywane punkty; u siebie z Chelsea"
+     },
+     {
+      "channel": "FPL Harry",
+      "video_id": "0l3jM3norWc",
+      "reason": "U siebie z Chelsea; brak w składzie równie dobrej opcji"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Najbardziej oczywisty wybór, City ma najwyższe prognozowane gole."
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Najlepszy kapitan w najbliższych kolejkach; alternatywy najwyżej w wybranych meczach wyjazdowych."
+     },
+     {
+      "channel": "Fantasy PL",
+      "video_id": "dJjdrp3Bf4U",
+      "reason": "Numer jeden; wskazują go też modele i jeden z prowadzących go wystawia"
+     },
+     {
+      "channel": "Angielskie Espresso",
+      "video_id": "j4BsXfIVT-M",
+      "reason": "W tej kolejce opaska na niego się broni, choć Chelsea bywa trudna"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "7VDx9SpfoZY",
+      "reason": "Autor daje mu opaskę w swojej drużynie, mecz u siebie z Chelsea"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "JUzeBMujQFE",
+      "reason": "Jego kapitan na tę kolejkę, na pewno zagra"
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "YM5joeYpr8M",
+      "reason": "91% opasek ekspertów, mecz u siebie z Chelsea"
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "N_ZiOf6_SyY",
+      "reason": "12 goli w 14 meczach, strzela od czterech spotkań, mecz u siebie z Chelsea."
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Gra u siebie, największe zagrożenie bramkowe, karne; najlepsza opcja"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "8kCGP_EEyeo",
+      "reason": "Chelsea gra w kratkę w obronie, a Haaland zwykle strzela i wykonuje karne"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "6mFz8hbBLrQ",
+      "reason": "Oczywisty wybór: City u siebie z Chelsea, najwyższe prognozy goli, forma wróciła"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "ZKwloffkyOM",
+      "reason": "85% ekspertów daje mu opaskę; mecz u siebie z Chelsea"
+     }
+    ],
+    "count": 8,
+    "label": "Haaland (MCI, FWD, £15.8m)"
+   },
+   {
+    "player_id": 115,
+    "channels": [
+     "Angielskie Espresso",
+     "FPL Focal",
+     "FPL Harry",
+     "FPL Mate",
+     "FPL Poland",
+     "FPL Raptor",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "U siebie z Evertonem, różnicowa opcja, odpoczywał w środku tygodnia"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Różnica: mógł ostatnio dać grube punkty, przyzwoita szansa na czyste konto."
+     },
+     {
+      "channel": "Angielskie Espresso",
+      "video_id": "j4BsXfIVT-M",
+      "reason": "Jedna z opcji: duży potencjał mimo ostatniej nieskuteczności"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "JUzeBMujQFE",
+      "reason": "Ciekawa opcja, daje mu wicekapitana; kapitanowanie obrońcy uważa za ryzykowne"
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "YM5joeYpr8M",
+      "reason": "2% opasek ekspertów"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Gra u siebie, szansa na czyste konto, duży potencjał ofensywny"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "6mFz8hbBLrQ",
+      "reason": "Różnicowa opcja: z Evertonem wysokie szanse na czyste konto i gole"
+     }
+    ],
+    "count": 7,
+    "label": "De Cuyper (BHA, DEF, £5.7m)"
+   },
+   {
+    "player_id": 426,
+    "channels": [
+     "Angielskie Espresso",
+     "FPL Focal",
+     "FPL Harry",
+     "FPL Mate",
+     "FPL Poland",
+     "FPL Raptor",
+     "Fantasy PL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "Wyjazd z Crystal Palace, ciekawa alternatywa dla Haalanda"
+     },
+     {
+      "channel": "FPL Harry",
+      "video_id": "0l3jM3norWc",
+      "reason": "Kapitan w szkicu Free Hit; spodziewane gole w meczu z Crystal Palace"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Druga różnica na mecz z Crystal Palace."
+     },
+     {
+      "channel": "Fantasy PL",
+      "video_id": "dJjdrp3Bf4U",
+      "reason": "Numer dwa: Crystal Palace ma bardzo słabą defensywę, choć statystyki słabe"
+     },
+     {
+      "channel": "Angielskie Espresso",
+      "video_id": "j4BsXfIVT-M",
+      "reason": "Crystal Palace dramatycznie broni, zwłaszcza stałe fragmenty"
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "YM5joeYpr8M",
+      "reason": "4% opasek ekspertów, druga opcja"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Crystal Palace ma najgorszą defensywę, spodziewany mecz z wieloma golami"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "6mFz8hbBLrQ",
+      "reason": "Warto rozważyć, jeśli jest już w składzie"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "ZKwloffkyOM",
+      "reason": "Ciekawa alternatywa; wybiera go 6% ekspertów"
+     }
+    ],
+    "count": 7,
+    "label": "B.Fernandes (MUN, MID, £11.6m)"
+   },
+   {
+    "player_id": 453,
+    "channels": [
+     "Angielskie Espresso",
+     "FPL Focal",
+     "FPL Mate",
+     "FPL Raptor"
+    ],
+    "mentions": [
+     {
+      "channel": "Angielskie Espresso",
+      "video_id": "j4BsXfIVT-M",
+      "reason": "Ciekawa różnica: forma, świetny mecz z Ipswich, karne, pewne minuty"
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "YM5joeYpr8M",
+      "reason": "3% opasek ekspertów"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Wykonuje karne, spore zagrożenie bramkowe, przyzwoity mecz"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "6mFz8hbBLrQ",
+      "reason": "Wicekapitan: najwięcej strzałów w Newcastle, mecz z Ipswich"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "ZKwloffkyOM",
+      "reason": "Słaby trend (4%), wyjazdowy mecz z Ipswich"
+     }
+    ],
+    "count": 4,
+    "label": "Barnes (NEW, MID, £6.4m)"
+   },
+   {
+    "player_id": 480,
+    "channels": [
+     "FPL Focal",
+     "FPL Raptor"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Focal",
+      "video_id": "N_ZiOf6_SyY",
+      "reason": "Wicekapitan autora, duży potencjał w tej kolejce; z Hull też kandydat na opaskę."
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Talizman drużyny, karne, wiele dróg do punktów, słaby w obronie rywal"
+     }
+    ],
+    "count": 2,
+    "label": "Gibbs-White (NFO, MID, £8.0m)"
+   },
+   {
+    "player_id": 366,
+    "channels": [
+     "Fantasy PL"
+    ],
+    "mentions": [
+     {
+      "channel": "Fantasy PL",
+      "video_id": "dJjdrp3Bf4U",
+      "reason": "Numer trzy jako alternatywa, razem z Isakiem; Leeds ma solidną obronę"
+     }
+    ],
+    "count": 1,
+    "label": "Wirtz (LIV, MID, £8.0m)"
+   },
+   {
+    "player_id": 379,
+    "channels": [
+     "Fantasy PL"
+    ],
+    "mentions": [
+     {
+      "channel": "Fantasy PL",
+      "video_id": "dJjdrp3Bf4U",
+      "reason": "Numer trzy razem z Wirtzem jako alternatywa dla Haalanda"
+     }
+    ],
+    "count": 1,
+    "label": "Isak (LIV, FWD, £9.4m)"
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 106,
+    "channels": [
+     "Angielskie Espresso",
+     "FPL Focal",
+     "FPL Harry",
+     "FPL Mate",
+     "FPL Poland",
+     "FPL Raptor",
+     "Fantasy PL",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "0l3jM3norWc",
+      "reason": "Świetny terminarz, 90 minut, karne; cel transferu na GW16"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Ciekawa opcja z dobrym terminarzem, choć ryzyko zawieszenia za kartki."
+     },
+     {
+      "channel": "Fantasy PL",
+      "video_id": "dJjdrp3Bf4U",
+      "reason": "Dobry moment na zakup od GW17; wysokie xG, ale cztery żółte kartki"
+     },
+     {
+      "channel": "Angielskie Espresso",
+      "video_id": "j4BsXfIVT-M",
+      "reason": "Na Free Hit: karne i dobry mecz; zwykłym transferem nie, ma 4 kartki"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "7VDx9SpfoZY",
+      "reason": "Pewne minuty w święta, dobry wybór, choć grozi zawieszenie za kartki"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "JUzeBMujQFE",
+      "reason": "Bardzo dobry od 16. kolejki, ciekawy differential"
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "YM5joeYpr8M",
+      "reason": "Dobre statystyki, mecz z Fulham bez Basseya, świetny terminarz Brentford"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "8kCGP_EEyeo",
+      "reason": "Od GW16 ciekawy: świetne statystyki, rzuty karne i dobre mecze"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "6mFz8hbBLrQ",
+      "reason": "Świetny terminarz od GW16, pełne 90 minut i karne"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "ZKwloffkyOM",
+      "reason": "Rosnąca popularność; dobry ruch wyprzedzający trend"
+     }
+    ],
+    "count": 8,
+    "label": "Thiago (BRE, FWD, £7.7m)"
+   },
+   {
+    "player_id": 480,
+    "channels": [
+     "Angielskie Espresso",
+     "FPL Focal",
+     "FPL Harry",
+     "FPL Mate",
+     "FPL Poland",
+     "FPL Raptor",
+     "Fantasy PL",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "Rzuty karne, stałe fragmenty, pełne minuty, dobra cena"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Pewne minuty, karne i stałe fragmenty, dobry kalendarz."
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Topowy zakup: świetne statystyki, pewne minuty, karne i bardzo dobry terminarz."
+     },
+     {
+      "channel": "Fantasy PL",
+      "video_id": "dJjdrp3Bf4U",
+      "reason": "Stałe fragmenty, karne, 90 minut; jeden z prowadzących chce go za Barnesa"
+     },
+     {
+      "channel": "Angielskie Espresso",
+      "video_id": "j4BsXfIVT-M",
+      "reason": "Najlepszy transfer: stałe fragmenty, świetny terminarz, pewne minuty, forma"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "7VDx9SpfoZY",
+      "reason": "Rzuty karne, pewne minuty, lepsze liczby niż Palmer i Rogers, tańszy"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "JUzeBMujQFE",
+      "reason": "Dobry wybór, ma karne; lepszy od Rogersa"
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "YM5joeYpr8M",
+      "reason": "Najczęściej kupowany; wyjazd do osłabionego kontuzjami i zawieszeniami Sunderlandu"
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "N_ZiOf6_SyY",
+      "reason": "Karne, część stałych fragmentów, gra pełne mecze, świetny terminarz świąteczny."
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Prawdopodobnie najlepszy pomocnik na intensywny okres świąteczny"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "6mFz8hbBLrQ",
+      "reason": "Pewne minuty, stałe fragmenty i karne; dobry terminarz od GW16"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "ZKwloffkyOM",
+      "reason": "Stale zyskuje wśród ekspertów, dobry zastępca w pomocy"
+     }
+    ],
+    "count": 8,
+    "label": "Gibbs-White (NFO, MID, £8.0m)"
+   },
+   {
+    "player_id": 115,
+    "channels": [
+     "Angielskie Espresso",
+     "FPL Focal",
+     "FPL Harry",
+     "FPL Poland",
+     "FPL Raptor",
+     "Fantasy PL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "Duża wartość obrony Brighton, mecze z Evertonem i Ipswich"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Świetne statystyki i forma; ma cztery żółte kartki."
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Wybitne statystyki ofensywne i tańszy niż Gabriel czy Virgil."
+     },
+     {
+      "channel": "Fantasy PL",
+      "video_id": "dJjdrp3Bf4U",
+      "reason": "Dziesięć strzałów, xG 1,5, punkty wiszą w powietrzu; ryzyko kartek i rotacji"
+     },
+     {
+      "channel": "Angielskie Espresso",
+      "video_id": "j4BsXfIVT-M",
+      "reason": "Must have na Free Hicie, bardzo dużo strzela"
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "YM5joeYpr8M",
+      "reason": "Odpoczął w pucharach, czeka na zwrot w ofensywie"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Prawdopodobnie najlepszy obrońca w FPL"
+     }
+    ],
+    "count": 6,
+    "label": "De Cuyper (BHA, DEF, £5.7m)"
+   },
+   {
+    "player_id": 4,
+    "channels": [
+     "FPL Focal",
+     "FPL Harry",
+     "FPL Mate",
+     "FPL Poland",
+     "FPL Raptor"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "Korzystny terminarz Arsenalu, jeśli pozwala na to struktura składu"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Najpewniejsza opcja z obrony Arsenalu, fajny terminarz i atut ofensywny."
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "YM5joeYpr8M",
+      "reason": "Drugi najczęściej kupowany przez ekspertów"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Ulepszenie w miejsce Van Dijka, jeśli stać cię na transfer"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "8kCGP_EEyeo",
+      "reason": "Autor bardzo chce go mieć: czyste konta, bonusy i zagrożenie, ale drogi"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "ZKwloffkyOM",
+      "reason": "Opcja do obrony, jeśli pozwala budżet"
+     }
+    ],
+    "count": 5,
+    "label": "Gabriel (ARS, DEF, £8.2m)"
+   },
+   {
+    "player_id": 366,
+    "channels": [
+     "Angielskie Espresso",
+     "FPL Harry",
+     "FPL Mate",
+     "FPL Poland",
+     "Fantasy PL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "Świetna forma, duże zagrożenie z gry, dobry terminarz Liverpoolu"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Świetna forma, najlepsza opcja ofensywna Liverpoolu."
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Statystyki niemal jak Gibbs-White i lepsi partnerzy; bardzo dobra opcja."
+     },
+     {
+      "channel": "Fantasy PL",
+      "video_id": "dJjdrp3Bf4U",
+      "reason": "Kupno wciąż ma sens mimo braku punktów"
+     },
+     {
+      "channel": "Angielskie Espresso",
+      "video_id": "j4BsXfIVT-M",
+      "reason": "W dobrej formie i punktuje, wciąż polecany transfer"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "ZKwloffkyOM",
+      "reason": "Lider transferów ekspertów, naturalny zastępca Palmera i Rogersa"
+     }
+    ],
+    "count": 5,
+    "label": "Wirtz (LIV, MID, £8.0m)"
+   },
+   {
+    "player_id": 453,
+    "channels": [
+     "Angielskie Espresso",
+     "FPL Focal",
+     "FPL Mate",
+     "FPL Poland",
+     "FPL Raptor"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Pewny skład, 90 minut, karne; dobry moment na zakup."
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Pewny skład i minuty, prawdopodobnie karne, dużo okazji."
+     },
+     {
+      "channel": "Angielskie Espresso",
+      "video_id": "j4BsXfIVT-M",
+      "reason": "Forma, pewne minuty, karne; dobry zamiennik Manzambiego, must have na FH"
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "YM5joeYpr8M",
+      "reason": "Często kupowany; mecz z nieszczelną obroną Ipswich"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Pewny wykonawca karnych; jeśli kupować, to teraz, przed meczem z Ipswich"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "ZKwloffkyOM",
+      "reason": "Umacnia się w szablonie, budżetowy zastępca pomocników"
+     }
+    ],
+    "count": 5,
+    "label": "Barnes (NEW, MID, £6.4m)"
+   },
+   {
+    "player_id": 504,
+    "channels": [
+     "FPL Focal",
+     "FPL Harry",
+     "FPL Mate",
+     "FPL Poland",
+     "FPL Raptor"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "Duża wartość obrony Brighton, mecze z Evertonem i Ipswich"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Groźny przy stałych fragmentach, dobre dwa najbliższe mecze."
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "YM5joeYpr8M",
+      "reason": "Na free hit: podwojenie obrony Brighton pod czyste konto"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Główny kandydat na zastępstwo za Van Dijka lub Konsę"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "ZKwloffkyOM",
+      "reason": "Niskopriorytetowe wzmocnienie obrony; popularny w składach Free Hit"
+     }
+    ],
+    "count": 5,
+    "label": "Vuskovic (BHA, DEF, £5.5m)"
+   },
+   {
+    "player_id": 362,
+    "channels": [
+     "FPL Harry",
+     "FPL Mate",
+     "FPL Poland",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "Tani obrońca Liverpoolu, mecz u siebie z Leeds"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Tańsza opcja z Liverpoolu, dwa mecze u siebie i dobry terminarz."
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "7VDx9SpfoZY",
+      "reason": "Bezpieczniejsza opcja w obronie Liverpoolu niż Van Dijk"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "6mFz8hbBLrQ",
+      "reason": "Możliwa opcja od GW17 dzięki świetnemu terminarzowi Liverpoolu"
+     }
+    ],
+    "count": 4,
+    "label": "Jacquet (LIV, DEF, £5.2m)"
+   },
+   {
+    "player_id": 60,
+    "channels": [
+     "FPL Poland",
+     "FPL Raptor",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Od GW16 świetny kalendarz, mocny w punktach za obronę."
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "7VDx9SpfoZY",
+      "reason": "Alternatywa w obronie Bournemouth do kupienia w następnej kolejce"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "JUzeBMujQFE",
+      "reason": "Alternatywa za Konsę, jeśli Silva zostanie zawieszony"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "8kCGP_EEyeo",
+      "reason": "Od GW16 podwojenie świetnej obrony Bournemouth z dobrym terminarzem"
+     }
+    ],
+    "count": 3,
+    "label": "Hill (BOU, DEF, £5.8m)"
+   },
+   {
+    "player_id": 87,
+    "channels": [
+     "FPL Poland",
+     "FPL Raptor",
+     "Fantasy PL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Tani obrońca Brentford, dobry kalendarz na pięć kolejek."
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Tani, solidny, groźny przy stałych fragmentach i ma dobry mecz."
+     },
+     {
+      "channel": "Fantasy PL",
+      "video_id": "dJjdrp3Bf4U",
+      "reason": "Tani zamiennik obrońcy z dobrym kalendarzem, choć najlepiej dopiero od GW17"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Tani, solidna obrona Brentford, grał każdą minutę, groźny przy stałych fragmentach"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "8kCGP_EEyeo",
+      "reason": "Sensowny piąty obrońca, solidna defensywa Brentford; raczej nie w tej kolejce"
+     }
+    ],
+    "count": 3,
+    "label": "Ajer (BRE, DEF, £4.6m)"
+   },
+   {
+    "player_id": 183,
+    "channels": [
+     "Angielskie Espresso",
+     "FPL Poland",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Najlepsza opcja na ósmy ofensywny slot jako piąty pomocnik."
+     },
+     {
+      "channel": "Angielskie Espresso",
+      "video_id": "j4BsXfIVT-M",
+      "reason": "Tani, na karnych, pewne minuty, mnóstwo punktów od GW6"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "JUzeBMujQFE",
+      "reason": "Dobra opcja, jeśli trzeba uwolnić pieniądze"
+     }
+    ],
+    "count": 3,
+    "label": "Rudoni (COV, MID, £5.1m)"
+   },
+   {
+    "player_id": 249,
+    "channels": [
+     "FPL Harry",
+     "FPL Poland",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "Tańsza i bardziej opłacalna alternatywa dla Isaka"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Tani napastnik do rotacji z Calvert-Lewinem."
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "JUzeBMujQFE",
+      "reason": "Tania opcja za Jacksona, dobra rotacja z Calvertem-Lewinem"
+     }
+    ],
+    "count": 3,
+    "label": "Barry (EVE, FWD, £5.7m)"
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 31,
+    "channels": [
+     "FPL Harry",
+     "FPL Mate",
+     "FPL Poland",
+     "FPL Raptor",
+     "Fantasy PL",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "Raczej nie zagra od początku; warto rozważyć wymianę na tańszego obrońcę"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Prawdopodobnie stracił skład po powrocie Saliby."
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Przetrzymać jeszcze na GW15, potem sprzedać z powodu rotacji."
+     },
+     {
+      "channel": "Fantasy PL",
+      "video_id": "dJjdrp3Bf4U",
+      "reason": "Brak pewnego miejsca w składzie, pierwszy do sprzedaży"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "7VDx9SpfoZY",
+      "reason": "Saliba wraca do składu; sprzedać wkrótce, spada cena"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "JUzeBMujQFE",
+      "reason": "Niepewne minuty; planuje wymienić od 16. kolejki"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Rotacja z Salibą, są lepsi obrońcy bez ryzyka"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "ZKwloffkyOM",
+      "reason": "Niski priorytet; można zamienić na Vuskovica lub Gabriela"
+     }
+    ],
+    "count": 6,
+    "label": "Konsa (ARS, DEF, £4.7m)"
+   },
+   {
+    "player_id": 166,
+    "channels": [
+     "FPL Focal",
+     "FPL Harry",
+     "FPL Mate",
+     "FPL Poland",
+     "Fantasy PL",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "0l3jM3norWc",
+      "reason": "Zostaje na Coventry, potem prawie na pewno sprzedaż; rywal z ławki"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Po GW15 do sprzedania: niepewne minuty i trudniejszy kalendarz."
+     },
+     {
+      "channel": "Fantasy PL",
+      "video_id": "dJjdrp3Bf4U",
+      "reason": "Słaba forma i zwykle tylko 60 minut; można wymienić na Isaka"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "JUzeBMujQFE",
+      "reason": "Po Coventry prawdopodobnie sprzedaż: drogi, bez karnych, często zmieniany"
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "N_ZiOf6_SyY",
+      "reason": "Plan sprzedaży na GW16: wczesne zmiany, brak karnych, gorszy terminarz Villi."
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "6mFz8hbBLrQ",
+      "reason": "Wymiana na Thiago dopiero w GW16, gdy terminarz słabnie (Chelsea)"
+     }
+    ],
+    "count": 6,
+    "label": "N.Jackson (AVL, FWD, £7.1m)"
+   },
+   {
+    "player_id": 154,
+    "channels": [
+     "FPL Focal",
+     "FPL Harry",
+     "FPL Mate",
+     "FPL Raptor"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "Jeśli sprzedawać gracza Chelsea, to najpierw jego, ze względu na cenę"
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "YM5joeYpr8M",
+      "reason": "Wielu ekspertów zamienia go na Gibbs-White'a"
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "N_ZiOf6_SyY",
+      "reason": "Sprzedany za Gibbs-White'a ze względu na budżet i ścieżkę transferową."
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Bardzo drogi, od dawna brak regularności; Gibbs-White lepszy i tańszy"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "ZKwloffkyOM",
+      "reason": "Średni priorytet; zatrzymać, jeśli masz już Wirtza, Gibbs-White'a i Barnesa"
+     }
+    ],
+    "count": 4,
+    "label": "Palmer (CHE, MID, £9.5m)"
+   },
+   {
+    "player_id": 8,
+    "channels": [
+     "FPL Mate",
+     "FPL Poland",
+     "FPL Raptor"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Trudno przewidzieć, kiedy zagra; są tańsze i pewniejsze opcje."
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Niepewne minuty, często nie dotrwa do 60., małe zagrożenie w ataku"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "ZKwloffkyOM",
+      "reason": "Niski priorytet; można zamienić na Vuskovica lub Gabriela"
+     }
+    ],
+    "count": 3,
+    "label": "Calafiori (ARS, DEF, £5.6m)"
+   },
+   {
+    "player_id": 40,
+    "channels": [
+     "FPL Focal",
+     "FPL Mate"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Focal",
+      "video_id": "YM5joeYpr8M",
+      "reason": "Wielu ekspertów zamienia go na Gibbs-White'a"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "ZKwloffkyOM",
+      "reason": "Niski priorytet; można zamienić na Wirtza, Gibbs-White'a lub Barnesa"
+     }
+    ],
+    "count": 2,
+    "label": "Rogers (CHE, MID, £8.0m)"
+   },
+   {
+    "player_id": 53,
+    "channels": [
+     "FPL Mate",
+     "FPL Poland"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Po GW15 do sprzedania: niepewne minuty i trudniejszy kalendarz."
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "ZKwloffkyOM",
+      "reason": "Niepewne minuty przed meczem z Coventry"
+     }
+    ],
+    "count": 2,
+    "label": "Manzambi (AVL, MID, £6.3m)"
+   },
+   {
+    "player_id": 112,
+    "channels": [
+     "FPL Raptor",
+     "Fantasy PL"
+    ],
+    "mentions": [
+     {
+      "channel": "Fantasy PL",
+      "video_id": "dJjdrp3Bf4U",
+      "reason": "Problem na później: mniej punktów za defensywę, sprzedaż po Konsie"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Można przetrzymać na GW15, od GW16 sprzedać z powodu terminarza i formy"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "8kCGP_EEyeo",
+      "reason": "Od GW16 najbardziej prawdopodobny obrońca do sprzedania"
+     }
+    ],
+    "count": 2,
+    "label": "Van Hecke (TOT, DEF, £5.3m)"
+   },
+   {
+    "player_id": 268,
+    "channels": [
+     "FPL Poland",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Kontuzja, prawdopodobnie wypada do stycznia."
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "7VDx9SpfoZY",
+      "reason": "Wypada na 4-6 tygodni, zdecydowanie sprzedać"
+     }
+    ],
+    "count": 2,
+    "label": "King (FUL, MID, £5.2m)"
+   },
+   {
+    "player_id": 427,
+    "channels": [
+     "FPL Mate",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "7VDx9SpfoZY",
+      "reason": "Niepewne minuty i Arsenal w GW16; przy darmowym transferze zmienić na Gibbs-White'a"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "6mFz8hbBLrQ",
+      "reason": "Wymiana na Gibbs-White'a w GW16, przed wyjazdem na Arsenal"
+     }
+    ],
+    "count": 2,
+    "label": "Mbeumo (MUN, MID, £7.6m)"
+   },
+   {
+    "player_id": 78,
+    "channels": [
+     "FPL Poland"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Będzie rotował z Kluivertem, teraz trudny mecz z Arsenalem."
+     }
+    ],
+    "count": 1,
+    "label": "Kroupi.Jr (BOU, MID, £7.3m)"
+   },
+   {
+    "player_id": 165,
+    "channels": [
+     "FPL Raptor"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Powrót po kontuzji wciąż się przeciąga; na razie odpuścić"
+     }
+    ],
+    "count": 1,
+    "label": "João Pedro (CHE, FWD, £7.5m)"
+   },
+   {
+    "player_id": 336,
+    "channels": [
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "7VDx9SpfoZY",
+      "reason": "Trzy tygodnie przerwy w gęstym terminarzu świątecznym"
+     }
+    ],
+    "count": 1,
+    "label": "Okafor (LEE, MID, £5.8m)"
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 40,
+    "channels": [
+     "Angielskie Espresso",
+     "FPL Harry",
+     "FPL Mate",
+     "FPL Poland",
+     "FPL Raptor",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "Terminarz Chelsea od GW16 świetny; nie sprzedawać ostatniego gracza Chelsea"
+     },
+     {
+      "channel": "FPL Harry",
+      "video_id": "0l3jM3norWc",
+      "reason": "Trudny mecz z City, ale warto go trzymać długoterminowo"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Fajny kalendarz Chelsea; nie warto pochopnie zużywać transferu."
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Gra niemal zawsze po 90 minut, zaraz dobry terminarz."
+     },
+     {
+      "channel": "Angielskie Espresso",
+      "video_id": "j4BsXfIVT-M",
+      "reason": "Przytrzymać, bo Chelsea wchodzi w bardzo dobry terminarz"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "JUzeBMujQFE",
+      "reason": "Od 16. kolejki świetny terminarz, differential"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Tańszy od Palmera, poprawiający się terminarz Chelsea, dobry sezon"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "6mFz8hbBLrQ",
+      "reason": "Pewne 90 minut, najlepsze liczby w Chelsea i świetny nadchodzący terminarz"
+     }
+    ],
+    "count": 6,
+    "label": "Rogers (CHE, MID, £8.0m)"
+   },
+   {
+    "player_id": 124,
+    "channels": [
+     "FPL Focal",
+     "FPL Harry",
+     "FPL Mate",
+     "FPL Raptor",
+     "Fantasy PL",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "0l3jM3norWc",
+      "reason": "Punkty wysychają, ale autor daje mu jeszcze szansę"
+     },
+     {
+      "channel": "Fantasy PL",
+      "video_id": "dJjdrp3Bf4U",
+      "reason": "Stałe fragmenty, karne i dobry kalendarz Brighton, absolutnie nie sprzedawać"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "JUzeBMujQFE",
+      "reason": "Tani, pewne minuty i karne"
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "YM5joeYpr8M",
+      "reason": "Zostaje w składzie: karne, stałe fragmenty, niezły mecz"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Statystyki jak Barnes, karne i stałe fragmenty; nie warto wymieniać"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "8kCGP_EEyeo",
+      "reason": "Niedoceniany: kreuje, strzela, wykonuje karne; dobre mecze z Evertonem i Ipswich"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "6mFz8hbBLrQ",
+      "reason": "Mimo serii bez punktów świetne statystyki, karne i łatwiejsze mecze"
+     }
+    ],
+    "count": 6,
+    "label": "Groß (BHA, MID, £6.3m)"
+   },
+   {
+    "player_id": 166,
+    "channels": [
+     "Angielskie Espresso",
+     "FPL Harry",
+     "FPL Mate",
+     "FPL Poland",
+     "FPL Raptor",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "Gra z Coventry; nie zamieniać jeszcze na Thiago ani Calvert-Lewina"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Na mecz z Coventry warto dać jeszcze ostatnią szansę."
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Dać jeszcze jedną szansę w meczu z Coventry mimo słabej formy."
+     },
+     {
+      "channel": "Angielskie Espresso",
+      "video_id": "j4BsXfIVT-M",
+      "reason": "Kandydat do sprzedaży, ale brak zamiennika; zostawić na tę kolejkę"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "JUzeBMujQFE",
+      "reason": "Zostaje na mecz z Coventry, gra od początku"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Numer jeden w ataku, prawdopodobnie zagra z Coventry 65-70 minut"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "8kCGP_EEyeo",
+      "reason": "Powinien zacząć z Coventry: pochwała Emery'ego i długa przerwa; minuty niepewne"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "6mFz8hbBLrQ",
+      "reason": "Na GW15 mecz z Coventry, dłuższe przerwy powinny dać więcej minut"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "ZKwloffkyOM",
+      "reason": "Sprzedaje go tylko 6% posiadaczy wśród ekspertów"
+     }
+    ],
+    "count": 6,
+    "label": "N.Jackson (AVL, FWD, £7.1m)"
+   },
+   {
+    "player_id": 379,
+    "channels": [
+     "Angielskie Espresso",
+     "FPL Harry",
+     "FPL Poland",
+     "FPL Raptor",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "Można trzymać, choć teraz nie warto go kupować"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Można przetrzymać mimo ryzyka odpoczynku przy natłoku meczów."
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Trzymać, ale teraz nie kupować; zmęczony i seria blanków."
+     },
+     {
+      "channel": "Angielskie Espresso",
+      "video_id": "j4BsXfIVT-M",
+      "reason": "Forma słabsza, ale powinien zagrać, a w ataku brak zamienników"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "7VDx9SpfoZY",
+      "reason": "Wypoczęty przed Leeds, dobre xG, trzymać na najbliższe trzy kolejki"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Świetne statystyki, bardzo wartościowy mimo możliwej rotacji"
+     }
+    ],
+    "count": 5,
+    "label": "Isak (LIV, FWD, £9.4m)"
+   },
+   {
+    "player_id": 68,
+    "channels": [
+     "FPL Harry",
+     "FPL Poland",
+     "FPL Raptor",
+     "Fantasy PL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "0l3jM3norWc",
+      "reason": "Na ławce na Arsenal; chce go mieć długoterminowo"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Trudny mecz z Arsenalem, potem rewelacyjny kalendarz."
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Nadal topowa opcja; z zakupem poczekać kolejkę z powodu kartek."
+     },
+     {
+      "channel": "Fantasy PL",
+      "video_id": "dJjdrp3Bf4U",
+      "reason": "Punktuje falami, a w kolejnych meczach ma dobrych rywali"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Od GW16 Bournemouth ma świetny terminarz"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "8kCGP_EEyeo",
+      "reason": "Ławka w GW15 z Arsenalem, ale od GW16 świetny terminarz Bournemouth"
+     }
+    ],
+    "count": 4,
+    "label": "Tavernier (BOU, MID, £7.0m)"
+   },
+   {
+    "player_id": 356,
+    "channels": [
+     "FPL Harry",
+     "FPL Poland",
+     "FPL Raptor",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "Mimo wątpliwości co do występu długoterminowo nadal dobry"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Nie sprzedawać w ciemno, czekać na informacje o kolanie."
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "7VDx9SpfoZY",
+      "reason": "Może wrócić na GW15 lub 16, nie ma powodu do paniki"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Poczekać na więcej informacji; jeśli gra mimo urazu, to świetna opcja"
+     }
+    ],
+    "count": 4,
+    "label": "Virgil (LIV, DEF, £6.5m)"
+   },
+   {
+    "player_id": 8,
+    "channels": [
+     "FPL Focal",
+     "FPL Poland",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Prawdopodobnie zagra od początku z Bournemouth, warto zaryzykować."
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "7VDx9SpfoZY",
+      "reason": "Powinien zagrać z Bournemouth, choć długofalowo trzeba będzie sprzedać"
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "YM5joeYpr8M",
+      "reason": "Po odpoczynku w Lidze Mistrzów raczej zagra"
+     }
+    ],
+    "count": 3,
+    "label": "Calafiori (ARS, DEF, £5.6m)"
+   },
+   {
+    "player_id": 112,
+    "channels": [
+     "FPL Mate",
+     "FPL Poland",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Dobra opcja, groźny przy stałych fragmentach."
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Przetrzymać i rotować; zaraz znów fajny terminarz."
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "JUzeBMujQFE",
+      "reason": "Pewny skład, zagrożenie bramkowe; nie planuje sprzedawać"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "ZKwloffkyOM",
+      "reason": "Dobry mecz z Hull; sprzedaż w tym tygodniu zaskakuje"
+     }
+    ],
+    "count": 3,
+    "label": "Van Hecke (TOT, DEF, £5.3m)"
+   },
+   {
+    "player_id": 115,
+    "channels": [
+     "FPL Mate",
+     "FPL Raptor",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "JUzeBMujQFE",
+      "reason": "Dużo daje z lewego skrzydła, trzymać mimo ryzyka kartki"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "8kCGP_EEyeo",
+      "reason": "Bardzo ofensywny obrońca, zostaje mimo czterech żółtych kartek"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "6mFz8hbBLrQ",
+      "reason": "Świetne statystyki ofensywne i korzystne dwa najbliższe mecze"
+     }
+    ],
+    "count": 3,
+    "label": "De Cuyper (BHA, DEF, £5.7m)"
+   },
+   {
+    "player_id": 154,
+    "channels": [
+     "FPL Harry",
+     "FPL Poland",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "Nie sprzedawać jednocześnie z Rogersem; dobry terminarz od GW16"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Pokazał oznaki formy; nie trzeba sprzedawać za wszelką cenę."
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "7VDx9SpfoZY",
+      "reason": "Rzuty karne i dobry terminarz od GW16, będzie różnicą"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "JUzeBMujQFE",
+      "reason": "Od 16. kolejki świetny terminarz, karne, differential"
+     }
+    ],
+    "count": 3,
+    "label": "Palmer (CHE, MID, £9.5m)"
+   },
+   {
+    "player_id": 346,
+    "channels": [
+     "FPL Harry",
+     "FPL Raptor",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "0l3jM3norWc",
+      "reason": "Trudny mecz z Liverpoolem, ale zawodnik na dłuższą metę"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "JUzeBMujQFE",
+      "reason": "Dobra wartość, karne, pewne minuty, niezły terminarz"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "8kCGP_EEyeo",
+      "reason": "Świetna forma, może strzelić lub asystować przeciwko Liverpoolowi"
+     }
+    ],
+    "count": 3,
+    "label": "Calvert-Lewin (LEE, FWD, £6.3m)"
+   },
+   {
+    "player_id": 366,
+    "channels": [
+     "FPL Mate",
+     "FPL Raptor",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "JUzeBMujQFE",
+      "reason": "Bardzo dobry terminarz Liverpoolu, trzymać długoterminowo"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "8kCGP_EEyeo",
+      "reason": "Gra bardzo dobrze i ma dobry terminarz"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "6mFz8hbBLrQ",
+      "reason": "Niesamowita forma, można mu zaufać mimo meczu z Leeds"
+     }
+    ],
+    "count": 3,
+    "label": "Wirtz (LIV, MID, £8.0m)"
+   }
+  ],
+  "avoid": [
+   {
+    "player_id": 165,
+    "channels": [
+     "FPL Focal",
+     "FPL Harry",
+     "FPL Raptor",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "Wraca po urazie, raczej nie zagra wszystkich meczów od początku"
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "7VDx9SpfoZY",
+      "reason": "Wciąż nie trenuje, niepewne minuty po powrocie"
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "N_ZiOf6_SyY",
+      "reason": "Dopiero wrócił po kontuzji, raczej nie zagra wszystkich meczów w napiętym terminarzu."
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Nawet po powrocie prawdopodobnie ograniczone minuty"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "8kCGP_EEyeo",
+      "reason": "Niepewne minuty, a w GW15 wyjazd na City"
+     }
+    ],
+    "count": 4,
+    "label": "João Pedro (CHE, FWD, £7.5m)"
+   },
+   {
+    "player_id": 426,
+    "channels": [
+     "Angielskie Espresso",
+     "FPL Harry",
+     "FPL Poland",
+     "FPL Raptor"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Harry",
+      "video_id": "9wne9vDdFe4",
+      "reason": "Autor nie jest entuzjastą kupna, ewentualnie na free hit"
+     },
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Jako transfer drogi, zaraz mecz z Arsenalem."
+     },
+     {
+      "channel": "Angielskie Espresso",
+      "video_id": "j4BsXfIVT-M",
+      "reason": "Nie kupować zwykłym transferem, forma United niepewna; na Free Hit owszem"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "8kCGP_EEyeo",
+      "reason": "Gibbs-White równie dobry, a o ponad 3,5 mln tańszy"
+     }
+    ],
+    "count": 4,
+    "label": "B.Fernandes (MUN, MID, £11.6m)"
+   },
+   {
+    "player_id": 356,
+    "channels": [
+     "FPL Poland",
+     "FPL Raptor",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Poland",
+      "video_id": "1eK_CH1JR0I",
+      "reason": "Opuchnięte kolano, duża czerwona lampka."
+     },
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "7VDx9SpfoZY",
+      "reason": "Uraz kolana i zarządzanie obciążeniem, nie kupować"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "n788WFFr0RM",
+      "reason": "Kontuzja kolana, nie kupować teraz"
+     }
+    ],
+    "count": 3,
+    "label": "Virgil (LIV, DEF, £6.5m)"
+   },
+   {
+    "player_id": 31,
+    "channels": [
+     "Angielskie Espresso",
+     "FPL Focal"
+    ],
+    "mentions": [
+     {
+      "channel": "Angielskie Espresso",
+      "video_id": "j4BsXfIVT-M",
+      "reason": "Rotacja, zmieniony w przerwie meczu Ligi Mistrzów"
+     },
+     {
+      "channel": "FPL Focal",
+      "video_id": "YM5joeYpr8M",
+      "reason": "Niepewne minuty"
+     }
+    ],
+    "count": 2,
+    "label": "Konsa (ARS, DEF, £4.7m)"
+   },
+   {
+    "player_id": 95,
+    "channels": [
+     "FPL Poland",
+     "Fantasy PL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Brentford mocno rotuje ofensywą; są lepsze opcje."
+     },
+     {
+      "channel": "Fantasy PL",
+      "video_id": "dJjdrp3Bf4U",
+      "reason": "Duża rotacja w Brentfordzie, niepotrzebne ryzyko"
+     }
+    ],
+    "count": 2,
+    "label": "O.Dango (BRE, MID, £6.2m)"
+   },
+   {
+    "player_id": 154,
+    "channels": [
+     "FPL Raptor",
+     "Fantasy PL"
+    ],
+    "mentions": [
+     {
+      "channel": "Fantasy PL",
+      "video_id": "dJjdrp3Bf4U",
+      "reason": "Na tę kolejkę bez powodu, by inwestować; lepiej tańszy Rogers lub João Pedro"
+     },
+     {
+      "channel": "FPL Raptor",
+      "video_id": "8kCGP_EEyeo",
+      "reason": "Najpierw chce zobaczyć regularne punkty"
+     }
+    ],
+    "count": 2,
+    "label": "Palmer (CHE, MID, £9.5m)"
+   },
+   {
+    "player_id": 271,
+    "channels": [
+     "FPL Poland",
+     "Fantasy PL"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "Ryzyko rotacji mimo ostatnich punktów."
+     },
+     {
+      "channel": "Fantasy PL",
+      "video_id": "dJjdrp3Bf4U",
+      "reason": "Mimo niezłego xG jeden z prowadzących nie daje się przekonać"
+     }
+    ],
+    "count": 2,
+    "label": "Muniz (FUL, FWD, £5.3m)"
+   },
+   {
+    "player_id": 428,
+    "channels": [
+     "FPL Mate",
+     "Let's Talk FPL"
+    ],
+    "mentions": [
+     {
+      "channel": "Let's Talk FPL",
+      "video_id": "JUzeBMujQFE",
+      "reason": "Nie ufa mu w dłuższej perspektywie"
+     },
+     {
+      "channel": "FPL Mate",
+      "video_id": "ZKwloffkyOM",
+      "reason": "Żaden ekspert nie sprowadza go w transferach"
+     }
+    ],
+    "count": 2,
+    "label": "Cunha (MUN, MID, £7.8m)"
+   },
+   {
+    "player_id": 4,
+    "channels": [
+     "Angielskie Espresso"
+    ],
+    "mentions": [
+     {
+      "channel": "Angielskie Espresso",
+      "video_id": "j4BsXfIVT-M",
+      "reason": "Za drogi, za mało punktów za defensywę, Arsenal w słabszej formie"
+     }
+    ],
+    "count": 1,
+    "label": "Gabriel (ARS, DEF, £8.2m)"
+   },
+   {
+    "player_id": 5,
+    "channels": [
+     "FPL Focal"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Focal",
+      "video_id": "YM5joeYpr8M",
+      "reason": "Niepewne minuty"
+     }
+    ],
+    "count": 1,
+    "label": "J.Timber (ARS, DEF, £6.5m)"
+   },
+   {
+    "player_id": 6,
+    "channels": [
+     "FPL Poland"
+    ],
+    "mentions": [
+     {
+      "channel": "FPL Poland",
+      "video_id": "2v0KqcXxkkU",
+      "reason": "W grudniu prawdopodobna rotacja, nie zagra każdego meczu."
+     }
+    ],
+    "count": 1,
+    "label": "Saliba (ARS, DEF, £5.9m)"
+   },
+   {
+    "player_id": 8,
+    "channels": [
+     "Angielskie Espresso"
+    ],
+    "mentions": [
+     {
+      "channel": "Angielskie Espresso",
+      "video_id": "j4BsXfIVT-M",
+      "reason": "Ciągła rotacja, jest wielu lepszych obrońców"
+     }
+    ],
+    "count": 1,
+    "label": "Calafiori (ARS, DEF, £5.6m)"
+   }
+  ]
+ },
+ "advice": {
+  "headline": "Zrób jeden transfer (Konsa za Ajera), resztę zachowaj, kapitan Haaland.",
+  "transfers": [
+   {
+    "out_id": 31,
+    "in_id": 87,
+    "reason": "Konsę do sprzedaży wskazuje 6 kanałów: po powrocie Saliby traci pewne miejsce w składzie (forma 1.2). Ajera polecają FPL Poland, FPL Raptor i Fantasy PL: forma 6.0, tani (£4.6m), groźny przy stałych fragmentach i ma dobry terminarz od GW16 (Newcastle u siebie, potem wyjazdy do Ipswich i Coventry). Fantasy PL uważa, że najlepiej kupić go od GW17. Bank po ruchu: £0.1m.",
+    "confidence": "średnia",
+    "out": {
+     "id": 31,
+     "label": "Konsa (ARS, DEF, £4.7m)"
+    },
+    "in": {
+     "id": 87,
+     "label": "Ajer (BRE, DEF, £4.6m)"
+    }
+   }
+  ],
+  "transfer_strategy": "Masz szacunkowo 4 darmowe transfery (limit to 5), więc jeden ruch teraz kosztuje niewiele i nie oznacza hita. Sprawdź tę liczbę w aplikacji FPL. Większość kanałów w GW15 w ogóle nie robi transferów. N.Jacksona zostaw na mecz z Coventry i sprzedaj przed GW16: po tym ruchu stać Cię na Evanilsona, Calvert-Lewina albo Barry'ego, ale na Thiago zabraknie £0.8m. Proponowane ustawienie 3-4-3: Verbruggen; De Cuyper, Ajer, Muharemović; Wirtz, Gibbs-White, Barnes, Groß; Haaland, Isak, N.Jackson. Ławka: Tzolakis, potem Rogers, Calafiori, Davis.",
+  "captain_id": 411,
+  "vice_captain_id": 453,
+  "captain_reason": "Haalanda na kapitana wskazuje wszystkie 8 kanałów; gra u siebie z Chelsea. Wicekapitan Barnes: forma 8.2, karne i wyjazd do Ipswich (trudność 2); FPL Mate też daje mu wicekapitana.",
+  "chip": null,
+  "chip_reason": "Brak dostępnych chipów według danych FPL, mimo że część autorów omawia Free Hit.",
+  "watchlist": [
+   {
+    "player_id": 31,
+    "reason": "Jeśli konferencja wskaże, że zagra od początku, transfer można odłożyć.",
+    "player": {
+     "id": 31,
+     "label": "Konsa (ARS, DEF, £4.7m)"
+    }
+   },
+   {
+    "player_id": 87,
+    "reason": "Potwierdź przed transferem, że nie ma nowych informacji o urazie lub rotacji.",
+    "player": {
+     "id": 87,
+     "label": "Ajer (BRE, DEF, £4.6m)"
+    }
+   },
+   {
+    "player_id": 379,
+    "reason": "Odpoczywał w środku tygodnia; część kanałów mówi o zmęczeniu i ryzyku rotacji.",
+    "player": {
+     "id": 379,
+     "label": "Isak (LIV, FWD, £9.4m)"
+    }
+   },
+   {
+    "player_id": 166,
+    "reason": "Powinien wyjść w podstawie, ale FPL Harry nie spodziewa się 90 minut.",
+    "player": {
+     "id": 166,
+     "label": "N.Jackson (AVL, FWD, £7.1m)"
+    }
+   },
+   {
+    "player_id": 115,
+    "reason": "Cztery żółte kartki, grozi mu zawieszenie.",
+    "player": {
+     "id": 115,
+     "label": "De Cuyper (BHA, DEF, £5.7m)"
+    }
+   },
+   {
+    "player_id": 124,
+    "reason": "Cztery żółte kartki, grozi mu zawieszenie.",
+    "player": {
+     "id": 124,
+     "label": "Groß (BHA, MID, £6.3m)"
+    }
+   }
+  ],
+  "disagreements": "Konsa: sprzedaż radzi 6 kanałów, ale FPL Poland dopuszcza przetrzymanie go jeszcze na GW15, więc to nie jest pilne. N.Jackson: 6 kanałów mówi o sprzedaży i 6 o zostawieniu na tę kolejkę, a wspólny wniosek to sprzedaż po meczu z Coventry. Calafiori: część kanałów spodziewa się go w składzie z Bournemouth, inne radzą sprzedać przez rotację. Zostaje na ławce. Rogers: większość radzi trzymać przez terminarz od GW16, ale na City lepiej go posadzić.",
+  "risks": "Lista filmów pochodzi z yt-dlp, bo RSS YouTube nie działał, więc daty publikacji są przybliżone. Dwa filmy tylko dla członków kanałów (FPL Raptor, FPL Mate) nie zostały przetworzone. Część filmów mogła powstać przed piątkowymi konferencjami. Liczba darmowych transferów jest szacowana. Wartość ep_next w danych w większości pokrywa się z formą, więc słabo uwzględnia terminarz. Muharemović gra na wyjeździe z Liverpoolem (trudność 4) przeciwko Twoim Wirtzowi i Isakowi.",
+  "captain": {
+   "id": 411,
+   "label": "Haaland (MCI, FWD, £15.8m)"
+  },
+  "vice_captain": {
+   "id": 453,
+   "label": "Barnes (NEW, MID, £6.4m)"
+  }
+ },
+ "warnings": []
+}

@@ -1,0 +1,29 @@
+{
+ "id": "nbJjpSNbT7o",
+ "channel": "Angielskie Espresso",
+ "title": "FLORIAN WIRTZ WRESZCIE SIĘ PRZEBUDZIŁ? NIEMIEC WRESZCIE GRA W PREMIER LEAGUE NA MIARĘ MOŻLIWOŚCI!",
+ "published": "2026-11-28T09:29:43+00:00",
+ "url": "https://www.youtube.com/watch?v=nbJjpSNbT7o",
+ "insights": {
+  "relevant": true,
+  "gameweek": null,
+  "summary": "Autor uważa, że Florian Wirtz po słabym pierwszym sezonie w końcu wraca do formy. W tym sezonie Premier League ma najwięcej okazji stworzonych (33), a przeciwko Manchesterowi United wykreował 10 sytuacji i zdobył gola oraz asystę. Podkreśla współpracę z trenerami i poprawę fizyczną zawodnika, ale nie rekomenduje wprost jego zakupu.",
+  "captains": [],
+  "buy": [],
+  "sell": [],
+  "keep": [],
+  "avoid": [],
+  "news": [
+   {
+    "player_id": 366,
+    "reason": "Najwięcej okazji stworzonych w PL w tym sezonie (33); 10 sytuacji, gol i asysta z Man Utd."
+   },
+   {
+    "player_id": 124,
+    "reason": "Drugi w PL pod względem stworzonych okazji w tym sezonie (31)."
+   }
+  ],
+  "chips": [],
+  "own_plans": null
+ }
+}

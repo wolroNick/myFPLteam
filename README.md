@@ -20,7 +20,9 @@ Pod spodem są zwykłe komendy: `prepare` -> `ingest` -> `context` -> `finish [-
 
 Automat, który przed każdą kolejką Fantasy Premier League:
 
-1. sprawdza nowe filmy na wybranych kanałach YouTube (RSS, filmy po deadline'ie poprzedniej kolejki),
+1. sprawdza nowe filmy na wybranych kanałach YouTube (RSS, filmy po deadline'ie poprzedniej kolejki, bez Shorts;
+   filmy, które po streszczeniu okazują się dotyczyć wcześniejszej kolejki, nie liczą się do konsensusu i są
+   wymienione osobno),
 2. pobiera transkrypcje,
 3. przez Claude wyciąga z każdego filmu konkrety: kto kapitanem, kogo kupić/sprzedać/trzymać, newsy o kontuzjach, chipy,
 4. liczy konsensus między kanałami (ilu *różnych* autorów poleca danego zawodnika),
@@ -33,7 +35,8 @@ limit 3 z klubu, hit) jest sprawdzana w kodzie niezależnie od modelu; problemy 
 ## Dane i „baza”
 
 Nie ma osobnej bazy. Stan żyje w repo jako JSON: `data/videos/*.json` (wyniki ekstrakcji, żeby nie płacić dwa razy
-za ten sam film), `data/reports/gw*.json` (raporty), `data/transcripts/*.txt.gz` (cache transkrypcji). Strona to czysty
+za ten sam film), `data/reports/gw*.json` (raporty), `data/transcripts/*.txt.gz` (cache transkrypcji - tylko lokalnie,
+wyłączony z gita w `.gitignore`, więc `finish --push` go nie publikuje). Strona to czysty
 HTML w `docs/`. Arkusz Google nie jest potrzebny; można go dodać później jako eksport, jeśli chcesz.
 
 ## Tryb API: uruchomienie w GitHub Actions (opcjonalnie)
@@ -51,8 +54,10 @@ Lokalnie: `pip install -r requirements.txt`, `export ANTHROPIC_API_KEY=...`, `py
 YouTube odrzuca pobieranie napisów z adresów IP centrów danych („Sign in to confirm you're not a bot”), więc na
 runnerach GitHub Actions to prawdopodobnie nie zadziała. Opcje:
 
-- **Najprościej:** uruchom lokalnie `python -m fpl_advisor fetch` (domowe IP), a potem `git add data/transcripts && git push`.
-  Actions użyje transkrypcji z cache i zrobi resztę. Możesz też wrzucić ręcznie plik `data/transcripts/<id_filmu>.txt`.
+- **Najprościej:** uruchom lokalnie `python -m fpl_advisor fetch` (domowe IP), a potem
+  `git add -f data/transcripts`, `git commit` i `git push`. Actions użyje transkrypcji z cache i zrobi resztę.
+  Możesz też wrzucić ręcznie plik `data/transcripts/<id_filmu>.txt`. Uwaga: w publicznym repo wypchnięte
+  transkrypcje (cudze treści) będą widoczne dla wszystkich.
 - Sekret `YT_PROXY_URL` (proxy rezydencyjne) - używany przez oba mechanizmy pobierania.
 - Zmienna `YT_COOKIES_FILE` - cookies.txt z zalogowanej przeglądarki dla `yt-dlp`.
 
@@ -61,6 +66,9 @@ Filmy bez transkrypcji są wymienione w raporcie w sekcji „Nieprzetworzone fil
 ## Konfiguracja (`config.json`)
 
 - `entry_id` - ID Twojej drużyny, `channels` - lista kanałów (feed RSS po `channel_id`),
+- `max_videos_per_channel` - ile najnowszych filmów o danej kolejce brać z jednego kanału (domyślnie 2). Filmy
+  z samą starszą kolejką w tytule są pomijane od razu; nie na temat, o starszej kolejce lub bez transkrypcji nie
+  zajmują miejsca w limicie (w trybie lokalnym zastępstwo pojawia się po ponownym `prepare`),
 - `free_transfers` - `null` = szacowane z historii (+1 na kolejkę, maks. 5, chipy WC/FH nie zużywają); podaj liczbę, żeby nadpisać,
 - `extract_model`, `advice_model` - modele Claude (ekstrakcja na tańszym modelu zmniejszy koszt),
 - `run_window_hours`, `max_transcript_chars`, `transcript_langs`.
@@ -68,3 +76,4 @@ Filmy bez transkrypcji są wymienione w raporcie w sekcji „Nieprzetworzone fil
 ## Testy
 
 `python tests/smoke.py` - cały pipeline na prawdziwych danych FPL i RSS, z atrapą Claude i transkrypcji.
+`python tests/test_selection.py` - offline: wybór filmów (limit na kanał, kolejka, pomijanie Shorts).

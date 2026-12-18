@@ -1,0 +1,221 @@
+{
+ "id": "fTzLe4RtcDA",
+ "channel": "FPL Poland",
+ "title": "KOGO WARTO KUPIĆ? RANKING ZAWODNIKÓW GW13 | FANTASY PREMIER LEAGUE 26/27",
+ "published": "2026-11-30T17:50:08+00:00",
+ "url": "https://www.youtube.com/watch?v=fTzLe4RtcDA",
+ "insights": {
+  "relevant": true,
+  "gameweek": 13,
+  "summary": "Autor (Mongo na Kapitanie) typuje ranking zawodników przed GW13 na podstawie statystyk Opta. Najmocniejsze opcje to Haaland jako kapitan, Isak i Barry w ataku oraz Szoboszlai, Wirtz i Gibbs-White w pomocy. Ostrzega przed Palmerem, Rogersem i Brunem Fernandesem, których uważa za nie wartych ceny.",
+  "captains": [
+   {
+    "player_id": 411,
+    "reason": "Dobra opcja, być może najlepszy kapitan w tej kolejce."
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 379,
+    "reason": "Super opcja, jeśli można go kupić; atak z Haalandem to dobry pomysł."
+   },
+   {
+    "player_id": 249,
+    "reason": "Bardzo dobry kalendarz i świetny stosunek potencjału do ceny."
+   },
+   {
+    "player_id": 368,
+    "reason": "W tej cenie rewelacyjna opcja, gra co mecz 90 minut."
+   },
+   {
+    "player_id": 366,
+    "reason": "Najlepsza opcja z Liverpoolu, lepsza od Szoboszlaia, ale droższa."
+   },
+   {
+    "player_id": 480,
+    "reason": "Pewny skład, minuty i karne; można wskoczyć już w tej kolejce."
+   },
+   {
+    "player_id": 453,
+    "reason": "Najlepsza opcja do 6 mln, pewny skład i stałe fragmenty."
+   },
+   {
+    "player_id": 183,
+    "reason": "Najlepsza opcja za 5,0 mln, punktuje regularnie."
+   },
+   {
+    "player_id": 290,
+    "reason": "Najlepsza opcja za 4,5 mln, ale nie licz na powtórkę punktów."
+   },
+   {
+    "player_id": 591,
+    "reason": "Opcja do 5,5 mln, punktuje i gra regularnie."
+   },
+   {
+    "player_id": 356,
+    "reason": "Super, moim zdaniem najlepszy obrońca Liverpoolu, dobry kalendarz."
+   },
+   {
+    "player_id": 362,
+    "reason": "Bardzo spoko, tańsza alternatywa dla Virgila; sam zamierza go kupić."
+   },
+   {
+    "player_id": 112,
+    "reason": "Bardzo dobry, można go kupić już teraz; dobra rotacja z Silvą i Muharemoviciem."
+   },
+   {
+    "player_id": 60,
+    "reason": "Bardzo dobra opcja, więcej defcon na 90 minut, mniej groźny przy stałych."
+   },
+   {
+    "player_id": 68,
+    "reason": "Rewelacyjny, punktuje co kolejkę, ale ma cztery żółte kartki."
+   },
+   {
+    "player_id": 334,
+    "reason": "Super opcja do obrony, najlepszy z grupy obrońców Leeds."
+   },
+   {
+    "player_id": 332,
+    "reason": "Bardzo fajna opcja za 4,5 mln, pewniejszy skład niż Gudmundsson."
+   },
+   {
+    "player_id": 598,
+    "reason": "Fajna opcja za 4,5 mln, regularnie wbija defcon."
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 154,
+    "reason": "Nie jest wart swojej ceny w obecnej formie; dobry kalendarz dopiero za kilka kolejek."
+   },
+   {
+    "player_id": 40,
+    "reason": "Chyba nawet nie wart swojej ceny; przy nim waha się najbardziej."
+   },
+   {
+    "player_id": 138,
+    "reason": "Nie jest warty swojej ceny, ale może dać punkty w najbliższych kolejkach."
+   },
+   {
+    "player_id": 427,
+    "reason": "Ryzyko rotacji i niepewne minuty; prędzej do sprzedaży niż Palmer i Rogers."
+   },
+   {
+    "player_id": 512,
+    "reason": "Ryzyko rotacji i niepewne minuty; prędzej do sprzedaży niż Palmer czy Rogers."
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 124,
+    "reason": "Top 5 pomocników, pewny skład i kalendarz; na dzikiej karcie bez wahania."
+   },
+   {
+    "player_id": 53,
+    "reason": "Wreszcie 90 minut; posadziłby go na Evertonie, zostawił na Palace i Coventry."
+   },
+   {
+    "player_id": 346,
+    "reason": "Bardzo mu się podoba, można rotować, ale przy grze co mecz jest okej."
+   },
+   {
+    "player_id": 166,
+    "reason": "Nie sprzedawać, mecze z Evertonem, Palace i Coventry, ale punktuje mniej."
+   },
+   {
+    "player_id": 15,
+    "reason": "Można trzymać, regularnie gra; kupować go raczej nie warto, Arsenal nie wygląda wybitnie."
+   },
+   {
+    "player_id": 109,
+    "reason": "Bardzo spoko, nie ma sensu transferu na bramkarza; trzymać."
+   },
+   {
+    "player_id": 31,
+    "reason": "Można przetrzymać, dopóki Saliba nie wróci; sam posadziłby go na ławce."
+   },
+   {
+    "player_id": 566,
+    "reason": "Silva jest spoko, dobra opcja na mecz z Brighton."
+   },
+   {
+    "player_id": 8,
+    "reason": "Można trzymać, ale będzie rotował; nie wiadomo, jak długo będzie grał regularnie."
+   }
+  ],
+  "avoid": [
+   {
+    "player_id": 26,
+    "reason": "Unikałbym, moim zdaniem może rotować; szkoda miejsca w składzie i transferów."
+   },
+   {
+    "player_id": 295,
+    "reason": "Spoko, ale na czterech żółtych kartkach; woli Barry'ego."
+   },
+   {
+    "player_id": 167,
+    "reason": "Nie bierzemy, też jest na czterech żółtych kartkach."
+   },
+   {
+    "player_id": 499,
+    "reason": "Usiadł na ławce, nie ma co go brać; najlepiej sprzedać przed meczem z Arsenalem."
+   },
+   {
+    "player_id": 222,
+    "reason": "Nie ma co się pchać, będzie długoterminowo rotował."
+   },
+   {
+    "player_id": 233,
+    "reason": "Okej, ale bez szału; nikt nie powinien go chcieć."
+   },
+   {
+    "player_id": 533,
+    "reason": "Absolutnie nie pchać się w obronę Sunderlandu, zdziesiątkowanego kontuzjami."
+   },
+   {
+    "player_id": 553,
+    "reason": "Nie, nie warto go brać."
+   }
+  ],
+  "news": [
+   {
+    "player_id": 330,
+    "reason": "Zawieszony na mecz z City; dla posiadaczy to nie problem."
+   },
+   {
+    "player_id": 68,
+    "reason": "Ma cztery żółte kartki i ryzyko zawieszenia na mecz z Hull."
+   },
+   {
+    "player_id": 124,
+    "reason": "Ma cztery żółte kartki, ale pecha w ostatnich tygodniach."
+   },
+   {
+    "player_id": 295,
+    "reason": "Na czterech żółtych kartkach, strzela praktycznie co kolejkę."
+   },
+   {
+    "player_id": 167,
+    "reason": "Na czterech żółtych kartkach, ryzyko zawieszenia."
+   },
+   {
+    "player_id": 8,
+    "reason": "Zszedł w przerwie meczu z City przez żółtą kartkę; będzie rotował."
+   },
+   {
+    "player_id": 504,
+    "reason": "Kontuzja stawu skokowego; konferencja jutro, nie wiadomo jak długo będzie niedostępny."
+   },
+   {
+    "player_id": 169,
+    "reason": "Kontuzja wypada na kilka tygodni, w grudniu może to oznaczać wiele kolejek."
+   }
+  ],
+  "chips": [
+   "Free hit w kolejce 14: rozważyć Barnesa (Sunderland, Ipswich, Man United) lub Bruno Fernandesa.",
+   "Emegha na Crystal Palace to ryzykowny free hitowy strzał, jeśli ktoś szuka taniej różnicy."
+  ],
+  "own_plans": "Autor zamierza kupić Jacquet'a zamiast Calafioriego; posiada Palmera i Rogersa, które chce wymienić na tańszych zawodników; ma podwojoną pomoc i jest z tego zadowolony."
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "id": "ZKwloffkyOM",
+ "channel": "FPL Mate",
+ "title": "FPL GW15 EXPERT Transfer Trends & Free Hit Team! 🧠 100 Experts Reveal Gameweek 15 Team Plans",
+ "published": "2026-12-10T00:00:00+00:00",
+ "url": "https://www.youtube.com/watch?v=ZKwloffkyOM",
+ "insights": {
+  "relevant": true,
+  "gameweek": 15,
+  "summary": "Trendy 100 ekspertów przed GW15: ponad połowa nie robi transferu, a 9% gra Free Hit; brak silnych trendów transferowych i nie warto wymuszać ruchów. Haaland jest zdecydowanym wyborem na kapitana (85%), a popularność wśród ekspertów budują Wirtz, Barnes, Gibbs-White i Calvert-Lewin.",
+  "captains": [
+   {
+    "player_id": 411,
+    "reason": "85% ekspertów daje mu opaskę; mecz u siebie z Chelsea"
+   },
+   {
+    "player_id": 426,
+    "reason": "Ciekawa alternatywa; wybiera go 6% ekspertów"
+   },
+   {
+    "player_id": 453,
+    "reason": "Słaby trend (4%), wyjazdowy mecz z Ipswich"
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 366,
+    "reason": "Lider transferów ekspertów, naturalny zastępca Palmera i Rogersa"
+   },
+   {
+    "player_id": 453,
+    "reason": "Umacnia się w szablonie, budżetowy zastępca pomocników"
+   },
+   {
+    "player_id": 480,
+    "reason": "Stale zyskuje wśród ekspertów, dobry zastępca w pomocy"
+   },
+   {
+    "player_id": 346,
+    "reason": "Pięć transferów, będzie w ponad połowie składów ekspertów"
+   },
+   {
+    "player_id": 106,
+    "reason": "Rosnąca popularność; dobry ruch wyprzedzający trend"
+   },
+   {
+    "player_id": 504,
+    "reason": "Niskopriorytetowe wzmocnienie obrony; popularny w składach Free Hit"
+   },
+   {
+    "player_id": 4,
+    "reason": "Opcja do obrony, jeśli pozwala budżet"
+   },
+   {
+    "player_id": 124,
+    "reason": "Ewentualna alternatywa dla Palmera, jeśli go nie masz"
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 154,
+    "reason": "Średni priorytet; zatrzymać, jeśli masz już Wirtza, Gibbs-White'a i Barnesa"
+   },
+   {
+    "player_id": 40,
+    "reason": "Niski priorytet; można zamienić na Wirtza, Gibbs-White'a lub Barnesa"
+   },
+   {
+    "player_id": 368,
+    "reason": "Zostało tylko trzech właścicieli wśród ekspertów; warto rozważyć sprzedaż"
+   },
+   {
+    "player_id": 379,
+    "reason": "Niski priorytet; zamiana na Calvert-Lewina lub Thiago"
+   },
+   {
+    "player_id": 53,
+    "reason": "Niepewne minuty przed meczem z Coventry"
+   },
+   {
+    "player_id": 8,
+    "reason": "Niski priorytet; można zamienić na Vuskovica lub Gabriela"
+   },
+   {
+    "player_id": 31,
+    "reason": "Niski priorytet; można zamienić na Vuskovica lub Gabriela"
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 427,
+    "reason": "Często w składach Free Hit, więc warto zatrzymać mimo sprzedaży"
+   },
+   {
+    "player_id": 166,
+    "reason": "Sprzedaje go tylko 6% posiadaczy wśród ekspertów"
+   },
+   {
+    "player_id": 112,
+    "reason": "Dobry mecz z Hull; sprzedaż w tym tygodniu zaskakuje"
+   }
+  ],
+  "avoid": [
+   {
+    "player_id": 428,
+    "reason": "Żaden ekspert nie sprowadza go w transferach"
+   }
+  ],
+  "news": [],
+  "chips": [
+   "Free Hit gra 9% ekspertów; nie jest potrzebny, jeśli masz już 6-10 zawodników z ich składu Free Hit.",
+   "Szablon Free Hit ekspertów obejmuje m.in. Rayę, Vuskovica, Van Hecke, B. Fernandesa, Gibbs-White'a, Barnesa, Mbeumo, Haalanda i Matetę.",
+   "Nikt z ekspertów nie gra w GW15 Bench Boost, Triple Captain ani Wildcard."
+  ],
+  "own_plans": "Autor jest zadowolony ze swojego składu i sugeruje, że nie potrzebuje Free Hita."
+ }
+}

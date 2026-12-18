@@ -1,0 +1,39 @@
+{
+ "id": "WdrRY9p4d5k",
+ "channel": "FPL Harry",
+ "title": "MY FPL GW13 TEAM SELECTION! 🥶🇩🇪 Palmer to Wirtz?  #fpl  #premierleague",
+ "published": "2026-11-30T11:09:21+00:00",
+ "url": "https://www.youtube.com/watch?v=WdrRY9p4d5k",
+ "insights": {
+  "relevant": true,
+  "gameweek": 13,
+  "summary": "Autor układa skład na 13. kolejkę i rozważa wykorzystanie obu darmowych transferów (Palmer na Wirtza, Slater na Gibbs-White'a), ale ostatecznie woli zachować transfer. Kapitanem ma być Haaland w meczu z Leeds, a Jackson ma zostać sprzedany mimo ostatnich punktów. Wirtz i Gibbs-White są na liście życzeń, jednak autor uważa ich zakup teraz za mniej rozsądny.",
+  "captains": [
+   {
+    "player_id": 411,
+    "reason": "Autor daje mu opaskę kapitana w meczu z Leeds"
+   }
+  ],
+  "buy": [],
+  "sell": [
+   {
+    "player_id": 166,
+    "reason": "Autor chce zrezygnować z niego mimo ostatnich punktów"
+   }
+  ],
+  "keep": [],
+  "avoid": [],
+  "news": [
+   {
+    "player_id": 1,
+    "reason": "Wrócił do składu Arsenalu i zaczyna w bramce"
+   },
+   {
+    "player_id": 346,
+    "reason": "Gra na wyjeździe z Manchesterem City w 13. kolejce"
+   }
+  ],
+  "chips": [],
+  "own_plans": "Ma dwóch graczy Chelsea i rozważał oba darmowe transfery, ale zdecydował zachować transfer; planuje wystawić De Cuypera, Silvę i Van Hecke w obronie oraz Haalanda jako kapitana."
+ }
+}

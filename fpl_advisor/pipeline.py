@@ -34,43 +34,48 @@ def make_client():
 # --- ingest ---
 def collect_videos(cfg: dict, g: fpl.Game, client, *, fetch_only: bool = False):
     """Zwraca (przetworzone filmy, lista brakujących)."""
-    since = g.window_start()
     roster = g.roster_text() if not fetch_only else ""
-    done, missing = [], []
+    metas, missing = _list_window(cfg, g)
+    done = []
     VIDEOS.mkdir(parents=True, exist_ok=True)
-    for ch in cfg["channels"]:
+
+    def load(v: dict) -> dict | None:
+        cache = VIDEOS / f"{v['id']}.json"
+        if cache.exists() and not fetch_only:
+            done.append(json.loads(cache.read_text("utf-8")))
+            return done[-1]
         try:
-            vids = youtube.latest_videos(ch, since)
+            text = youtube.get_transcript(v["id"], cfg["transcript_langs"])
+        except youtube.TranscriptUnavailable as ex:
+            log(f"  ! brak transkrypcji {v['id']}: {ex}")
+            missing.append({**v, "reason": f"brak transkrypcji: {ex}"})
+            return None
+        if fetch_only:
+            log(f"  + transkrypcja {v['id']} ({len(text)} znaków)")
+            return None
+        text = text[: cfg["max_transcript_chars"]]
+        try:
+            ins = llm.extract_video(client, cfg["extract_model"], roster, v, text)
         except Exception as ex:  # noqa: BLE001
-            missing.append({"channel": ch["name"], "title": "(feed RSS)", "url": "", "reason": f"RSS: {ex}"})
-            continue
-        log(f"[{ch['name']}] {len(vids)} filmów od {since:%Y-%m-%d %H:%M}")
-        for v in vids:
-            cache = VIDEOS / f"{v['id']}.json"
-            if cache.exists() and not fetch_only:
-                done.append(json.loads(cache.read_text("utf-8")))
-                continue
-            try:
-                text = youtube.get_transcript(v["id"], cfg["transcript_langs"])
-            except youtube.TranscriptUnavailable as ex:
-                log(f"  ! brak transkrypcji {v['id']}: {ex}")
-                missing.append({**v, "reason": f"brak transkrypcji: {ex}"})
-                continue
-            if fetch_only:
-                log(f"  + transkrypcja {v['id']} ({len(text)} znaków)")
-                continue
-            text = text[: cfg["max_transcript_chars"]]
-            try:
-                ins = llm.extract_video(client, cfg["extract_model"], roster, v, text)
-            except Exception as ex:  # noqa: BLE001
-                log(f"  ! ekstrakcja {v['id']}: {ex}")
-                missing.append({**v, "reason": f"ekstrakcja nie powiodła się: {ex}"})
-                continue
-            rec = {**v, "insights": ins.model_dump()}
-            cache.write_text(json.dumps(rec, ensure_ascii=False, indent=1), "utf-8")
-            done.append(rec)
-            log(f"  + {v['id']} relevant={ins.relevant} {v['title'][:60]}")
+            log(f"  ! ekstrakcja {v['id']}: {ex}")
+            missing.append({**v, "reason": f"ekstrakcja nie powiodła się: {ex}"})
+            return None
+        rec = {**v, "insights": ins.model_dump()}
+        cache.write_text(json.dumps(rec, ensure_ascii=False, indent=1), "utf-8")
+        done.append(rec)
+        log(f"  + {v['id']} relevant={ins.relevant} {v['title'][:60]}")
+        return rec
+
+    if fetch_only:  # cache transkrypcji bez limitu - `run` może potrzebować starszych filmów na zastępstwo
+        for v in metas:
+            load(v)
+    else:
+        aggregate.pick_videos(metas, g.target["id"], _channel_limit(cfg), load)
     return done, missing
+
+
+def _channel_limit(cfg: dict) -> int:
+    return cfg.get("max_videos_per_channel", 2)
 
 
 # --- tryb lokalny (Claude Code zamiast API) ---
@@ -104,25 +109,32 @@ def prepare() -> int:
     for d in (pending_dir, WORK / "out"):
         d.mkdir(parents=True, exist_ok=True)
     pending = []
-    for v in metas:
-        if (VIDEOS / f"{v['id']}.json").exists():
-            continue
+
+    def load(v: dict) -> dict | None:
+        cache = VIDEOS / f"{v['id']}.json"
+        if cache.exists():
+            return json.loads(cache.read_text("utf-8"))
         try:
             text = youtube.get_transcript(v["id"], cfg["transcript_langs"])
         except youtube.TranscriptUnavailable as ex:
             log(f"  ! brak transkrypcji {v['id']} ({v['channel']}): {ex}")
             missing.append({**v, "reason": f"brak transkrypcji: {ex}"})
-            continue
+            return None
         header = f"# {v['title']}\nKanał: {v['channel']}\nOpublikowano: {v['published']}\nURL: {v['url']}\n\nTRANSKRYPCJA:\n"
         (pending_dir / f"{v['id']}.md").write_text(header + text[: cfg["max_transcript_chars"]], "utf-8")
         pending.append(v["id"])
+        return v
+
+    in_window = len(metas)
+    metas = aggregate.pick_videos(metas, g.target["id"], _channel_limit(cfg), load)
     roster = g.roster_text()
     (WORK / "extract_instructions.md").write_text(llm.EXTRACT_SYSTEM.format(roster=roster), "utf-8")
     (WORK / "advice_instructions.md").write_text(llm.ADVICE_SYSTEM, "utf-8")
     (WORK / "schema_video.json").write_text(json.dumps(llm.VideoInsights.model_json_schema(), ensure_ascii=False, indent=1), "utf-8")
     (WORK / "schema_advice.json").write_text(json.dumps(llm.Advice.model_json_schema(), ensure_ascii=False, indent=1), "utf-8")
     (WORK / "status.json").write_text(json.dumps({"gw": g.target["id"], "videos": metas, "missing": missing}, ensure_ascii=False, indent=1), "utf-8")
-    log(f"\nGW{g.target['id']}: filmów w oknie {len(metas)}, do streszczenia {len(pending)}, bez transkrypcji {len(missing)}")
+    log(f"\nGW{g.target['id']}: filmów w oknie {in_window}, wybrane {len(metas)} (limit {_channel_limit(cfg)} na kanał), "
+        f"do streszczenia {len(pending)}, bez transkrypcji {len(missing)}")
     print(json.dumps({"gw": g.target["id"], "pending": pending, "missing": [m["url"] or m["reason"] for m in missing]}, ensure_ascii=False))
     return 0
 
@@ -164,11 +176,19 @@ def _assemble(cfg: dict, g: fpl.Game):
             videos.append(json.loads(f.read_text("utf-8")))
         elif not any(m.get("id") == v["id"] for m in missing):
             missing.append({**v, "reason": "film nie został przetworzony"})
+    videos, outdated = _drop_outdated(videos, g.target["id"])
     squad = fpl.load_squad(g, cfg["entry_id"], cfg["free_transfers"])
     fx = g.fixtures(g.target["id"])
     cons = aggregate.consensus(videos)
     context, allowed = build_context(g, squad, videos, cons, fx)
-    return videos, missing, squad, cons, context, allowed
+    return videos, outdated, missing, squad, cons, context, allowed
+
+
+def _drop_outdated(videos: list[dict], gw: int) -> tuple[list[dict], list[dict]]:
+    current, outdated = aggregate.split_outdated(videos, gw)
+    for v in outdated:
+        log(f"  - pomijam {v['id']} ({v['channel']}): dotyczy GW{v['insights']['gameweek']}, cel to GW{gw}")
+    return current, outdated
 
 
 def context_cmd() -> int:
@@ -183,13 +203,13 @@ def context_cmd() -> int:
 def finish(push: bool = False) -> int:
     cfg = load_config()
     g = fpl.Game.load()
-    videos, missing, squad, cons, context, allowed = _assemble(cfg, g)
+    videos, outdated, missing, squad, cons, context, allowed = _assemble(cfg, g)
     advice = llm.Advice.model_validate_json((WORK / "advice.json").read_text("utf-8")).model_dump()
     unknown = [i for i in [advice["captain_id"], advice["vice_captain_id"], *[x for t in advice["transfers"] for x in (t["out_id"], t["in_id"])]] if i not in g.players]
     if unknown:
         log(f"BŁĄD: nieznane id zawodników w advice.json: {unknown}")
         return 1
-    write_report(g, squad, videos, missing, cons, advice, allowed, input_hash(g, squad, videos))
+    write_report(g, squad, videos, missing, cons, advice, allowed, input_hash(g, squad, videos), outdated)
     if push:
         publish()
     return 0
@@ -314,7 +334,7 @@ def input_hash(g, squad, videos) -> str:
     return hashlib.sha256(blob.encode()).hexdigest()[:16]
 
 
-def write_report(g, squad, videos, missing, cons, advice, allowed, h) -> None:
+def write_report(g, squad, videos, missing, cons, advice, allowed, h, outdated=()) -> None:
     t = g.target
     warns = validate(g, squad, advice, allowed)
     report = {
@@ -325,6 +345,7 @@ def write_report(g, squad, videos, missing, cons, advice, allowed, h) -> None:
         "squad": {**{k: v for k, v in squad.items() if k != "players"},
                   "players": [{**p, "label": g.label(p["id"])} for p in squad["players"]]},
         "videos": [{k: v[k] for k in ("id", "channel", "title", "published", "url")} | {"insights": v["insights"]} for v in videos],
+        "outdated_videos": [{k: v[k] for k in ("id", "channel", "title", "published", "url")} | {"gameweek": v["insights"]["gameweek"]} for v in outdated],
         "missing_videos": missing,
         "consensus": {cat: [{**r, "label": g.label(r["player_id"]) if r["player_id"] in g.players else "?"} for r in rows[:12]] for cat, rows in cons.items()},
         "advice": resolve(g, advice),
@@ -350,6 +371,7 @@ def run(force: bool = False) -> int:
         return 0
     client = make_client()
     videos, missing = collect_videos(cfg, g, client)
+    videos, outdated = _drop_outdated(videos, t["id"])
     squad = fpl.load_squad(g, cfg["entry_id"], cfg["free_transfers"])
     h = input_hash(g, squad, videos)
     path = REPORTS / f"gw{t['id']}.json"
@@ -361,7 +383,7 @@ def run(force: bool = False) -> int:
     cons = aggregate.consensus(videos)
     context, allowed = build_context(g, squad, videos, cons, fx)
     advice = llm.advise(client, cfg["advice_model"], context).model_dump()
-    write_report(g, squad, videos, missing, cons, advice, allowed, h)
+    write_report(g, squad, videos, missing, cons, advice, allowed, h, outdated)
     return 0
 
 

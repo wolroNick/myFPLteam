@@ -1,0 +1,209 @@
+{
+ "id": "l1KnhR_4hd8",
+ "channel": "Angielskie Espresso",
+ "title": "CO Z RAYĄ? DCL NA C? WYBIERAMY SKŁADY NA GW12 | DEADLINE LIVE Hot or Not? 2026/27 GW12",
+ "published": "2026-11-27T18:36:10+00:00",
+ "url": "https://www.youtube.com/watch?v=l1KnhR_4hd8",
+ "insights": {
+  "relevant": true,
+  "gameweek": 12,
+  "summary": "Autor wybiera Calverta-Lewina na opaskę, De Cuypera na wicekapitana, a Muharemovicia uważa za dobry transfer w obronie. Poleca Barry'ego, Wirtza, Isaka i tańszych bramkarzy (Kinsky, Trafford), a Palmera i Joao Pedro sprzedaje. Free Hit widzi najlepiej w GW14 lub GW15.",
+  "captains": [
+   {
+    "player_id": 346,
+    "reason": "Ostateczna opaska; mecz u siebie z Coventry, dużo sytuacji w ostatnich meczach"
+   },
+   {
+    "player_id": 115,
+    "reason": "Wicekapitan; szansa na czyste konto, punkty z przodu i ze stałych fragmentów"
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 334,
+    "reason": "Autor go kupił i grałby nim na sto procent; dobry kalendarz na start"
+   },
+   {
+    "player_id": 112,
+    "reason": "Dobra opcja w obronie, lepszy terminarz w najbliższych czterech meczach"
+   },
+   {
+    "player_id": 496,
+    "reason": "Polecany jako bramkarz numer dwa; tani, gra dla najlepszej defensywy"
+   },
+   {
+    "player_id": 385,
+    "reason": "Traci mało punktów, tani bramkarz; dobra alternatywa dla Rai"
+   },
+   {
+    "player_id": 572,
+    "reason": "Tani bramkarz Hull; może warto zagrać przy osłabionym Crystal Palace"
+   },
+   {
+    "player_id": 379,
+    "reason": "Długoterminowo lepszy niż Calvert-Lewin; wziąłby go zamiast niego"
+   },
+   {
+    "player_id": 366,
+    "reason": "Świetne liczby ostatnio (6 goli, 2 asysty); wybrałby go zamiast Szobo i Palmera"
+   },
+   {
+    "player_id": 249,
+    "reason": "Zawsze ma szansę na setkę; w pierwszym składzie na mecz z Liverpoolem"
+   },
+   {
+    "player_id": 601,
+    "reason": "Za około 4,4 mln faworyt zamiast Ahoki, przynajmniej na ławkę"
+   },
+   {
+    "player_id": 480,
+    "reason": "Będzie grał, łatwe spotkanie; wolałby go od Wan-Bissaki"
+   },
+   {
+    "player_id": 336,
+    "reason": "Gol i asysta z Chelsea, wraca do rytmu; ciekawa opcja"
+   },
+   {
+    "player_id": 332,
+    "reason": "Ciekawa opcja w obronie Leeds"
+   },
+   {
+    "player_id": 499,
+    "reason": "Zagrałby nim zamiast Calafioriego; większa szansa na czyste konto"
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 154,
+    "reason": "Nie ma argumentów, żeby go trzymać; sprzedałby nawet za minus cztery"
+   },
+   {
+    "player_id": 165,
+    "reason": "Brak daty powrotu po kontuzji; jeśli ktoś ma, sprzedaje"
+   },
+   {
+    "player_id": 8,
+    "reason": "Sprzedany; mało dochodzi do sytuacji i ma dużą cenę"
+   },
+   {
+    "player_id": 53,
+    "reason": "Transfer na Wirtza długoterminowo spoko, ale nie za minusy"
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 411,
+    "reason": "Gra na sto procent; dochodzi do sytuacji, ma pecha; nie na opaskę"
+   },
+   {
+    "player_id": 31,
+    "reason": "Dobry wybór w obronie; zagrałby nim w tej kolejce"
+   },
+   {
+    "player_id": 40,
+    "reason": "Robi punkty, wygląda dobrze; trzymałby go"
+   },
+   {
+    "player_id": 68,
+    "reason": "Zagrałby nim; grają wszyscy z jego drużyny"
+   },
+   {
+    "player_id": 124,
+    "reason": "Wolałby go od Palmera w pierwszym składzie"
+   },
+   {
+    "player_id": 453,
+    "reason": "Warto jeszcze trzymać"
+   },
+   {
+    "player_id": 4,
+    "reason": "Jedyny obrońca Arsenalu w jego składzie; grałby Gabrielem"
+   },
+   {
+    "player_id": 566,
+    "reason": "Grałby nim jako drugim obrońcą zamiast Gabriela"
+   },
+   {
+    "player_id": 109,
+    "reason": "Grałby nim u siebie w tej kolejce"
+   },
+   {
+    "player_id": 79,
+    "reason": "Nie kwalifikuje się do sprzedaży, z tym kalendarzem"
+   }
+  ],
+  "avoid": [
+   {
+    "player_id": 94,
+    "reason": "Ostatnio mało minut; nie ma opcji z Brentford"
+   },
+   {
+    "player_id": 330,
+    "reason": "Cztery żółte kartki; nie kupowałby go"
+   }
+  ],
+  "news": [
+   {
+    "player_id": 1,
+    "reason": "Trenuje, ale nie wiadomo, czy zagra w weekend"
+   },
+   {
+    "player_id": 165,
+    "reason": "Nie gra, brak informacji o powrocie"
+   },
+   {
+    "player_id": 262,
+    "reason": "Powinien wyjść w pierwszym składzie Aston Villi"
+   },
+   {
+    "player_id": 472,
+    "reason": "Wybiegnie w pierwszej jedenastce Aston Villi"
+   },
+   {
+    "player_id": 32,
+    "reason": "Wraca do obrony Aston Villi"
+   },
+   {
+    "player_id": 397,
+    "reason": "Już trenuje, może wrócić do gry w kolejnym tygodniu"
+   },
+   {
+    "player_id": 159,
+    "reason": "Wraca do gry; ostatnio zagrał 22 minuty"
+   },
+   {
+    "player_id": 426,
+    "reason": "Opuścił trening z powodu choroby; zagra w lidze"
+   },
+   {
+    "player_id": 361,
+    "reason": "Rozchorował się przed meczem, nie kontuzja"
+   },
+   {
+    "player_id": 211,
+    "reason": "Pauzuje za kartki"
+   },
+   {
+    "player_id": 415,
+    "reason": "Pauzuje za kartki"
+   },
+   {
+    "player_id": 430,
+    "reason": "Wciąż nie gra w Crystal Palace"
+   },
+   {
+    "player_id": 305,
+    "reason": "Po kontuzji kostki gotowy, wszystko w porządku"
+   },
+   {
+    "player_id": 613,
+    "reason": "Prawdopodobnie wypada na dłuższy czas"
+   }
+  ],
+  "chips": [
+   "Free Hit najlepiej zagrać w GW14 lub GW15, wykluczając zawodników z trudnym terminarzem",
+   "GW14 i GW15 mają dobre mecze Leeds, Bournemouth i Aston Villi, więc to dobry moment na Free Hita"
+  ],
+  "own_plans": "Sprzedał Calafioriego, kupił Muharemovicia; planuje Free Hita w GW13 lub GW14 i chce sprzedać Palmera, gdy będzie okazja."
+ }
+}

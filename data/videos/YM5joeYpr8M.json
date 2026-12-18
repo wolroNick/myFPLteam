@@ -1,0 +1,163 @@
+{
+ "id": "YM5joeYpr8M",
+ "channel": "FPL Focal",
+ "title": "FPL GW15 EXPERTS TEAM 🚀 430x Top 10k Finishes! 🚨",
+ "published": "2026-12-11T13:00:00+00:00",
+ "url": "https://www.youtube.com/watch?v=YM5joeYpr8M",
+ "insights": {
+  "relevant": true,
+  "gameweek": 15,
+  "summary": "Przegląd ruchów czołowych menedżerów przed GW15: większość przenosi transfer, a najczęściej kupowani są Gibbs-White, Gabriel, B.Fernandes i Barnes. Haaland ma 91% opasek kapitańskich wśród ekspertów. Część gra free hit, aby ominąć trudne mecze Bournemouth i Leeds.",
+  "captains": [
+   {
+    "player_id": 411,
+    "reason": "91% opasek ekspertów, mecz u siebie z Chelsea"
+   },
+   {
+    "player_id": 426,
+    "reason": "4% opasek ekspertów, druga opcja"
+   },
+   {
+    "player_id": 453,
+    "reason": "3% opasek ekspertów"
+   },
+   {
+    "player_id": 115,
+    "reason": "2% opasek ekspertów"
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 480,
+    "reason": "Najczęściej kupowany; wyjazd do osłabionego kontuzjami i zawieszeniami Sunderlandu"
+   },
+   {
+    "player_id": 4,
+    "reason": "Drugi najczęściej kupowany przez ekspertów"
+   },
+   {
+    "player_id": 426,
+    "reason": "Często kupowany; mecz z nieszczelną obroną Crystal Palace"
+   },
+   {
+    "player_id": 453,
+    "reason": "Często kupowany; mecz z nieszczelną obroną Ipswich"
+   },
+   {
+    "player_id": 106,
+    "reason": "Dobre statystyki, mecz z Fulham bez Basseya, świetny terminarz Brentford"
+   },
+   {
+    "player_id": 115,
+    "reason": "Odpoczął w pucharach, czeka na zwrot w ofensywie"
+   },
+   {
+    "player_id": 504,
+    "reason": "Na free hit: podwojenie obrony Brighton pod czyste konto"
+   },
+   {
+    "player_id": 112,
+    "reason": "Na free hit: ostatnio bardzo szczelna obrona Spurs"
+   },
+   {
+    "player_id": 496,
+    "reason": "Na free hit: duża szansa na czyste konto z Hull"
+   },
+   {
+    "player_id": 449,
+    "reason": "Ofensywny potencjał przeciwko Ipswich, choć miejsce niepewne"
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 40,
+    "reason": "Wielu ekspertów zamienia go na Gibbs-White'a"
+   },
+   {
+    "player_id": 154,
+    "reason": "Wielu ekspertów zamienia go na Gibbs-White'a"
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 411,
+    "reason": "Zostaje w składzie: karne, stałe fragmenty, niezły mecz"
+   },
+   {
+    "player_id": 480,
+    "reason": "Zostaje w składzie: karne, stałe fragmenty, niezły mecz"
+   },
+   {
+    "player_id": 124,
+    "reason": "Zostaje w składzie: karne, stałe fragmenty, niezły mecz"
+   },
+   {
+    "player_id": 8,
+    "reason": "Po odpoczynku w Lidze Mistrzów raczej zagra"
+   }
+  ],
+  "avoid": [
+   {
+    "player_id": 5,
+    "reason": "Niepewne minuty"
+   },
+   {
+    "player_id": 31,
+    "reason": "Niepewne minuty"
+   }
+  ],
+  "news": [
+   {
+    "player_id": 356,
+    "reason": "Uraz kolana; duża szansa, że opuści mecz z Leeds"
+   },
+   {
+    "player_id": 268,
+    "reason": "Kontuzja, pauza 4-6 tygodni"
+   },
+   {
+    "player_id": 269,
+    "reason": "Kontuzja, pauza około 8 tygodni"
+   },
+   {
+    "player_id": 257,
+    "reason": "Zawieszony na najbliższy mecz"
+   },
+   {
+    "player_id": 533,
+    "reason": "Nadal zawieszony"
+   },
+   {
+    "player_id": 532,
+    "reason": "Kontuzjowany"
+   },
+   {
+    "player_id": 542,
+    "reason": "Kontuzjowany"
+   },
+   {
+    "player_id": 545,
+    "reason": "Zszedł z urazem w pucharach, prawdopodobnie łydka"
+   },
+   {
+    "player_id": 115,
+    "reason": "Jedna żółta kartka od zawieszenia"
+   },
+   {
+    "player_id": 124,
+    "reason": "Jedna żółta kartka od zawieszenia"
+   },
+   {
+    "player_id": 68,
+    "reason": "Jedna żółta kartka od zawieszenia"
+   }
+  ],
+  "chips": [
+   "Free hit w GW15 ma sens przy wielu zawodnikach Bournemouth i Leeds; w GW16 wracają dobre mecze.",
+   "Część ekspertów zachowuje free hit na falę zawieszeń za kartki lub na GW19.",
+   "Bench boost po wildcardzie najlepiej w GW16, ewentualnie w GW18.",
+   "GW25 może być podwójna, a GW30 pusta dla części klubów; w GW30 free hit może nie być konieczny."
+  ],
+  "own_plans": "Autor gra free hit w GW15: Kinsky; De Cuyper, Vuskovic, Van Hecke, Hall; B.Fernandes, Barnes, Gibbs-White, Groß; Haaland, Thiago."
+ }
+}

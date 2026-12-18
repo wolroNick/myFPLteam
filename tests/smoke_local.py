@@ -33,8 +33,17 @@ hid = int(re.search(r"^(\d+)\|Haaland\|", Path("work/extract_instructions.md").r
 
 ex = json.loads(Path(ROOT / "tests/example_insights.json").read_text())
 ex["captains"][0]["player_id"] = hid
+ex["buy"][0]["player_id"] = hid
+ex["gameweek"] = st["gw"]
+assert len(pending) >= 3, pending
+no_gw, old = pending[1], pending[-1]  # film bez numeru kolejki i film z poprzedniej kolejki
 for i, vid in enumerate(pending):
     d = json.loads(json.dumps(ex))
+    if vid == no_gw:
+        d["gameweek"] = None
+    if vid == old:
+        d |= {"gameweek": st["gw"] - 1, "summary": "STARE-PODSUMOWANIE",
+              "news": [{"player_id": hid, "reason": "STARY-NEWS"}]}
     if i == 0:
         d["buy"][0]["player_id"] = 99999999  # celowo błędne id
     Path(f"work/out/{vid}.json").write_text(json.dumps(d))
@@ -45,6 +54,7 @@ assert pipeline.main(["ingest", pending[0]]) == 0
 assert pipeline.main(["context"]) == 0
 ctx = Path("work/context.md").read_text()
 assert "KAPITAN" in ctx and "Haaland" in ctx
+assert "STARE-PODSUMOWANIE" not in ctx and "STARY-NEWS" not in ctx, "stara kolejka trafiła do kontekstu"
 
 g = fpl.Game.load()
 squad = fpl.load_squad(g, 1705384, None)
@@ -57,5 +67,11 @@ advice = {"headline": "Test", "transfers": [{"out_id": mid, "in_id": cand["id"],
 Path("work/advice.json").write_text(json.dumps(advice))
 assert pipeline.main(["finish"]) == 0
 html = Path("docs/index.html").read_text()
-assert "Kolejka" in html and "Nieprzetworzone" in html
+assert "Kolejka" in html and "Nieprzetworzone" in html and "Pominięte filmy" in html
+rep = json.loads(Path(f"data/reports/gw{st['gw']}.json").read_text("utf-8"))
+assert [v["id"] for v in rep["outdated_videos"]] == [old], rep["outdated_videos"]
+used = {v["id"] for v in rep["videos"]}
+assert old not in used and {no_gw, pending[0]} <= used, used
+counted = {m["video_id"] for rows in rep["consensus"].values() for r in rows for m in r["mentions"]}
+assert old not in counted and {no_gw, pending[0]} <= counted, counted
 print("OK ->", tmp)

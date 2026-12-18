@@ -1,0 +1,130 @@
+{
+ "id": "JUzeBMujQFE",
+ "channel": "Let's Talk FPL",
+ "title": "Transfer Jackson to Thiago? 🤔 My FPL Team for GW15 🔥",
+ "published": "2026-12-11T00:00:00+00:00",
+ "url": "https://www.youtube.com/watch?v=JUzeBMujQFE",
+ "insights": {
+  "relevant": true,
+  "gameweek": 15,
+  "summary": "Po Free Hicie w 14. kolejce autor planuje w 15. kolejce nie robić transferów i mieć 3 wolne transfery w 16., z kapitanem na Haalandzie. W 16. kolejce rozważa zamianę Jacksona na Thiago lub Barry'ego oraz Konsy na Silvę, Hilla albo tańszego obrońcę. Gibbs-White'a uważa za dobry wybór, ale sam go teraz nie kupuje.",
+  "captains": [
+   {
+    "player_id": 411,
+    "reason": "Jego kapitan na tę kolejkę, na pewno zagra"
+   },
+   {
+    "player_id": 115,
+    "reason": "Ciekawa opcja, daje mu wicekapitana; kapitanowanie obrońcy uważa za ryzykowne"
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 480,
+    "reason": "Dobry wybór, ma karne; lepszy od Rogersa"
+   },
+   {
+    "player_id": 106,
+    "reason": "Bardzo dobry od 16. kolejki, ciekawy differential"
+   },
+   {
+    "player_id": 566,
+    "reason": "Preferowany cel za Konsę od 16. kolejki"
+   },
+   {
+    "player_id": 60,
+    "reason": "Alternatywa za Konsę, jeśli Silva zostanie zawieszony"
+   },
+   {
+    "player_id": 249,
+    "reason": "Tania opcja za Jacksona, dobra rotacja z Calvertem-Lewinem"
+   },
+   {
+    "player_id": 183,
+    "reason": "Dobra opcja, jeśli trzeba uwolnić pieniądze"
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 31,
+    "reason": "Niepewne minuty; planuje wymienić od 16. kolejki"
+   },
+   {
+    "player_id": 166,
+    "reason": "Po Coventry prawdopodobnie sprzedaż: drogi, bez karnych, często zmieniany"
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 166,
+    "reason": "Zostaje na mecz z Coventry, gra od początku"
+   },
+   {
+    "player_id": 346,
+    "reason": "Dobra wartość, karne, pewne minuty, niezły terminarz"
+   },
+   {
+    "player_id": 366,
+    "reason": "Bardzo dobry terminarz Liverpoolu, trzymać długoterminowo"
+   },
+   {
+    "player_id": 368,
+    "reason": "Bardzo dobry terminarz Liverpoolu, trzymać długoterminowo"
+   },
+   {
+    "player_id": 124,
+    "reason": "Tani, pewne minuty i karne"
+   },
+   {
+    "player_id": 154,
+    "reason": "Od 16. kolejki świetny terminarz, karne, differential"
+   },
+   {
+    "player_id": 40,
+    "reason": "Od 16. kolejki świetny terminarz, differential"
+   },
+   {
+    "player_id": 112,
+    "reason": "Pewny skład, zagrożenie bramkowe; nie planuje sprzedawać"
+   },
+   {
+    "player_id": 115,
+    "reason": "Dużo daje z lewego skrzydła, trzymać mimo ryzyka kartki"
+   },
+   {
+    "player_id": 362,
+    "reason": "Wygląda na pewniaka do składu, długo dobry terminarz"
+   }
+  ],
+  "avoid": [
+   {
+    "player_id": 428,
+    "reason": "Nie ufa mu w dłuższej perspektywie"
+   }
+  ],
+  "news": [
+   {
+    "player_id": 566,
+    "reason": "Ma 4 żółte kartki, grozi mu zawieszenie"
+   },
+   {
+    "player_id": 31,
+    "reason": "Powrót Saliby może odebrać mu miejsce w składzie"
+   },
+   {
+    "player_id": 154,
+    "reason": "Doniesienia o imprezie do 5 rano; autor nadal spodziewa się gry"
+   },
+   {
+    "player_id": 40,
+    "reason": "Doniesienia o imprezie do 5 rano; autor nadal spodziewa się gry"
+   },
+   {
+    "player_id": 166,
+    "reason": "Autor nie wierzy w posadzenie go na ławce mimo formy Madjo"
+   }
+  ],
+  "chips": [],
+  "own_plans": "Bez transferu w 15. kolejce (0,6 w banku), żeby mieć 3 wolne w 16.; kapitan Haaland, Raya w bramce (możliwy Kinsky), Rogers i Calvert-Lewin na ławce. W 16. kolejce możliwe Jackson na Thiago lub Barry'ego i wymiana Konsy. Wszystkie chipy z pierwszej połowy sezonu już wykorzystane."
+ }
+}

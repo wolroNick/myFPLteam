@@ -1,0 +1,173 @@
+{
+ "id": "5RwIMdw2BnA",
+ "channel": "FPL Harry",
+ "title": "FPL GW12 LIVE DEADLINE STREAM 📸 RAYA INJURED? WHO TO CAPTAIN? 👑 | Fantasy Premier League 2026/27",
+ "published": "2026-11-27T18:38:11+00:00",
+ "url": "https://www.youtube.com/watch?v=5RwIMdw2BnA",
+ "insights": {
+  "relevant": true,
+  "gameweek": 12,
+  "summary": "Autor (deadline stream przed GW12) planuje sprzedać Joao Pedro i kupić Calvert-Lewina, który ma być jego kapitanem na mecz z Coventry. Raya zostawia w składzie mimo niepewności, uważając, że przy jednym transferze lepiej zaryzykować. Długoterminowo wskazuje Wirtza jako priorytetowy zakup, a Palmera i Mbeumo widzi jako kandydatów do sprzedaży.",
+  "captains": [
+   {
+    "player_id": 346,
+    "reason": "Dom z Coventry, dobry tydzień na kapitana; autor sam go wybiera."
+   },
+   {
+    "player_id": 379,
+    "reason": "Druga opcja w jego rankingu kapitanów, przed Gibbs-Whitem."
+   },
+   {
+    "player_id": 426,
+    "reason": "Nie widzi przeszkód w kapitanowaniu mimo choroby."
+   }
+  ],
+  "buy": [
+   {
+    "player_id": 346,
+    "reason": "Główny plan: Joao Pedro na Calvert-Lewina, bo dobry tydzień i kapitanat."
+   },
+   {
+    "player_id": 504,
+    "reason": "Dobry tydzień, Calafiori na Vuskovica; Newcastle słabo broni stałe fragmenty."
+   },
+   {
+    "player_id": 366,
+    "reason": "Autor uważa go za lepszy zakup niż ofensywę Chelsea; priorytet długoterminowy."
+   },
+   {
+    "player_id": 115,
+    "reason": "Lepszy od Van Heckego, ale to niezbyt dobry tydzień na hita."
+   },
+   {
+    "player_id": 336,
+    "reason": "Lubi go jako dyferencjała przy dużej liczbie transferów; zastrzega ryzyko roli."
+   },
+   {
+    "player_id": 109,
+    "reason": "Grywalny co tydzień; alternatywa dla Raya, gdyby nie grał."
+   },
+   {
+    "player_id": 385,
+    "reason": "Wolałby Trafforda od Kinsky'ego jako zastępcę Raya, gdyby trzeba było."
+   },
+   {
+    "player_id": 379,
+    "reason": "Warty zakupu, gdyby były pieniądze; obecnie brak miejsca w budżecie."
+   }
+  ],
+  "sell": [
+   {
+    "player_id": 165,
+    "reason": "Kontuzja, brak pewnego powrotu; autor sprzedaje go na rzecz Calvert-Lewina."
+   },
+   {
+    "player_id": 154,
+    "reason": "Nie daje nic w ofensywie; autor widzi go jako kandydata do sprzedaży."
+   },
+   {
+    "player_id": 427,
+    "reason": "Nie pasuje do systemu Man Utd, grany na lewym skrzydle, słabo wygląda."
+   },
+   {
+    "player_id": 8,
+    "reason": "Mniej pewny składu niż Konsa; autor woli sprzedać Calafioriego."
+   },
+   {
+    "player_id": 449,
+    "reason": "Autor radzi go sprzedać."
+   },
+   {
+    "player_id": 94,
+    "reason": "Spada w wartości; Schade na Wirtza to lepszy ruch."
+   },
+   {
+    "player_id": 453,
+    "reason": "Barnes na Wirtza to dłuższy upgrade, bez hita."
+   }
+  ],
+  "keep": [
+   {
+    "player_id": 1,
+    "reason": "Nie sprzedawać dla samej kontuzji; autor wierzy w jego długoterminową formę."
+   },
+   {
+    "player_id": 31,
+    "reason": "Trzymać; Calafiori to lepszy kandydat do sprzedaży."
+   },
+   {
+    "player_id": 87,
+    "reason": "Zostać w składzie; autor woli go od Chambers."
+   },
+   {
+    "player_id": 411,
+    "reason": "Grać nim zamiast Calafioriego; dobry rekord przeciw Arsenalowi."
+   },
+   {
+    "player_id": 166,
+    "reason": "Nie sprzedawać w tym tygodniu, mimo słabszej formy Villi."
+   },
+   {
+    "player_id": 79,
+    "reason": "Zdecydowanie zostawić, nie zamieniać na Okafora."
+   },
+   {
+    "player_id": 40,
+    "reason": "Nie sprzedawać; długoterminowo nadal dobry."
+   },
+   {
+    "player_id": 68,
+    "reason": "Grać mimo żółtych kartek; ma dobre tygodnie."
+   },
+   {
+    "player_id": 566,
+    "reason": "Świetny wybór, ale autor rozważa ławkę przez cztery żółte kartki."
+   },
+   {
+    "player_id": 249,
+    "reason": "Startować nad Barnesem."
+   },
+   {
+    "player_id": 330,
+    "reason": "Autor grałby nim nad Silvą lub Palmerem."
+   },
+   {
+    "player_id": 480,
+    "reason": "Grać nad ofensywą Chelsea; wiąże go z Bournemouth."
+   }
+  ],
+  "avoid": [
+   {
+    "player_id": 332,
+    "reason": "Autor radzi unikać go, jeśli to możliwe."
+   }
+  ],
+  "news": [
+   {
+    "player_id": 1,
+    "reason": "Niepewny; ESPN: poważny uraz barku wykluczony, kilka dni poza treningiem."
+   },
+   {
+    "player_id": 12,
+    "reason": "Poza treningiem drużyny, wypadnie około miesiąca."
+   },
+   {
+    "player_id": 469,
+    "reason": "Arteta zapowiedział więcej minut dla Saliby w najbliższych meczach."
+   },
+   {
+    "player_id": 165,
+    "reason": "Kontuzja; aktualizacja przed meczem z Palace, raczej nie zagra."
+   },
+   {
+    "player_id": 426,
+    "reason": "Choroba; autor spodziewa się, że zagra."
+   }
+  ],
+  "chips": [
+   "Free hit: autor planuje na GW15 (rozważa też GW14 i GW19); nie zagrywać go tylko przez Raya.",
+   "Bench boost: autor już go zagrał w GW1; osoby, które go mają, powinny użyć go szybko, jeśli pozwala na to transfer."
+  ],
+  "own_plans": "Joao Pedro na Calvert-Lewina (jeden darmowy transfer), kapitan Calvert-Lewin, wicekapitan De Cuyper; Bentley zostaje, Raya zostaje w składzie mimo niepewności; Palmer do Brunona możliwy w GW14."
+ }
+}

@@ -34,6 +34,11 @@ Prompt dla subagenta (podstaw `<ID>`):
 Po wszystkim uruchom `python -m fpl_advisor ingest` (bez argumentów) - sprawdza komplet. Filmy, które nie przeszły
 walidacji po 2 próbach, zostaw (trafią do raportu jako nieprzetworzone).
 
+Potem uruchom `python -m fpl_advisor prepare` jeszcze raz. `prepare` bierze z każdego kanału maksymalnie
+`max_videos_per_channel` najnowszych filmów o tej kolejce; jeśli któryś streszczony okazał się nie na temat albo
+o wcześniejszej kolejce, w `pending` pojawi się następny z tego kanału - streść go tak samo. Powtarzaj, aż `pending`
+będzie puste (maksymalnie 3 rundy streszczeń łącznie).
+
 ## 3. Rekomendacja
 
 ```bash
