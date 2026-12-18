@@ -1,0 +1,406 @@
+{
+ "gw": 16,
+ "deadline": "2026-12-19T11:00:00Z",
+ "generated_at": "2026-12-18T23:49:31+00:00",
+ "input_hash": "45f9860586b3d633",
+ "squad": {
+  "entry_name": "Rice To Meet You",
+  "overall_rank": 412613,
+  "total_points": 926,
+  "bank": 1,
+  "free_transfers": 5,
+  "pending_transfers": 0,
+  "chips_available": [],
+  "players": [
+   {
+    "id": 109,
+    "starter": true,
+    "captain": false,
+    "sell_price": 47,
+    "label": "Verbruggen (BHA, GK, £4.9m)"
+   },
+   {
+    "id": 115,
+    "starter": true,
+    "captain": false,
+    "sell_price": 52,
+    "label": "De Cuyper (BHA, DEF, £5.7m)"
+   },
+   {
+    "id": 334,
+    "starter": true,
+    "captain": false,
+    "sell_price": 53,
+    "label": "Muharemović (LEE, DEF, £5.4m)"
+   },
+   {
+    "id": 8,
+    "starter": true,
+    "captain": false,
+    "sell_price": 55,
+    "label": "Calafiori (ARS, DEF, £5.6m)"
+   },
+   {
+    "id": 480,
+    "starter": true,
+    "captain": false,
+    "sell_price": 79,
+    "label": "Gibbs-White (NFO, MID, £8.0m)"
+   },
+   {
+    "id": 453,
+    "starter": true,
+    "captain": false,
+    "sell_price": 63,
+    "label": "Barnes (NEW, MID, £6.5m)"
+   },
+   {
+    "id": 366,
+    "starter": true,
+    "captain": false,
+    "sell_price": 77,
+    "label": "Wirtz (LIV, MID, £8.1m)"
+   },
+   {
+    "id": 124,
+    "starter": true,
+    "captain": false,
+    "sell_price": 61,
+    "label": "Groß (BHA, MID, £6.3m)"
+   },
+   {
+    "id": 379,
+    "starter": true,
+    "captain": false,
+    "sell_price": 92,
+    "label": "Isak (LIV, FWD, £9.3m)"
+   },
+   {
+    "id": 166,
+    "starter": true,
+    "captain": false,
+    "sell_price": 68,
+    "label": "N.Jackson (AVL, FWD, £7.1m)"
+   },
+   {
+    "id": 411,
+    "starter": true,
+    "captain": true,
+    "sell_price": 156,
+    "label": "Haaland (MCI, FWD, £15.8m)"
+   },
+   {
+    "id": 572,
+    "starter": false,
+    "captain": false,
+    "sell_price": 47,
+    "label": "Tzolakis (HUL, GK, £4.7m)"
+   },
+   {
+    "id": 40,
+    "starter": false,
+    "captain": false,
+    "sell_price": 79,
+    "label": "Rogers (CHE, MID, £8.0m)"
+   },
+   {
+    "id": 31,
+    "starter": false,
+    "captain": false,
+    "sell_price": 46,
+    "label": "Konsa (ARS, DEF, £4.6m)"
+   },
+   {
+    "id": 305,
+    "starter": false,
+    "captain": false,
+    "sell_price": 39,
+    "label": "Davis (IPS, DEF, £3.9m)"
+   }
+  ]
+ },
+ "videos": [],
+ "missing_videos": [
+  {
+   "id": "hSKYtSUocL8",
+   "channel": "FPL Harry",
+   "title": "MY FPL GW16 TEAM SELECTION! ⚠️ DCL FLAGGED? HE WILL BE FINE... (I HOPE...) #fpl  #premierleague",
+   "published": "2026-12-18T11:30:01+00:00",
+   "url": "https://www.youtube.com/watch?v=hSKYtSUocL8",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] hSKYtSUocL8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "gt-ATAgBvQY",
+   "channel": "FPL Harry",
+   "title": "FPL GW16 COMPLETE GUIDE ⁉️ 40 PLAYER BENCHING RANKING! 🪑 | Fantasy Premier League 2026/27",
+   "published": "2026-12-18T09:30:18+00:00",
+   "url": "https://www.youtube.com/watch?v=gt-ATAgBvQY",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] gt-ATAgBvQY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "dfjoSYOanjM",
+   "channel": "FPL Harry",
+   "title": "FPL GW16 LIVE DEADLINE STREAM 📸 Early Liverpool Team News? 🗞️ 🤔 | Fantasy Premier League 2026/27",
+   "published": "2026-12-17T22:13:31+00:00",
+   "url": "https://www.youtube.com/watch?v=dfjoSYOanjM",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] dfjoSYOanjM: This live event will begin in 9 hours.']"
+  },
+  {
+   "id": "uA_dfVDxhlY",
+   "channel": "FPL Harry",
+   "title": "TOP 3 DEF, MID & FWD FOR FPL GAMEWEEK 16! 🎯 FPL GW16 TRANSFER TARGETS #liverpool #premierleague #fpl",
+   "published": "2026-12-17T15:00:02+00:00",
+   "url": "https://www.youtube.com/watch?v=uA_dfVDxhlY",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] uA_dfVDxhlY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "UG-ttfouI9E",
+   "channel": "FPL Harry",
+   "title": "BENCHING NIGHTMARE! 😱 MY FPL GW16 TEAM SELECTION 📝 | Fantasy Premier League 2026/27",
+   "published": "2026-12-17T09:32:06+00:00",
+   "url": "https://www.youtube.com/watch?v=UG-ttfouI9E",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] UG-ttfouI9E: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "v2ebzNyhlMM",
+   "channel": "FPL Harry",
+   "title": "FPL GW16 WILDCARD DRAFT! ‼️ Palmer vs Gabriel vs Thiago! #fpl #premierleague #football",
+   "published": "2026-12-16T14:48:05+00:00",
+   "url": "https://www.youtube.com/watch?v=v2ebzNyhlMM",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] v2ebzNyhlMM: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "k_eh4l7-xaA",
+   "channel": "FPL Harry",
+   "title": "MY FPL GW16 TRANSFER TARGETS! ♻️ BARNES OUT? ❌ PALMER IN? ✅ | Fantasy Premier League 2026/27",
+   "published": "2026-12-16T09:30:08+00:00",
+   "url": "https://www.youtube.com/watch?v=k_eh4l7-xaA",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] k_eh4l7-xaA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "kVQS8tP9ILw",
+   "channel": "FPL Harry",
+   "title": "MY FIRST FPL GW16 TRANSFER PLANS! 🙌 JACKSON OUT? OR KEEP NOW? #fpl #premierleague",
+   "published": "2026-12-15T18:42:45+00:00",
+   "url": "https://www.youtube.com/watch?v=kVQS8tP9ILw",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] kVQS8tP9ILw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "FzHQHLDO_dg",
+   "channel": "FPL Harry",
+   "title": "DCL or THIAGO for JACKSON? ⚽️ 🎯 FPL GAMEWEEK 16 PREVIEW! 🔮 | Fantasy Premier League 2026/27",
+   "published": "2026-12-15T09:30:29+00:00",
+   "url": "https://www.youtube.com/watch?v=FzHQHLDO_dg",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] FzHQHLDO_dg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "lJL3fvlnx58",
+   "channel": "FPL Harry",
+   "title": "FPL GW16 FREE HIT DRAFT TEMPLATE! 🍟 SUCH A GOOD TEAM! 🤯 #fpl  #premierleague",
+   "published": "2026-12-14T12:30:29+00:00",
+   "url": "https://www.youtube.com/watch?v=lJL3fvlnx58",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] lJL3fvlnx58: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "51IyNRTTnPI",
+   "channel": "FPL Harry",
+   "title": "MY FPL GW16 TRANSFER PLANS! 📝 SELL JACKSON AFTER 20 POINTS? 🟣🤣 | Fantasy Premier League 2026/27",
+   "published": "2026-12-13T20:55:38+00:00",
+   "url": "https://www.youtube.com/watch?v=51IyNRTTnPI",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] 51IyNRTTnPI: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "jh9wrrjYnLk",
+   "channel": "FPL Harry",
+   "title": "FPL GW15 LIVE DEADLINE STREAM 📸 Early Liverpool Team News? 🗞️ 🤔 | Fantasy Premier League 2026/27",
+   "published": "2026-12-12T13:56:20+00:00",
+   "url": "https://www.youtube.com/watch?v=jh9wrrjYnLk",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] jh9wrrjYnLk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "i5gEibLCP-w",
+   "channel": "FPL Poland",
+   "title": "KOGO WARTO KUPIĆ? RANKING ZAWODNIKÓW GW16 | FANTASY PREMIER LEAGUE 26/27",
+   "published": "2026-12-15T19:01:53+00:00",
+   "url": "https://www.youtube.com/watch?v=i5gEibLCP-w",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] i5gEibLCP-w: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "4xCucxU-KRA",
+   "channel": "FPL Poland",
+   "title": "WRACAMY DO OFENSYWY CHELSEA? WNIOSKI I DYLEMATY GW16 | FANTASY PREMIER LEAGUE 26/27",
+   "published": "2026-12-13T22:05:13+00:00",
+   "url": "https://www.youtube.com/watch?v=4xCucxU-KRA",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] 4xCucxU-KRA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "4uZ_2O-Reyg",
+   "channel": "FPL Poland",
+   "title": "KTO ZAGRA? CZEKAMY NA PRZECIEKI. DEADLINE STREAM GW15 | FANTASY PREMIER LEAGUE 26/27",
+   "published": "2026-12-12T13:58:07+00:00",
+   "url": "https://www.youtube.com/watch?v=4uZ_2O-Reyg",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] 4uZ_2O-Reyg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "BFHNPfa0_iA",
+   "channel": "Fantasy PL",
+   "title": "Trójkąty i kwadraty vol 27",
+   "published": "2026-12-17T20:05:14+00:00",
+   "url": "https://www.youtube.com/watch?v=BFHNPfa0_iA",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] BFHNPfa0_iA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "jm7pwlRx3wY",
+   "channel": "Fantasy PL",
+   "title": "FPL - CPNT - S07E18",
+   "published": "2026-12-15T20:51:57+00:00",
+   "url": "https://www.youtube.com/watch?v=jm7pwlRx3wY",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] jm7pwlRx3wY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "0t1sSRtTO9w",
+   "channel": "Angielskie Espresso",
+   "title": "CO Z DCL? KOGO POSADZIĆ NA ŁAWCE? | DYLEMATY PRZED GW16 Hot or Not? 2026/27",
+   "published": "2026-12-18T06:30:35+00:00",
+   "url": "https://www.youtube.com/watch?v=0t1sSRtTO9w",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] 0t1sSRtTO9w: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "ENTfSaLvuVQ",
+   "channel": "Angielskie Espresso",
+   "title": "NAPASTNIK CARDIFF W REPREZENTACJI POLSKI?",
+   "published": "2026-12-17T19:28:19+00:00",
+   "url": "https://www.youtube.com/watch?v=ENTfSaLvuVQ",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] ENTfSaLvuVQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "0wor7QT5JIE",
+   "channel": "Angielskie Espresso",
+   "title": "DIOGO DALOT DOŁĄCZYŁ DO PANTEONU LEGEND MANCHESTERU UNITED!",
+   "published": "2026-12-17T08:45:27+00:00",
+   "url": "https://www.youtube.com/watch?v=0wor7QT5JIE",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] 0wor7QT5JIE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "H-QMq47_Yqk",
+   "channel": "Angielskie Espresso",
+   "title": "TRAGEDIA NA FREE HICIE! CO Z VIRGILEM I VAN HECKE? | FORM OR NOT GW16 2026/27",
+   "published": "2026-12-16T06:32:18+00:00",
+   "url": "https://www.youtube.com/watch?v=H-QMq47_Yqk",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] H-QMq47_Yqk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "D1tJO8bvUUc",
+   "channel": "Angielskie Espresso",
+   "title": "MANCHESTER UNITED PRZEGRYWA Z CZERWONĄ LATARNIĄ LIGI | Przerwa na Kawę S08E014",
+   "published": "2026-12-14T18:44:31+00:00",
+   "url": "https://www.youtube.com/watch?v=D1tJO8bvUUc",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] D1tJO8bvUUc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  },
+  {
+   "id": "ZOt-ALGEvas",
+   "channel": "Angielskie Espresso",
+   "title": "FREE HIT GW15? KTO NA C? WYBIERAMY SKŁADY NA GW15 | DEADLINE LIVE Hot or Not? 2026/27 GW15",
+   "published": "2026-12-13T01:32:35+00:00",
+   "url": "https://www.youtube.com/watch?v=ZOt-ALGEvas",
+   "reason": "brak transkrypcji: _via_transcript_api: ProxyError: HTTPSConnectionPool(host='www.google.com', port=443): Max retries exceeded with url: /sorry/index?continue=https://www.y; _via_ytdlp: TranscriptUnavailable: ['ERROR: [youtube] ZOt-ALGEvas: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the aut"
+  }
+ ],
+ "consensus": {
+  "captains": [],
+  "buy": [],
+  "sell": [],
+  "keep": [],
+  "avoid": []
+ },
+ "advice": {
+  "headline": "Raport tylko z danych FPL (bez opinii kanałów): 3 darmowe transfery - Isak→Havertz, Calafiori→Hill, Konsa→O'Nien; kapitan Haaland.",
+  "transfers": [
+   {
+    "out_id": 31,
+    "in_id": 539,
+    "reason": "Konsa to zawodnik ławki z formą 1.0; O'Nien (SUN, 3.9m) ma formę 5.6 i u siebie gra z CRY (trudność 2). Ruch jest głównie po to, by sfinansować Hilla, bo Konsa nie gra w podstawowym składzie.",
+    "confidence": "niska",
+    "out": {
+     "id": 31,
+     "label": "Konsa (ARS, DEF, £4.6m)"
+    },
+    "in": {
+     "id": 539,
+     "label": "O'Nien (SUN, DEF, £3.9m)"
+    }
+   },
+   {
+    "out_id": 8,
+    "in_id": 60,
+    "reason": "Calafiori ma formę 1.6 (ep_next 1.6). Hill (BOU, 5.9m) ma formę 7.0 i 77 pkt, a BOU gra u siebie z COV (2) i ma dobry terminarz: TOT(A,3), CRY(A,2), AVL(H,3).",
+    "confidence": "średnia",
+    "out": {
+     "id": 8,
+     "label": "Calafiori (ARS, DEF, £5.6m)"
+    },
+    "in": {
+     "id": 60,
+     "label": "Hill (BOU, DEF, £5.9m)"
+    }
+   },
+   {
+    "out_id": 379,
+    "in_id": 26,
+    "reason": "Isak ma formę 2.6 przy cenie 9.3m. Havertz (ARS, 7.4m) ma formę 4.4, a ARS ma cztery mecze z trudnością 2 z rzędu (MUN H, CRY A, FUL A, IPS H). Oszczędzasz 1.8m i zmniejszasz liczbę zawodników LIV z dwóch do jednego.",
+    "confidence": "średnia",
+    "out": {
+     "id": 379,
+     "label": "Isak (LIV, FWD, £9.3m)"
+    },
+    "in": {
+     "id": 26,
+     "label": "Havertz (ARS, FWD, £7.4m)"
+    }
+   }
+  ],
+  "transfer_strategy": "Masz (szacunkowo) 5 darmowych transferów, więc 3 ruchy nie kosztują punktów, a zostaje zapas na błąd szacunku (potrzebne są min. 3 FT). Zachowaj kolejność z listy, bo pierwszy transfer finansuje drugi: po wszystkich trzech bank wynosi ok. £2.2m. Bank po ruchach można zachować na przyszłą kolejkę. Liczbę FT sprawdź w aplikacji FPL przed zatwierdzeniem.",
+  "captain_id": 411,
+  "vice_captain_id": 366,
+  "captain_reason": "Haaland ma najwięcej punktów w składzie (101), formę 6.2 i gra u siebie z HUL (trudność 3). Wirtz ma wyższy ep_next (7.2 vs 6.2) i gra u siebie z TOT, więc to realna alternatywa na kapitana. Wybieram Haalanda jako bezpieczniejszy wybór, ale różnica w danych jest niewielka.",
+  "chip": null,
+  "chip_reason": "Wszystkie chipy z pierwszej połowy sezonu zostały użyte. Nowe będą dostępne od GW20.",
+  "watchlist": [
+   {
+    "player_id": 26,
+    "reason": "Nowy transfer: sprawdź, czy na konferencji nie padło coś o rotacji lub urazach w ARS.",
+    "player": {
+     "id": 26,
+     "label": "Havertz (ARS, FWD, £7.4m)"
+    }
+   },
+   {
+    "player_id": 60,
+    "reason": "Nowy transfer: potwierdź status zdrowotny i pewne miejsce w składzie BOU.",
+    "player": {
+     "id": 60,
+     "label": "Hill (BOU, DEF, £5.9m)"
+    }
+   },
+   {
+    "player_id": 411,
+    "reason": "Kapitan: sprawdź newsy o składzie MCI tuż przed deadline'em (19.12, 11:00 UTC).",
+    "player": {
+     "id": 411,
+     "label": "Haaland (MCI, FWD, £15.8m)"
+    }
+   }
+  ],
+  "disagreements": "Brak: raport powstał wyłącznie z danych FPL, bo wszystkie 23 filmy z okna kolejki nie miały dostępnych transkrypcji (YouTube blokuje serwery chmurowe). Konsensus kanałów nie został uwzględniony.",
+  "risks": "ep_next i forma to proste, krótkoterminowe wskaźniki FPL, które nie widzą taktyki, rotacji ani wypowiedzi z konferencji prasowych. Niska forma Calafiori i Konsy przy łatwym terminarzu ARS może być przejściowa, a Isak ma słabą formę, ale to wciąż zawodnik z wysokim sufitem. Liczba darmowych transferów jest szacowana z historii. Przed zatwierdzeniem porównaj ruchy z opiniami kanałów.",
+  "captain": {
+   "id": 411,
+   "label": "Haaland (MCI, FWD, £15.8m)"
+  },
+  "vice_captain": {
+   "id": 366,
+   "label": "Wirtz (LIV, MID, £8.1m)"
+  }
+ },
+ "warnings": []
+}
